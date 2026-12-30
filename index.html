@@ -65,6 +65,8 @@ h1{font-weight:900;font-size:clamp(28px,8.4vw,42px);line-height:1.06;color:#fff;
 .pls div{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
 .pls i{width:5px;height:20px;background:var(--a);border-inline-start:2px solid var(--b)}.pls b{font-weight:700}.pls span{color:#d5d7df;text-align:end}
 .chips{padding:10px 14px 0;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px}.chips b{color:var(--acc)}.chips .bad b{color:var(--red)}
+.gm>:is(.band,.tx,.pls,.chips),.more{zoom:var(--z,1)}
+.pls div{padding:calc(7px + var(--r,0px)) 0!important}.gm .tx{padding-block:calc(12px + var(--q,0px)) var(--q,0px)}
 .more{display:block;padding:12px 14px 14px;color:var(--acc);font-weight:700;font-size:15px}
 .in{padding:0 14px 16px}
 .t{display:grid;grid-template-columns:94px 1fr;margin:0 -14px}
@@ -131,7 +133,7 @@ h1{font-weight:900;font-size:clamp(28px,8.4vw,42px);line-height:1.06;color:#fff;
 .arena .go svg{flex:none;width:28px;height:28px}.arena .go.seen{--e:#14161c;background:linear-gradient(#3a3e4c,#2a2d39);color:#fff}
 /* ---- stops */
 html{scroll-padding-top:12px}html.dn{scroll-snap-type:y mandatory}#here{position:absolute;top:12px;left:0;width:1px;height:1px;pointer-events:none;scroll-snap-align:start}
-.arena,.sn,.gm:not(.hid),.st{scroll-snap-align:start;scroll-snap-stop:always}
+.arena,.sn,.gm:not(.hid,.b2),.gm:has(details[open])+.b2,.st{scroll-snap-align:start;scroll-snap-stop:always}
 .gm:first-child,.st:first-child,.qh+.lg.sn{scroll-margin-top:68px}.end{scroll-snap-align:end}
 </style>
 </head>
@@ -180,8 +182,19 @@ const stand=()=>{const pre={};for(const g of D.games)if(!vis(g)){const[w,l]=wl(g
 const rows=a=>a.map((r,i)=>{const p=pre[r[0]]||[0,0],w=r[1]-p[0],l=r[2]-p[1];return{k:r[0],w,l,i,q:w+l?w/(w+l):0,p:pre[r[0]]}}).sort((x,y)=>y.q-x.q||x.i-y.i).map((r,i)=>`<div class="row${i==5||i==9?' cut':''}${r.k=='POR'||r.k=='PHI'?' me':''}" style="${st(r.k)}"><em>${i+1}</em><i></i>${TN[r.k]}${r.p?'<sup>*</sup>':''}<b>${r.w}-${r.l}</b></div>`).join('');
 $('west').innerHTML=rows(D.standings.west);$('east').innerHTML=rows(D.standings.east);$('star').hidden=!Object.keys(pre).length};
 
+// a game with a video fills one screen, two games without a video share one. Text grows with the screen, then the spare room is spread between the lines
+const ruler=document.createElement('i');ruler.style.cssText='position:fixed;top:0;left:-9px;width:1px;height:100vh;height:100svh;visibility:hidden';document.body.append(ruler);
+const fit=()=>{const all=[...document.querySelectorAll('#games article')];if(!all.length||innerWidth>600)return;
+const H=ruler.offsetHeight-24,top=e=>e.previousElementSibling?0:68,set=(e,k,v)=>e.style.setProperty(k,v);
+for(const e of all){e.classList.remove('b2');for(const k of['--z','--q','--r'])e.style.removeProperty(k)}
+const V=all.filter(e=>e.querySelector('.vid')),N=all.filter(e=>!e.querySelector('.vid')),half=(H-14)/2,room=e=>V.includes(e)?H-top(e):half-top(e)/2;
+const size=(L,lo)=>{let z=1.4;for(;z>lo;z-=.02){for(const e of L)set(e,'--z',z);if(L.every(e=>e.offsetHeight<=room(e)))break}z=Math.max(lo,z);for(const e of L)set(e,'--z',z);return z};
+for(const[L,lo]of[[V,1],[N,.94]]){if(!L.length)continue;const z=size(L,lo);for(const e of L){const n=e.querySelectorAll('.pls div').length||1;let q=0;for(let i=0;i<3;i++){const spare=room(e)-e.offsetHeight;if(Math.abs(spare)<2)break;q=Math.max(0,q+spare);set(e,'--q',q*.2/z+'px');set(e,'--r',q*.6/n/2/z+'px')}}}
+for(let i=1;i<N.length;i++){const a=N[i-1],b=N[i];if(a.nextElementSibling==b&&!a.classList.contains('b2')&&a.offsetHeight+b.offsetHeight+14+top(a)<=H+3)b.classList.add('b2')}};
+let fw=0;const refit=()=>{if(D&&!document.querySelector('#games details[open]'))fit()};
+addEventListener('resize',()=>{if(innerWidth!=fw){fw=innerWidth;refit()}});document.fonts?.ready.then(refit);document.fonts?.addEventListener?.('loadingdone',refit);
 const dyn=()=>{ // everything that depends on what was already watched
-$('games').innerHTML=[...locked(),...D.games.filter(g=>!g.locks&&vis(g)),...D.games.filter(g=>!g.locks&&!vis(g))].map(card).join('');
+$('games').innerHTML=[...locked(),...D.games.filter(g=>!g.locks&&vis(g)&&g.video),...D.games.filter(g=>!g.locks&&vis(g)&&!g.video),...D.games.filter(g=>!g.locks&&!vis(g))].map(card).join('');fit();
 const tk=D.games.filter(vis).map(g=>{const[w,l]=wl(g);return`<div><span class="w tb" style="${st(w.t)}">${w.t}</span><span class="w">${+w.s}</span><span class="l tb" style="${st(l.t)}">${l.t}</span><span class="l">${+l.s}</span></div>`}).join('');
 $('strip').innerHTML=`<div class="run">${tk.repeat(D.games.length<5?4:2)}</div>`;
 $('stories').innerHTML=D.stories.filter(okLock).map(s=>`<div class="st" style="${st(s.team)}" data-g="${esc(s.team)}"><h3>${num(s.title)}</h3>${s.nums?`<div class="tri">${s.nums.map(n=>`<div><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join('')}</div>`:''}<p>${num(s.text)}</p>${vid(s.video)}</div>`).join('');
@@ -262,7 +275,7 @@ if(locked().length||W.length)H+=`<section class="sn">${qh('Q1','לפני הכו�
 H+=`<section>${qh('Q2','סיפורי הלילה')}<div id="stories"></div></section><section>${qh('Q3','המשחקים','מהגדולים לקטנים')}<div id="games"></div></section><section>${qh('Q4','דופק הליגה')}<div class="lg sn" style="margin-top:0"><h3>מי בפורמה ומי בצרות</h3><div id="pulse"></div></div>${D.injuries?`<div class="lg"><h3>פציעות שחשוב לדעת</h3><p>${num(D.injuries)}</p></div>`:''}<div class="two lg sn"><div><h3>מערב</h3><div id="west"></div></div><div><h3>מזרח</h3><div id="east"></div></div></div><p class="sub" id="star" style="margin-top:10px">* המאזן שלפני המשחק של הלילה, כדי לא לגלות תוצאה.</p></section>`;
 if(D.top10)H+=`<section class="sn">${qh('OT','עשרת המהלכים')}<div class="vid" id="top10"></div></section>`;
 if(D.tonight?.length)H+=`<section class="sn">${qh('','המשחקים הלילה','שעון ישראל')}<div id="tonight"></div></section>`;
-H+=`<p class="sub end" style="padding:0 16px 40px">זה הכול להבוקר. הנתונים מ-ESPN, הסרטונים מערוצי ה-NBA ביוטיוב. גרסה <bdi>2.7</bdi></p>`;
+H+=`<p class="sub end" style="padding:0 16px 40px">זה הכול להבוקר. הנתונים מ-ESPN, הסרטונים מערוצי ה-NBA ביוטיוב. גרסה <bdi>2.8</bdi></p>`;
 $('app').innerHTML=H;$('play').onclick=openStory;playBtn();
 for(const g of locked())$('b-'+g.id).onclick=()=>{seen.has(g.id)?seen.delete(g.id):seen.add(g.id);save();dyn()};
 for(const g of W){const id=g.id;$('s-'+id).onclick=()=>{shown.has(id)?shown.delete(id):shown.add(id);save();dyn()};$('h-'+id).onclick=()=>{if(shown.has(id)){shown.delete(id);hid.add(id)}else hid.has(id)?hid.delete(id):hid.add(id);save();dyn()}}
@@ -278,7 +291,7 @@ const root=document.documentElement,here=document.createElement('i');here.id='he
 let rest=0,touch=false,ty=null,up=false,seen0=false,ly=0;
 const stopsOn=()=>{here.style.top=scrollY+12+'px';root.classList.add('dn')};
 const settle=()=>{if(touch||at>=0)return;seen0=false;if(!up){if(!root.classList.contains('dn'))stopsOn();return}
-const near=scrollY<4?0:[...document.querySelectorAll('.arena,.sn,.gm:not(.hid),.st')].map(e=>e.getBoundingClientRect().top-(parseFloat(getComputedStyle(e).scrollMarginTop)||0)-(e.previousElementSibling||e.closest('section')?12:0)).filter(d=>d<0).sort((a,b)=>b-a)[0]||0;
+const near=scrollY<4?0:[...document.querySelectorAll('.arena,.sn,.gm:not(.hid,.b2),.gm:has(details[open])+.b2,.st')].map(e=>e.getBoundingClientRect().top-(parseFloat(getComputedStyle(e).scrollMarginTop)||0)-(e.previousElementSibling||e.closest('section')?12:0)).filter(d=>d<0).sort((a,b)=>b-a)[0]||0;
 up=false;if(near<-2&&near>-110){scrollTo({top:Math.max(0,scrollY+near),behavior:calm?'auto':'smooth'});wait()}else stopsOn()};
 const wait=()=>{clearTimeout(rest);rest=setTimeout(settle,150)};
 const goUp=()=>{up=true;root.classList.remove('dn')};
