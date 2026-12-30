@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<title>בוקר NBA</title>
+<link rel="apple-touch-icon" sizes="180x180" href="nba-icon.png">
+<link rel="icon" type="image/png" href="nba-icon.png">
+<meta name="apple-mobile-web-app-title" content="בוקר NBA">
+<meta name="theme-color" content="#0c0d11">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&family=Saira+Extra+Condensed:wght@700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{--bg:#0c0d11;--ink:#f6f5f2;--mut:#a9abb5;--card:#16181f;--line:#2a2d38;--acc:#ffab2e;--red:#ff7466;--grn:#5fd08a;--num:'Saira Extra Condensed',Impact,'Arial Narrow',sans-serif;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,Arial,sans-serif;overflow-x:clip}
+main{max-width:680px;margin:auto}h1,h2,h3,p{margin:0}bdi{unicode-bidi:isolate;white-space:nowrap}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+section{padding:0 16px;margin:0 0 44px}.sub{color:var(--mut);font-size:15px}
+.qh{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--line);margin-bottom:14px;padding-bottom:8px}
+.qh i{font:900 30px/1 var(--num);color:var(--acc);direction:ltr}.qh h2{font-weight:900;font-size:24px;line-height:1.15}.qh p{margin-inline-start:auto;color:var(--mut);font-size:14px}
+.pl{display:inline-block;transform:skewX(-10deg);background:var(--a);border-bottom:3px solid var(--b);color:#fff;font:700 21px/1 var(--num);padding:7px 9px 5px;letter-spacing:.5px;direction:ltr}
+
+
+.arena{position:relative;overflow:hidden;background:radial-gradient(80% 42% at 84% 24%,#552583cc,transparent),radial-gradient(80% 42% at 10% 24%,#a50b28bb,transparent),#0c0d11;padding:0 16px 18px}
+.arena>svg{position:absolute;left:0;bottom:0;width:100%;height:270px}
+.arena::after{content:"";position:absolute;inset:auto 0 0;height:270px;background:linear-gradient(transparent 60%,#0c0d11cc)}
+.arena>div{position:relative;z-index:1}
+.cable{height:26px;width:44%;margin:auto;border-inline:2px solid #4b4f5c}
+.jumbo{background:#07080b;border:2px solid #4b4f5c;border-radius:6px;padding:10px 12px;box-shadow:0 16px 40px #000c}
+.jumbo header{display:flex;justify-content:space-between;font-size:14px;color:var(--mut)}
+.duel{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center}
+.duel b{font:900 clamp(60px,19vw,92px)/.95 var(--num);color:var(--acc);display:block}.duel span{font-weight:700}
+.fin{font:700 17px/1 var(--num);color:var(--mut)}
+.qs{display:grid;grid-template-columns:auto repeat(4,1fr);font:700 19px/1.4 var(--num);text-align:center;border-top:1px solid var(--line);margin-top:8px;padding-top:6px}
+.qs i{font-style:normal;color:var(--mut)}
+.floor{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:end;padding-top:96px}
+h1{font-weight:900;font-size:clamp(28px,8.4vw,42px);line-height:1.06;color:#fff;text-shadow:0 2px 14px #000c;text-wrap:balance}
+.floor p{font-weight:500;margin-top:6px;text-shadow:0 1px 8px #000}
+.floor svg{display:block;filter:drop-shadow(0 12px 14px #000a)}
+.strip{overflow:hidden;direction:ltr;background:#07080b;border-block:1px solid var(--line);margin-bottom:34px;scrollbar-width:none}
+.strip .run{display:flex;width:max-content;animation:run 32s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.strip{overflow-x:auto}.strip .run{animation:none}}
+.strip .run>div{flex:none;font:700 19px/1.25 var(--num);padding:8px 16px;border-inline-end:1px solid var(--line);display:grid;grid-template-columns:auto auto;gap:0 12px;direction:ltr}
+.strip .w{color:var(--acc)}.strip .l{color:var(--mut)}
+
+
+.lock{background:var(--card);border-inline-start:5px solid var(--a,var(--line));padding:12px 14px;margin-bottom:8px;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+.go{min-height:44px;padding:0 18px;border:0;border-radius:4px;background:var(--acc);color:#1c1000;font-weight:700}.go.alt{background:none;border:1px solid #6b6f7d;color:#fff}.go.ok{background:#23402f;color:var(--grn)}
+.met{display:inline-flex;gap:3px;vertical-align:middle;margin-inline-start:8px}.met i{width:16px;height:8px;background:var(--acc);transform:skewX(-14deg)}
+
+
+.st{position:relative;overflow:hidden;background:linear-gradient(115deg,var(--a),#0c0d11 88%);padding:18px 16px;margin-bottom:14px}
+.st::before{content:attr(data-g);position:absolute;inset-inline-end:-8px;top:-22px;font:900 170px/1 var(--num);color:#fff;opacity:.07;direction:ltr}
+.st>*{position:relative}.st h3{font-weight:900;font-size:25px;line-height:1.12;margin-bottom:8px;text-wrap:balance}
+.tri{display:flex;gap:22px;margin:12px 0 4px}.tri b{display:block;font:900 52px/.95 var(--num)}.tri span{font-size:14px;color:#dfe3ee}
+.vid{aspect-ratio:16/9;background:#07080b;border:1px solid var(--line);display:grid;place-content:center;justify-items:center;gap:10px;text-align:center;color:var(--mut);font-size:15px;padding:10px;margin-top:12px}
+.gm .vid{margin:0;border:0;aspect-ratio:16/6}.vid.on,.gm .vid.on{display:block;aspect-ratio:16/9;padding:0}.vid iframe{width:100%;height:100%;border:0;display:block}
+.play{width:58px;height:58px;border-radius:50%;background:var(--acc);display:grid;place-items:center}.play::before{content:"";border-block:12px solid transparent;border-left:20px solid #1c1000;margin-left:5px}
+
+
+.gm{background:var(--card);margin-bottom:14px;overflow:hidden}
+.gm summary{display:block;cursor:pointer;list-style:none}.gm summary::-webkit-details-marker{display:none}
+.band{position:relative;display:grid;grid-template-columns:1fr 1fr;color:#fff;overflow:hidden}
+.band>div{position:relative;overflow:hidden;background:var(--a);border-bottom:4px solid var(--b);padding:9px 14px 7px;display:flex;justify-content:space-between;align-items:center;gap:6px}
+.band>div:last-child{flex-direction:row-reverse}
+.band>div::before{content:attr(data-g);position:absolute;font:900 104px/1 var(--num);top:-14px;inset-inline-start:18%;opacity:.09;direction:ltr}
+.band span{position:relative;font-weight:700;font-size:16px;line-height:1.15}.band b{position:relative;font:900 44px/1 var(--num)}
+.band .l b{opacity:.72}
+.tx{padding:12px 14px 0}.pls{margin:10px 14px 0;border-top:1px solid var(--line)}
+.pls div{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.pls i{width:5px;height:20px;background:var(--a);border-inline-start:2px solid var(--b)}.pls b{font-weight:700}.pls span{color:#d5d7df;text-align:end}
+.chips{padding:10px 14px 0;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px}.chips b{color:var(--acc)}.chips .bad b{color:var(--red)}
+.more{display:block;padding:12px 14px 14px;color:var(--acc);font-weight:700;font-size:15px}
+.in{padding:0 14px 16px}
+.t{display:grid;grid-template-columns:86px 1fr;margin:0 -14px}
+.t table{border-collapse:collapse;font-size:15px;white-space:nowrap}
+.t tr{height:38px}.t td,.t th{padding:0 7px;border-bottom:1px solid var(--line);height:38px}
+.nm table{width:100%}.nm td,.nm th{text-align:start;padding-inline-start:14px;padding-inline-end:2px;font-weight:500;font-size:14px}
+.sc{overflow-x:auto;border-inline-start:1px solid #444857;overscroll-behavior-x:contain}.sc td,.sc th{text-align:center;min-width:42px}
+.sc :is(td,th):is(:nth-child(4),:nth-child(5)){min-width:34px;padding-inline:3px}.sc :is(td,th):nth-child(6){padding-inline-start:3px}
+.t th{color:var(--mut);font-weight:400;font-size:14px}.sum td{font-weight:700;background:#1d2029}
+.top{color:var(--acc);font-weight:900;border-bottom:2px solid var(--acc)}.low{color:var(--red);font-weight:700}
+.th{display:flex;align-items:center;gap:10px;font-weight:700;margin:18px 0 6px}
+
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two .row{gap:6px;font-size:14px;white-space:nowrap}.two .row b{font-size:19px}.two h3,.lg h3{font-size:16px;color:var(--mut);font-weight:500;margin-bottom:4px}
+.row{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:15px}.row b{margin-inline-start:auto;font:700 21px/1 var(--num);direction:ltr}
+.row i{width:5px;height:18px;background:var(--a);flex:none}
+.row em{font:700 17px/1 var(--num);color:var(--mut);width:17px;flex:none;text-align:center}.row sup{color:var(--acc);line-height:0;margin-inline-start:-5px}.row.me{background:#1d2029;font-weight:700}.row.cut{border-bottom:2px dashed #6b6f7d}[hidden]{display:none}
+.lg{margin-top:24px}.ev{display:grid;grid-template-columns:76px 1fr;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.ev>b{font:900 38px/1 var(--num);text-align:center;direction:ltr}.up{color:var(--grn)}.dn{color:var(--red)}
+
+.note{margin:0;padding:10px 16px;background:#2a2110;color:#ffd48a;font-size:15px}
+.cu p{padding:8px 0;border-bottom:1px solid var(--line)}.cu b{color:var(--acc);margin-inline-end:8px}
+</style>
+</head>
+<body><main id="app"><p style="padding:40px 16px">טוען את הבוקר...</p></main>
+<script>
+{
+const C={LAL:['#552583','#fdb927'],HOU:['#a50b28','#c4ced4'],LAC:['#1d428a','#c8102e'],IND:['#0a2f63','#fdbb30'],DAL:['#00538c','#b8c4ca'],MIA:['#7d0026','#f9a01b'],OKC:['#0069a8','#ef3b24'],MIL:['#00471b','#eee1c6'],SAS:['#33373d','#c4ced4'],MEM:['#3f5688','#f5b112'],CHA:['#006675','#8a5bd0'],ORL:['#0057a8','#c4ced4'],ATL:['#b3202c','#c1d32f'],CHI:['#1d1d20','#ce1141'],MIN:['#1b3a63','#78be20'],DEN:['#12284b','#fec524'],BOS:['#007a33','#ba9653'],DET:['#1d42ba','#c8102e'],NYK:['#0b57a5','#f58426'],CLE:['#6f263d','#ffb81c'],POR:['#a3161f','#c4ced4'],PHI:['#0060a8','#ed174c'],BKN:['#1d1d20','#d8dade'],SAC:['#4f2683','#a9b4bb'],PHX:['#3a2270','#e56020'],GSW:['#1d428a','#ffc72c'],UTA:['#3b3b45','#f9a01b'],NOP:['#0c2340','#c8a45c'],TOR:['#a50b28','#c4ced4'],WAS:['#0c2f5c','#e31837']};
+const TN={ATL:'אטלנטה',BOS:'בוסטון',BKN:'ברוקלין',CHA:'שארלוט',CHI:'שיקגו',CLE:'קליבלנד',DAL:'דאלאס',DEN:'דנבר',DET:'דטרויט',GSW:'גולדן סטייט',HOU:'יוסטון',IND:'אינדיאנה',LAC:'קליפרס',LAL:'לייקרס',MEM:'ממפיס',MIA:'מיאמי',MIL:'מילווקי',MIN:'מינסוטה',NOP:'ניו אורלינס',NYK:'ניו יורק',OKC:'אוקלהומה',ORL:'אורלנדו',PHI:'פילדלפיה',PHX:'פיניקס',POR:'פורטלנד',SAC:'סקרמנטו',SAS:'סן אנטוניו',TOR:'טורונטו',UTA:'יוטה',WAS:'וושינגטון'};
+const $=i=>document.getElementById(i);
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=t=>esc(t).replace(/&#39;/g,'\u05F3').replace(/\d+(?:[.\-\/:]\d+)*%?/g,m=>`<bdi dir="ltr">${m}</bdi>`);
+const st=k=>{const c=C[k]||['#33373d','#c4ced4'];return`--a:${c[0]};--b:${c[1]}`};
+const ytid=v=>/^[\w-]{11}$/.test(v)?v:'';
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const frame=(id,t)=>`<iframe src="https://www.youtube.com/embed/${ytid(id)}?rel=0&playsinline=1" title="${esc(t)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+const vid=v=>v&&ytid(v[0])?`<div class="vid on">${frame(v[0],v[1])}</div>`:'';
+const jersey=j=>`<svg viewBox="0 0 100 118" width="112" role="img" aria-label="גופייה ${j.num}"><defs><linearGradient id="f" x2="1"><stop stop-color="#000" stop-opacity=".45"/><stop offset=".22" stop-color="#fff" stop-opacity=".1"/><stop offset=".55" stop-color="#000" stop-opacity=".1"/><stop offset=".78" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></linearGradient><pattern id="m" width="2.4" height="2.4" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r=".45" fill="#000" opacity=".28"/></pattern></defs><g id="s"><path id="p" d="M26 3c2 13 0 27-15 35 3 24 2 48 0 74q39 8 78 0c-2-26-3-50 0-74C74 30 72 16 74 3L65 2Q50 19 35 2z" fill="${j.body}"/><path d="M11 38c3 24 2 48 0 74l9 1.500c1-26 1-50-2-77zM89 38c-3 24-2 48 0 74l-9 1.500c-1-26-1-50 2-77z" fill="${j.trim}"/><path d="M26 3c2 13 0 27-15 35M74 3c-2 13 0 27 15 35M35 2Q50 19 65 2" fill="none" stroke="${j.trim}" stroke-width="4"/><path d="M26 3c2 13 0 27-15 35 3 24 2 48 0 74q39 8 78 0c-2-26-3-50 0-74C74 30 72 16 74 3L65 2Q50 19 35 2z" fill="url(#m)"/></g><text x="50" y="40" text-anchor="middle" font-size="12.500" font-weight="700" style="font-family:var(--num)" fill="${j.trim}">${esc(j.name)}</text><text x="50" y="86" text-anchor="middle" font-size="48" font-weight="900" style="font-family:var(--num)" fill="#fff" stroke="${j.trim}" stroke-width="3" paint-order="stroke">${esc(j.num)}</text><path d="M26 3c2 13 0 27-15 35 3 24 2 48 0 74q39 8 78 0c-2-26-3-50 0-74C74 30 72 16 74 3L65 2Q50 19 35 2z" fill="url(#f)"/></svg>`;
+// ---- box score: rows are [name,min,pts,reb,ast,stl,blk,to,fg,3p,ft,pf,+/-]
+const H=['','דק׳','נק׳','ריב׳','אס׳','חט׳','חס׳','איב׳','שדה','שלשות','עונשין','עב׳','+/-'],O=[2,3,4,5,6,8,9,10,7,11,12,1];
+const pc=(v,m)=>{const[a,b]=String(v).split('/').map(Number);return b>=m?a/b:-1};
+const val=(r,i)=>i==8?pc(r[8],8):i==9?pc(r[9],4):i==10?pc(r[10],5):+r[i];
+const box=T=>{const all=T.flatMap(t=>t.rows),best={};for(const i of[2,3,4,5,6,8,9,10,12])best[i]=Math.max(...all.map(r=>val(r,i)));
+return T.map(t=>{const s=[0,0,...t.totals];
+const tot=i=>t.rows.map(r=>r[i].split('/').map(Number)).reduce((a,b)=>[a[0]+b[0],a[1]+b[1]]).join('/');
+const cell=(r,i)=>{let v=i==12&&+r[i]>0?'+'+r[i]:r[i];if(v=='0/0')v='-';const p=pc(r[8],10),c=best[i]>0&&val(r,i)==best[i]?'top':i==8&&p>=0&&p<=.34?'low':'';return`<td><bdi dir="ltr" class="${c}">${esc(v)}</bdi></td>`};
+return`<div class="th"><span class="pl" style="${st(t.team)}">${esc(t.team)}</span>${TN[t.team]}</div><div class="t"><div class="nm"><table><tr><th>שחקן</th></tr>${t.rows.map(r=>`<tr><td>${esc(r[0])}</td></tr>`).join('')}<tr class="sum"><td>סה״כ</td></tr></table></div><div class="sc" tabindex="0"><table><tr>${O.map(i=>`<th><bdi dir="${i==12?'ltr':'rtl'}">${H[i]}</bdi></th>`).join('')}</tr>${t.rows.map(r=>`<tr>${O.map(i=>cell(r,i)).join('')}</tr>`).join('')}<tr class="sum">${O.map(i=>`<td><bdi dir="ltr">${i>=8&&i<=10?tot(i):i==11?t.rows.reduce((a,r)=>a+ +r[11],0):i==1||i==12?'':esc(s[i])}</bdi></td>`).join('')}</tr></table></div></div>`}).join('')+'<p class="sub" style="margin-top:10px">כתום עם קו: הנתון הטוב במשחק. אדום: ערב קשה מהשדה. הטבלה נגללת לצדדים.</p>'};
+const qh=(q,t,p='')=>`<div class="qh">${q?`<i>${q}</i>`:''}<h2>${t}</h2>${p?`<p>${p}</p>`:''}</div>`;
+
+let D,IDX=[],seen,shown;
+const G=id=>D.games.find(g=>g.id==id);
+const vis=g=>g.locks?seen.has(g.id):!g.watch||shown.has(g.id);
+const locked=()=>D.games.filter(g=>g.locks);
+const okLock=x=>!x.lock||seen.has(x.lock);
+const matchup=g=>{const m=g.locks[0],o=g.home.t==m?g.away.t:g.home.t,n=t=>t=='POR'?'דני':t=='PHI'?'פילי':TN[t];return g.home.t==m?`${n(m)} מול ${n(o)}`:o=='POR'||o=='PHI'?`${n(m)} מול ${n(o)}`:`${n(m)} ב${TN[o]}`};
+const wl=g=>g.home.s>g.away.s?[g.home,g.away]:[g.away,g.home];
+
+const card=g=>{if(!vis(g))return g.locks?'':`<div class="gm" style="padding:16px 14px"><b>${TN[g.away.t]} - ${TN[g.home.t]}</b><p class="sub">מוסתר עד שתבחר ברבע הראשון</p></div>`;
+const[w,l]=wl(g);return`<article class="gm"><div class="band"><div style="${st(w.t)}" data-g="${w.t}"><span>${TN[w.t]}</span><b>${+w.s}</b></div><div class="l" style="${st(l.t)}" data-g="${l.t}"><span>${TN[l.t]}</span><b>${+l.s}</b></div></div>${vid(g.video)}<p class="tx">${num(g.text)}</p><div class="pls">${g.players.map(p=>`<div style="${st(p[0])}"><i></i><b>${esc(p[1])}</b><span>${num(p[2])}</span></div>`).join('')}</div>${g.chips?.length?`<div class="chips">${g.chips.map(c=>`<span${c[2]?' class="bad"':''}><b>${esc(c[0])}:</b> ${num(c[1])}</span>`).join('')}</div>`:''}${g.box?`<details><summary class="more">בוקס סקור מלא</summary><div class="in">${box(g.box)}</div></details>`:'<p class="sub" style="padding:12px 14px 14px">הבוקס סקור המלא לא זמין למשחק הזה.</p>'}</article>`};
+
+// a game that is still hidden is taken out of both teams' records, so the table never gives it away
+const stand=()=>{const pre={};for(const g of D.games)if(!vis(g)){const[w,l]=wl(g);pre[w.t]=[1,0];pre[l.t]=[0,1]}
+const rows=a=>a.map((r,i)=>{const p=pre[r[0]]||[0,0],w=r[1]-p[0],l=r[2]-p[1];return{k:r[0],w,l,i,q:w+l?w/(w+l):0,p:pre[r[0]]}}).sort((x,y)=>y.q-x.q||x.i-y.i).map((r,i)=>`<div class="row${i==5||i==9?' cut':''}${r.k=='POR'||r.k=='PHI'?' me':''}" style="${st(r.k)}"><em>${i+1}</em><i></i>${TN[r.k]}${r.p?'<sup>*</sup>':''}<b>${r.w}-${r.l}</b></div>`).join('');
+$('west').innerHTML=rows(D.standings.west);$('east').innerHTML=rows(D.standings.east);$('star').hidden=!Object.keys(pre).length};
+
+const dyn=()=>{ // everything that depends on what was already watched
+$('games').innerHTML=[...locked(),...D.games.filter(g=>!g.locks)].map(card).join('');
+const tk=D.games.filter(vis).map(g=>{const[w,l]=wl(g);return`<div><span class="w">${w.t}</span><span class="w">${+w.s}</span><span class="l">${l.t}</span><span class="l">${+l.s}</span></div>`}).join('');
+$('strip').innerHTML=`<div class="run">${tk.repeat(D.games.length<5?4:2)}</div>`;
+$('stories').innerHTML=D.stories.filter(okLock).map(s=>`<div class="st" style="${st(s.team)}" data-g="${esc(s.team)}"><h3>${num(s.title)}</h3>${s.nums?`<div class="tri">${s.nums.map(n=>`<div><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join('')}</div>`:''}<p>${num(s.text)}</p>${vid(s.video)}</div>`).join('');
+$('pulse').innerHTML=D.pulse.filter(okLock).map(p=>`<div class="ev"><b class="${p.dir=='dn'?'dn':'up'}">${esc(p.tag)}</b><p>${num(p.text)}</p></div>`).join('');
+stand();
+for(const g of locked()){const b=$('b-'+g.id),on=seen.has(g.id);b.textContent=on?'נעל שוב':'ראיתי';b.classList.toggle('alt',on);b.parentElement.querySelector('.sub').textContent=on?'פתוח. המשחק מחכה בראש הרבע השלישי':'נעול עד שתראה'}
+for(const g of D.games.filter(g=>g.watch&&!g.locks)){const on=shown.has(g.id);$('s-'+g.id).textContent=on?'נחשף למטה':'תגלה לי'}
+const t=$('top10');if(t){const open=locked().every(vis);if(open&&!t.dataset.on){t.dataset.on=1;t.classList.add('on');t.innerHTML=frame(D.top10[0],'עשרת המהלכים')}else if(!open){delete t.dataset.on;t.classList.remove('on');t.innerHTML='<span>נעול, כי דני או פילי יכולים להופיע כאן.<br>ייפתח אחרי שתלחץ "ראיתי" על המשחקים שלהם.</span>'}}};
+
+const page=()=>{const h=D.hero,hg=h&&G(h.game),today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jerusalem'}),dd=D.date.split('-').reverse().map((x,i)=>i==2?x.slice(2):x).join('.');
+const last=store.get('nba-last',null),miss=last&&last<D.date?IDX.filter(e=>e.date>last&&e.date<D.date).slice(-5):[];
+let H='';
+if(D.date<today)H+=`<p class="note">העדכון של היום עוד לא עלה. זה הבוקר של <bdi>${dd}</bdi>.</p>`;
+if(hg){const[w,l]=wl(hg);H+=`<div class="arena"><svg viewBox="0 0 680 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="w" y2="1" x2="0"><stop stop-color="#8d5a2b"/><stop offset="1" stop-color="#dba566"/></linearGradient></defs><path fill="url(#w)" d="M90 40h500l250 260H-160z"/><g stroke="#7a4a20" stroke-opacity=".35" stroke-width="2"><path d="M140 40 -60 300M190 40 40 300M240 40 140 300M290 40 240 300M340 40V300M390 40 440 300M440 40 540 300M490 40 640 300M540 40 740 300"/></g><g fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="4"><path d="M110 52h460"/><path d="M255 52 215 150h250L425 52"/><ellipse cx="340" cy="150" rx="125" ry="34"/><path d="M150 52C90 290 590 290 530 52"/></g></svg><div class="cable"></div><div class="jumbo"><header><span>בוקר <bdi>${dd}</bdi></span><span>משחק הלילה</span></header><div class="duel"><div><b>${+w.s}</b><span>${TN[w.t]}</span></div><div class="fin">FINAL${w.q?.length>4?'/OT':''}</div><div><b>${+l.s}</b><span>${TN[l.t]}</span></div></div>${w.q?`<div class="qs" style="grid-template-columns:auto repeat(${w.q.length},1fr)"><i>רבעים</i>${w.q.map((_,i)=>`<i>${i<4?i+1:'OT'}</i>`).join('')}${[w,l].map(x=>`<span>${x.t}</span>${x.q.map(v=>`<span>${+v}</span>`).join('')}`).join('')}</div>`:''}</div><div class="floor"><div>${h.jersey?jersey(h.jersey):''}</div><div><h1>${num(h.title)}</h1><p>${num(h.sub)}</p></div></div></div>`}
+H+=`<div class="strip" id="strip" tabindex="0" aria-label="תוצאות הלילה"></div>`;
+if(miss.length)H+=`<section class="cu">${qh('','מה פספסת')}${miss.map(e=>`<p><b><bdi>${e.date.slice(8)}.${e.date.slice(5,7)}</bdi></b>${num(e.line)}</p>`).join('')}</section>`;
+const W=D.games.filter(g=>g.watch&&!g.locks);
+if(locked().length||W.length)H+=`<section>${qh('Q1','לפני הכול')}${locked().map(g=>`<div class="lock" style="--a:${C[g.locks[0]][0]}"><div><b>${matchup(g)}</b><p class="sub"></p></div><button class="go" id="b-${g.id}"></button></div>`).join('')}${W.map(g=>`<div class="lock" style="--a:var(--acc)"><div style="grid-column:1/-1"><b>שווה לראות: ${TN[g.away.t]} - ${TN[g.home.t]}</b><span class="met" role="img" aria-label="${+g.watch.rating} מתוך 5">${'<i></i>'.repeat(+g.watch.rating)}</span><p class="sub">${num(g.watch.why)} ${num(g.watch.how)}</p></div><div style="grid-column:1/-1;display:flex;gap:8px"><button class="go alt" id="h-${g.id}" style="flex:1;padding:0 6px">אראה, תסתיר לי</button><button class="go alt" id="s-${g.id}" style="flex:1"></button></div></div>`).join('')}</section>`;
+H+=`<section>${qh('Q2','סיפורי הלילה')}<div id="stories"></div></section><section>${qh('Q3','המשחקים','מהגדולים לקטנים')}<div id="games"></div></section><section>${qh('Q4','דופק הליגה')}<div class="lg" style="margin-top:0"><h3>מי בפורמה ומי בצרות</h3><div id="pulse"></div></div>${D.injuries?`<div class="lg"><h3>פציעות שחשוב לדעת</h3><p>${num(D.injuries)}</p></div>`:''}<div class="two lg"><div><h3>מערב</h3><div id="west"></div></div><div><h3>מזרח</h3><div id="east"></div></div></div><p class="sub" id="star" style="margin-top:10px">* המאזן שלפני המשחק של הלילה, כדי לא לגלות תוצאה.</p></section>`;
+if(D.top10)H+=`<section>${qh('OT','עשרת המהלכים')}<div class="vid" id="top10"></div></section>`;
+if(D.tonight?.length)H+=`<section>${qh('','הלילה','שעון ישראל')}${D.tonight.map(t=>`<div class="row" style="${st(t[2])}"><i></i>${esc(t[0])}<b>${esc(t[1])}</b></div>`).join('')}</section>`;
+H+=`<p class="sub" style="padding:0 16px 40px">זה הכול להבוקר. הנתונים מ-ESPN, הסרטונים מערוצי ה-NBA ביוטיוב. גרסה <bdi>1.0</bdi></p>`;
+$('app').innerHTML=H;
+for(const g of locked())$('b-'+g.id).onclick=()=>{seen.has(g.id)?seen.delete(g.id):seen.add(g.id);save();dyn()};
+for(const g of W){$('s-'+g.id).onclick=()=>{shown.add(g.id);save();dyn();$('h-'+g.id).textContent='אראה, תסתיר לי'};$('h-'+g.id).onclick=()=>{shown.delete(g.id);save();dyn();$('h-'+g.id).textContent='מוסתר. צפייה נעימה'}}
+dyn();store.set('nba-last',D.date)};
+const save=()=>store.set('nba-'+D.date,{seen:[...seen],shown:[...shown]});
+
+const load=async()=>{const get=async f=>{const r=await fetch(`data/${f}?t=${Date.now()}`,{cache:'no-store'});if(!r.ok)throw 0;return r.json()};
+try{const n=await get('latest.json');if(D&&n.date==D.date&&n.built==D.built)return;IDX=await get('index.json').catch(()=>[]);D=n;const s=store.get('nba-'+D.date,{});seen=new Set(s.seen||[]);shown=new Set(s.shown||[]);page()}
+catch(e){if(!D)$('app').innerHTML='<p style="padding:40px 16px">לא הצלחתי לטעון את העדכון. תבדוק את החיבור ותרענן.</p>'}};
+load();document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+}
+</script>
+</body></html>

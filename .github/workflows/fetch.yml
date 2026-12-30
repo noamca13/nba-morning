@@ -1,0 +1,39 @@
+name: fetch
+on:
+  schedule:
+    # every 30 minutes between 05:07 and 10:37 in Israel (winter); 06:07 to 11:37 in summer
+    - cron: "7,37 3-8 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Morning in Israel, YYYY-MM-DD (empty = today)"
+        required: false
+  push:
+    paths: ["tools/request.txt", ".github/workflows/fetch.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: fetch
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect the night
+        env:
+          ASKED: ${{ github.event.inputs.date }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          day="$ASKED"
+          if [ "$EVENT" = "push" ]; then day="$(tr -cd '0-9-' < tools/request.txt || true)"; fi
+          python3 tools/fetch.py "$day"
+      - name: Save
+        run: |
+          git config user.name "nba-morning"
+          git config user.email "actions@users.noreply.github.com"
+          git add raw
+          git diff --cached --quiet && exit 0
+          git commit -qm "raw data"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 4; done
+          exit 1
