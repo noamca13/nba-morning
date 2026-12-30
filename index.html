@@ -80,6 +80,7 @@ h1{font-weight:900;font-size:clamp(28px,8.4vw,42px);line-height:1.06;color:#fff;
 .t table{border-collapse:collapse;font-size:15px;white-space:nowrap}
 .t tr{height:38px}.t td,.t th{padding:0 7px;border-bottom:1px solid var(--line);height:38px}
 .nm table{width:100%}.nm td,.nm th{text-align:start;padding-inline-start:14px;padding-inline-end:2px;font-weight:500;font-size:14px}
+.ab{font-size:15px;line-height:1.55;padding-top:10px}.ab b{font-weight:700}.ab i{font-style:normal;color:var(--mut)}.ab.dn2{font-size:14px;color:var(--mut);padding-top:4px}.ab.dn2 b{font-weight:500}
 .nm .s5 td{box-shadow:inset -4px 0 #f2f3f7;font-weight:700}.t .end td{border-bottom:2px solid #6b6f7d}
 .sc{overflow-x:auto;border-inline-start:1px solid #444857;overscroll-behavior-x:contain}.sc td,.sc th{text-align:center;min-width:42px}
 .sc :is(td,th):is(:nth-child(4),:nth-child(5)){min-width:34px;padding-inline:3px}.sc :is(td,th):nth-child(6){padding-inline-start:3px}
@@ -117,12 +118,13 @@ const jersey=j=>`<svg viewBox="0 0 100 118" width="112" role="img" aria-label="�
 const H=['','דק׳','נק׳','ריב׳','אס׳','חט׳','חס׳','איב׳','שדה','שלשות','עונשין','עב׳','+/-'],O=[2,3,4,5,6,8,9,10,7,11,12,1];
 const pc=(v,m)=>{const[a,b]=String(v).split('/').map(Number);return b>=m?a/b:-1};
 const val=(r,i)=>i==8?pc(r[8],8):i==9?pc(r[9],4):i==10?pc(r[10],5):+r[i];
+const miss=t=>`${t.out?.length?`<p class="ab"><b>חסרים:</b> ${t.out.map(x=>`<span>${esc(x[0])}${x[1]?` <i>(${esc(x[1])})</i>`:''}</span>`).join(', ')}</p>`:''}${t.dnp?.length?`<p class="ab dn2"><b>לא שותפו:</b> ${t.dnp.map(x=>`<span>${esc(x)}</span>`).join(', ')}</p>`:''}`;
 const s5=(t,i)=>i<t.five?` class="s5${i==t.five-1?' end':''}"`:'';
 const box=T=>{const all=T.flatMap(t=>t.rows),best={};for(const i of[2,3,4,5,6,8,9,10,12])best[i]=Math.max(...all.map(r=>val(r,i)));
 return T.map(t=>{const s=[0,0,...t.totals];
 const tot=i=>t.rows.map(r=>r[i].split('/').map(Number)).reduce((a,b)=>[a[0]+b[0],a[1]+b[1]]).join('/');
 const cell=(r,i)=>{let v=i==12&&+r[i]>0?'+'+r[i]:r[i];if(v=='0/0')v='-';const p=pc(r[8],10),c=best[i]>0&&val(r,i)==best[i]?'top':i==8&&p>=0&&p<=.34?'low':'';return`<td><bdi dir="ltr" class="${c}">${esc(v)}</bdi></td>`};
-return`<div class="th"><span class="pl" style="${st(t.team)}">${esc(t.team)}</span>${TN[t.team]}</div><div class="t"><div class="nm"><table><tr><th>שחקן</th></tr>${t.rows.map((r,i)=>`<tr${s5(t,i)}><td>${esc(r[0])}</td></tr>`).join('')}<tr class="sum"><td>סה״כ</td></tr></table></div><div class="sc" tabindex="0"><table><tr>${O.map(i=>`<th><bdi dir="${i==12?'ltr':'rtl'}">${H[i]}</bdi></th>`).join('')}</tr>${t.rows.map((r,n)=>`<tr${s5(t,n)}>${O.map(i=>cell(r,i)).join('')}</tr>`).join('')}<tr class="sum">${O.map(i=>`<td><bdi dir="ltr">${i>=8&&i<=10?tot(i):i==11?t.rows.reduce((a,r)=>a+ +r[11],0):i==1||i==12?'':esc(s[i])}</bdi></td>`).join('')}</tr></table></div></div>`}).join('')+`<p class="sub" style="margin-top:10px">${T.some(t=>t.five)?'פס לבן ליד השם: החמישייה שפתחה. ':''}כתום עם קו: הנתון הטוב במשחק. אדום: ערב קשה מהשדה. הטבלה נגללת לצדדים.</p>`};
+return`<div class="th"><span class="pl" style="${st(t.team)}">${esc(t.team)}</span>${TN[t.team]}</div><div class="t"><div class="nm"><table><tr><th>שחקן</th></tr>${t.rows.map((r,i)=>`<tr${s5(t,i)}><td>${esc(r[0])}</td></tr>`).join('')}<tr class="sum"><td>סה״כ</td></tr></table></div><div class="sc" tabindex="0"><table><tr>${O.map(i=>`<th><bdi dir="${i==12?'ltr':'rtl'}">${H[i]}</bdi></th>`).join('')}</tr>${t.rows.map((r,n)=>`<tr${s5(t,n)}>${O.map(i=>cell(r,i)).join('')}</tr>`).join('')}<tr class="sum">${O.map(i=>`<td><bdi dir="ltr">${i>=8&&i<=10?tot(i):i==11?t.rows.reduce((a,r)=>a+ +r[11],0):i==1||i==12?'':esc(s[i])}</bdi></td>`).join('')}</tr></table></div></div>${miss(t)}`}).join('')+`<p class="sub" style="margin-top:10px">${T.some(t=>t.five)?'פס לבן ליד השם: החמישייה שפתחה. ':''}כתום עם קו: הנתון הטוב במשחק. אדום: ערב קשה מהשדה. הטבלה נגללת לצדדים.</p>`};
 const qh=(q,t,p='')=>`<div class="qh">${q?`<i>${q}</i>`:''}<h2>${t}</h2>${p?`<p>${p}</p>`:''}</div>`;
 
 let D,IDX=[],seen,shown;
@@ -164,7 +166,7 @@ if(locked().length||W.length)H+=`<section>${qh('Q1','לפני הכול')}${locke
 H+=`<section>${qh('Q2','סיפורי הלילה')}<div id="stories"></div></section><section>${qh('Q3','המשחקים','מהגדולים לקטנים')}<div id="games"></div></section><section>${qh('Q4','דופק הליגה')}<div class="lg" style="margin-top:0"><h3>מי בפורמה ומי בצרות</h3><div id="pulse"></div></div>${D.injuries?`<div class="lg"><h3>פציעות שחשוב לדעת</h3><p>${num(D.injuries)}</p></div>`:''}<div class="two lg"><div><h3>מערב</h3><div id="west"></div></div><div><h3>מזרח</h3><div id="east"></div></div></div><p class="sub" id="star" style="margin-top:10px">* המאזן שלפני המשחק של הלילה, כדי לא לגלות תוצאה.</p></section>`;
 if(D.top10)H+=`<section>${qh('OT','עשרת המהלכים')}<div class="vid" id="top10"></div></section>`;
 if(D.tonight?.length)H+=`<section>${qh('','הלילה','שעון ישראל')}${D.tonight.map(t=>`<div class="row" style="${st(t[2])}"><i></i>${esc(t[0])}<b>${esc(t[1])}</b></div>`).join('')}</section>`;
-H+=`<p class="sub" style="padding:0 16px 40px">זה הכול להבוקר. הנתונים מ-ESPN, הסרטונים מערוצי ה-NBA ביוטיוב. גרסה <bdi>1.1</bdi></p>`;
+H+=`<p class="sub" style="padding:0 16px 40px">זה הכול להבוקר. הנתונים מ-ESPN, הסרטונים מערוצי ה-NBA ביוטיוב. גרסה <bdi>1.2</bdi></p>`;
 $('app').innerHTML=H;
 for(const g of locked())$('b-'+g.id).onclick=()=>{seen.has(g.id)?seen.delete(g.id):seen.add(g.id);save();dyn()};
 for(const g of W){$('s-'+g.id).onclick=()=>{shown.add(g.id);save();dyn();$('h-'+g.id).textContent='אראה, תסתיר לי'};$('h-'+g.id).onclick=()=>{shown.delete(g.id);save();dyn();$('h-'+g.id).textContent='מוסתר. צפייה נעימה'}}

@@ -17,6 +17,28 @@ TEAM = {"ATL": "אטלנטה|הוקס|Hawks", "BOS": "בוסטון|סלטיקס|
         "ORL": "אורלנדו|מג׳יק|Magic", "PHI": "פילדלפיה|פילי|סיקסרס|76|Sixers|Philadelphia", "PHX": "פיניקס|סאנס|Suns", "POR": "פורטלנד|בלייזרס|Blazers|Portland",
         "SAC": "סקרמנטו|קינגס|Kings|Sacramento", "SAS": "סן אנטוניו|ספרס|Spurs", "TOR": "טורונטו|ראפטורס|Raptors", "UTA": "יוטה|ג׳אז|Jazz", "WAS": "וושינגטון|וויזארדס|Wizards"}
 err, warn = [], []
+PART = {"Achilles": "אכילס", "Ankle": "קרסול", "Foot": "כף רגל", "Toe": "בוהן", "Heel": "עקב", "Knee": "ברך", "Leg": "רגל", "Lower Leg": "שוק", "Calf": "שוק", "Shin": "שוק", "Thigh": "ירך",
+        "Quadriceps": "ירך קדמית", "Quad": "ירך קדמית", "Hamstring": "ירך אחורית", "Groin": "מפשעה", "Adductor": "מפשעה", "Hip": "מפרק ירך", "Abdomen": "בטן", "Oblique": "בטן", "Back": "גב", "Lower Back": "גב",
+        "Ribs": "צלעות", "Rib": "צלעות", "Chest": "חזה", "Pectoral": "חזה", "Shoulder": "כתף", "Elbow": "מרפק", "Forearm": "אמה", "Wrist": "שורש כף היד", "Hand": "כף יד", "Finger": "אצבע", "Thumb": "אגודל",
+        "Neck": "צוואר", "Head": "ראש", "Concussion": "זעזוע מוח", "Face": "פנים", "Nose": "אף", "Eye": "עין", "Illness": "מחלה", "Rest": "מנוחה", "Suspension": "השעיה", "Personal": "סיבה אישית",
+        "Coach's Decision": "החלטת מאמן", "Not Injury Related": "לא פציעה"}
+MORE = {"Surgery": "ניתוח", "Fracture": "שבר", "Ruptured": "קרע", "Tear": "קרע", "Torn": "קרע"}
+def absent(e, g, t, rs):
+    """Who missed the game: [[name, reason]] from the injury report, and [name] the coach left on the bench"""
+    played, dnp, why = {r[0] for r in rs}, g.get("dnp", {}).get(t, []), g.get("why", {})
+    rep = {x[0]: x for x in g.get("out", {}).get(t, []) if x[0] not in played}
+    for n in dnp:
+        if n not in rep and why.get(n) and "COACH" not in why[n].upper(): rep[n] = [n, "Out", "", "", ""]
+    bench = [n for n in dnp if n not in rep]
+    allhe = [heb(n) for n in list(played) + list(rep) + bench]
+    show = lambda n: full(n) if allhe.count(heb(n)) > 1 else heb(n)
+    out = []
+    for n, _, part, more, _ in rep.values():
+        if part not in PART: warn.append(f"{e['id']}: no Hebrew for the reason of {n}: {part or why.get(n, '')!r}, only the name is shown (add to PART)")
+        out.append([show(n), ", ".join(x for x in (PART.get(part), MORE.get(more)) if x)])
+    for n in list(rep) + bench:
+        if n not in names: err.append(f'name missing in tools/names.json: "{n}"')
+    return {"out": out, "dnp": [show(n) for n in bench]}
 if not raw or not ed:
     sys.exit("missing raw or edit file for " + day)
 if not raw.get("ready") and not partial:
@@ -53,7 +75,7 @@ for e in ed["games"]:
             if len(five) != 5 or {r[0] for r in rs[:5]} != set(five): warn.append(f"{e['id']}: no clear starting five for {t}"); five = []
             for r in rs:
                 if r[0] not in names: err.append(f'name missing in tools/names.json: "{r[0]}"')
-            o["box"].append({"team": t, "totals": [sc] + tt, "five": len(five), "rows": [[(heb(r[0]) if last.count(heb(r[0])) == 1 else names.get(r[0], {}).get("i", "") + heb(r[0]))] + r[1:] for r in rs]})
+            o["box"].append({"team": t, "totals": [sc] + tt, "five": len(five), **absent(e, g, t, rs), "rows": [[(heb(r[0]) if last.count(heb(r[0])) == 1 else names.get(r[0], {}).get("i", "") + heb(r[0]))] + r[1:] for r in rs]})
     elif not partial:
         err.append(e["id"] + ": no box score")
     o["players"] = []
@@ -77,7 +99,7 @@ for g in lockedg:
     rg = next(x for x in raw["games"] if pair(x) == {g["home"]["t"], g["away"]["t"]})
     for t in pair(rg):
         terms += TEAM[t].split("|") + [t]
-        ppl = [r[0] for r in rg.get("players", {}).get(t, [])] + rg.get("dnp", {}).get(t, [])
+        ppl = [r[0] for r in rg.get("players", {}).get(t, [])] + rg.get("dnp", {}).get(t, []) + [x[0] for x in rg.get("out", {}).get(t, [])]
         for n in ppl:
             terms += [n, n.split()[-1]] + [x for x in (names.get(n, {}).get("f"), names.get(n, {}).get("s")) if x]
     terms += ["דני", "לברון", "LeBron", "Deni"]

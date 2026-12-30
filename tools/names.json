@@ -8,6 +8,9 @@
 "Aaron Nesmith": {
 "s": "נסמית׳"
 },
+"Aaron Wiggins": {
+"s": "וויגינס"
+},
 "Aday Mara": {
 "s": "מארה"
 },
@@ -16,6 +19,9 @@
 },
 "Adou Thiero": {
 "s": "ת׳יירו"
+},
+"Ajay Mitchell": {
+"s": "מיטשל"
 },
 "Alex Caruso": {
 "s": "קרוזו"
@@ -44,6 +50,12 @@
 "Anthony Black": {
 "s": "בלאק"
 },
+"Ariel Hukporti": {
+"s": "הוקפורטי"
+},
+"Asa Newell": {
+"s": "ניואל"
+},
 "Austin Reaves": {
 "s": "ריבס"
 },
@@ -53,6 +65,12 @@
 "Bam Adebayo": {
 "s": "אדבאיו"
 },
+"Ben Sheppard": {
+"s": "שפרד"
+},
+"Ben Simmons": {
+"s": "סימונס"
+},
 "Bennett Stirtz": {
 "s": "סטירץ"
 },
@@ -61,6 +79,18 @@
 },
 "Bobby Portis": {
 "s": "פורטיס"
+},
+"Bogdan Bogdanovic": {
+"s": "בוגדנוביץ׳"
+},
+"Bogoljub Markovic": {
+"s": "מרקוביץ׳"
+},
+"Bradley Beal": {
+"s": "ביל"
+},
+"Branden Carlson": {
+"s": "קרלסון"
 },
 "Brandon Ingram": {
 "s": "אינגרם"
@@ -93,17 +123,29 @@
 "Caleb Wilson": {
 "s": "וילסון"
 },
+"Cam Christie": {
+"s": "כריסטי"
+},
 "Cam Spencer": {
 "s": "ספנסר"
 },
 "Cameron Boozer": {
 "s": "בוזר"
 },
+"Cameron Carr": {
+"s": "קאר"
+},
+"Caris LeVert": {
+"s": "לוורט"
+},
 "Carson Cooper": {
 "s": "קופר"
 },
 "Carter Bryant": {
 "s": "בראיינט"
+},
+"Cason Wallace": {
+"s": "וואלאס"
 },
 "Cedric Coward": {
 "s": "קאוורד"
@@ -113,6 +155,10 @@
 },
 "Clint Capela": {
 "s": "קאפלה"
+},
+"Coby White": {
+"s": "וייט",
+"f": "קובי וייט"
 },
 "Colin Castleton": {
 "s": "קסלטון"
@@ -145,11 +191,17 @@
 "Darius Acuff Jr.": {
 "s": "אקוף"
 },
+"Darius Garland": {
+"s": "גארלנד"
+},
 "Davion Mitchell": {
 "s": "מיטשל"
 },
 "Day'Ron Sharpe": {
 "s": "שארפ"
+},
+"De'Aaron Fox": {
+"s": "פוקס"
 },
 "De'Andre Hunter": {
 "s": "האנטר"
@@ -163,6 +215,9 @@
 },
 "Dennis Schroder": {
 "s": "שרודר"
+},
+"Dereck Lively II": {
+"s": "לייבלי"
 },
 "Desmond Bane": {
 "s": "ביין"
@@ -178,6 +233,9 @@
 },
 "Donovan Clingan": {
 "s": "קלינגן"
+},
+"Dorian Finney-Smith": {
+"s": "פיני-סמית׳"
 },
 "Dru Smith": {
 "s": "סמית׳"
@@ -197,6 +255,10 @@
 "Emanuel Sharp": {
 "s": "שארפ"
 },
+"Franz Wagner": {
+"s": "ואגנר",
+"f": "פרנץ ואגנר"
+},
 "Fred VanVleet": {
 "s": "ואן-פליט"
 },
@@ -208,6 +270,9 @@
 },
 "Giannis Antetokounmpo": {
 "s": "יאניס"
+},
+"Goga Bitadze": {
+"s": "ביטאדזה"
 },
 "Gradey Dick": {
 "s": "דיק"
@@ -224,6 +289,12 @@
 "Hannes Steinbach": {
 "s": "שטיינבאך"
 },
+"Harrison Barnes": {
+"s": "בארנס"
+},
+"Henri Veesaar": {
+"s": "ווסאר"
+},
 "Isaac Okoro": {
 "s": "אוקורו"
 },
@@ -233,6 +304,9 @@
 "Isaiah Hartenstein": {
 "s": "הרטנשט׳",
 "f": "הרטנשטיין"
+},
+"Isaiah Jackson": {
+"s": "ג׳קסון"
 },
 "Isaiah Stewart": {
 "s": "סטיוארט"
@@ -258,8 +332,15 @@
 "Jae'Sean Tate": {
 "s": "טייט"
 },
+"Jaime Jaquez Jr.": {
+"s": "האקז"
+},
 "Jake LaRavia": {
 "s": "לה-רביה"
+},
+"Jalen Johnson": {
+"s": "ג׳ונסון",
+"f": "ג׳יילן ג׳ונסון"
 },
 "Jalen Pickett": {
 "s": "פיקט"
@@ -267,14 +348,30 @@
 "Jalen Slawson": {
 "s": "סלאוסון"
 },
+"Jalen Smith": {
+"s": "סמית׳"
+},
 "Jalen Suggs": {
 "s": "סאגס"
+},
+"Jalen Williams": {
+"s": "וויליאמס",
+"f": "ג׳יילן וויליאמס"
+},
+"Jalen Wilson": {
+"s": "וילסון"
 },
 "Jamal Cain": {
 "s": "קיין"
 },
+"Jarace Walker": {
+"s": "ווקר"
+},
 "Jared McCain": {
 "s": "מקיין"
+},
+"Jarred Vanderbilt": {
+"s": "ונדרבילט"
 },
 "Jase Richardson": {
 "s": "ריצ׳רדסון"
@@ -285,14 +382,27 @@
 "Jay Huff": {
 "s": "האף"
 },
+"Jayden Quaintance": {
+"s": "קוויינטנס"
+},
+"Jaylen Brown": {
+"s": "בראון"
+},
 "Jaylen Wells": {
 "s": "וולס"
+},
+"Jaylin Williams": {
+"s": "וויליאמס",
+"f": "ג׳יילין וויליאמס"
 },
 "Jerami Grant": {
 "s": "גרנט"
 },
 "Jericho Sims": {
 "s": "סימס"
+},
+"Jett Howard": {
+"s": "הווארד"
 },
 "Jevon Carter": {
 "s": "קרטר",
@@ -307,8 +417,17 @@
 "Johnny Furphy": {
 "s": "פרפי"
 },
+"Jonathan Isaac": {
+"s": "אייזק"
+},
+"Jordan Hawkins": {
+"s": "הוקינס"
+},
 "Jordan McLaughlin": {
 "s": "מקלוקלין"
+},
+"Jordan Miller": {
+"s": "מילר"
 },
 "Jordan Poole": {
 "s": "פול"
@@ -337,14 +456,24 @@
 "Justin Edwards": {
 "s": "אדוארדס"
 },
+"Karim Lopez": {
+"s": "לופס"
+},
 "Kasparas Jakucionis": {
 "s": "יקוצ׳יוניס"
 },
 "Keaton Wagler": {
 "s": "ווגלר"
 },
+"Keegan Murray": {
+"s": "מאריי"
+},
 "Kel'el Ware": {
 "s": "וור"
+},
+"Keldon Johnson": {
+"s": "ג׳ונסון",
+"f": "קלדון ג׳ונסון"
 },
 "Kelly Oubre Jr.": {
 "s": "אובריי"
@@ -365,6 +494,9 @@
 "s": "פורטר",
 "f": "פורטר ג׳וניור"
 },
+"Kevon Looney": {
+"s": "לוני"
+},
 "Kingston Flemings": {
 "s": "פלמינגס"
 },
@@ -374,15 +506,36 @@
 "Kobe Sanders": {
 "s": "סנדרס"
 },
+"Kon Knueppel": {
+"s": "קניפל"
+},
+"Kris Murray": {
+"s": "מאריי"
+},
+"Kyle Kuzma": {
+"s": "קוזמה"
+},
+"Kyrie Irving": {
+"s": "קיירי"
+},
 "Labaron Philon Jr.": {
 "s": "פילון"
 },
 "Larry Nance Jr.": {
 "s": "ננס"
 },
+"Lawson Lovering": {
+"s": "לאברינג"
+},
 "LeBron James": {
 "s": "לברון",
 "f": "לברון"
+},
+"Leaky Black": {
+"s": "בלאק"
+},
+"Leonard Miller": {
+"s": "מילר"
 },
 "Liam McNeeley": {
 "s": "מקנילי"
@@ -398,6 +551,12 @@
 },
 "Malik Monk": {
 "s": "מונק"
+},
+"Maliq Brown": {
+"s": "בראון"
+},
+"Marcus Sasser": {
+"s": "סאסר"
 },
 "Marcus Smart": {
 "s": "סמארט"
@@ -417,6 +576,12 @@
 "Maxime Raynaud": {
 "s": "ריינו"
 },
+"Micah Peavy": {
+"s": "פיבי"
+},
+"Micah Potter": {
+"s": "פוטר"
+},
 "Mikel Brown Jr.": {
 "s": "בראון",
 "f": "מיקל בראון"
@@ -427,8 +592,17 @@
 "Moritz Wagner": {
 "s": "וגנר"
 },
+"Mouhamed Gueye": {
+"s": "גיי"
+},
+"Moussa Cisse": {
+"s": "סיסה"
+},
 "Moussa Diabate": {
 "s": "דיאבטה"
+},
+"Myles Turner": {
+"s": "טרנר"
 },
 "Myron Gardner": {
 "s": "גרדנר"
@@ -445,6 +619,9 @@
 },
 "Nic Claxton": {
 "s": "קלקסטון"
+},
+"Nick Richards": {
+"s": "ריצ׳רדס"
 },
 "Nickeil Alexander-Walker": {
 "s": "אלכס׳-ווקר",
@@ -468,6 +645,12 @@
 "Noah Clowney": {
 "s": "קלאוני"
 },
+"Noah Penda": {
+"s": "פנדה"
+},
+"Nolan Traore": {
+"s": "טראורה"
+},
 "Norman Powell": {
 "s": "פאוול"
 },
@@ -482,6 +665,12 @@
 },
 "Ousmane Dieng": {
 "s": "דיאנג"
+},
+"P.J. Washington": {
+"s": "וושינגטון"
+},
+"Paolo Banchero": {
+"s": "בנקרו"
 },
 "Pascal Siakam": {
 "s": "סיאקאם"
@@ -501,17 +690,32 @@
 "Quentin Grimes": {
 "s": "גריימס"
 },
+"Quenton Jackson": {
+"s": "ג׳קסון"
+},
+"Quinten Post": {
+"s": "פוסט"
+},
+"RayJ Dennis": {
+"s": "דניס"
+},
 "Reed Sheppard": {
 "s": "שפרד"
 },
 "Robert Williams III": {
 "s": "וויליאמס"
 },
+"Royce O'Neale": {
+"s": "או׳ניל"
+},
 "Ryan Conwell": {
 "s": "קונוול"
 },
 "Ryan Kalkbrenner": {
 "s": "קלקברנר"
+},
+"Ryan Rollins": {
+"s": "רולינס"
 },
 "Sandro Mamukelashvili": {
 "s": "ממוקלש׳"
@@ -528,12 +732,18 @@
 "Sergio de Larrea": {
 "s": "דה לאראה"
 },
+"Shaedon Sharpe": {
+"s": "שארפ"
+},
 "Shai Gilgeous-Alexander": {
 "s": "שיי",
 "f": "גילג׳ס-אלכסנדר"
 },
 "Sidy Cissoko": {
 "s": "סיסוקו"
+},
+"Simone Fontecchio": {
+"s": "פונטקיו"
 },
 "Sion James": {
 "s": "ג׳יימס"
@@ -547,14 +757,29 @@
 "T.J. McConnell": {
 "s": "מקונל"
 },
+"Tari Eason": {
+"s": "איסון"
+},
+"Tarik Biberovic": {
+"s": "ביברוביץ׳"
+},
+"Tarris Reed Jr.": {
+"s": "ריד"
+},
 "Taylor Hendricks": {
 "s": "הנדריקס"
+},
+"Thomas Sorber": {
+"s": "סורבר"
 },
 "Tidjane Salaun": {
 "s": "סלאון"
 },
 "Tim Hardaway Jr.": {
 "s": "הארדוואי"
+},
+"Tobi Lawal": {
+"s": "לוואל"
 },
 "Tobias Harris": {
 "s": "האריס"
@@ -571,11 +796,17 @@
 "Tristan da Silva": {
 "s": "דה סילבה"
 },
+"Ty Jerome": {
+"s": "ג׳רום"
+},
 "Tyler Bilodeau": {
 "s": "בילודו"
 },
 "Tyler Herro": {
 "s": "הירו"
+},
+"Tyrese Haliburton": {
+"s": "הליברטון"
 },
 "Tyrese Maxey": {
 "s": "מקסי"
@@ -586,6 +817,9 @@
 "Victor Wembanyama": {
 "s": "וומבניאמה"
 },
+"Vit Krejci": {
+"s": "קרייצ׳י"
+},
 "Walker Kessler": {
 "s": "קסלר"
 },
@@ -595,6 +829,9 @@
 "Wendell Carter Jr.": {
 "s": "קרטר",
 "i": "ו. "
+},
+"Yang Hansen": {
+"s": "יאנג"
 },
 "Yanic Konan Niederhauser": {
 "s": "נידרהאוזר"
@@ -610,6 +847,9 @@
 },
 "Zach LaVine": {
 "s": "לאווין"
+},
+"Zeke Nnaji": {
+"s": "נאג׳י"
 },
 "Ziaire Williams": {
 "s": "וויליאמס"
