@@ -38,12 +38,13 @@ def game(eid):
             "t": ab(c["team"]), "s": int(c["score"]),
             "q": [int(float(x.get("displayValue") or x.get("value") or 0)) for x in c.get("linescores", [])],
         }
-    g["players"], g["dnp"], g["starters"], g["why"], g["out"] = {}, {}, {}, {}, {}
+    g["players"], g["dnp"], g["starters"], g["why"], g["out"], g["jersey"] = {}, {}, {}, {}, {}, {}
     for side in d["boxscore"].get("players", []):
         t, st = ab(side["team"]), side["statistics"][0]
         lab, rows = st["labels"], []
         for a in st["athletes"]:
             name = a["athlete"]["displayName"]
+            if a["athlete"].get("jersey"): g["jersey"][name] = str(a["athlete"]["jersey"])
             if a.get("didNotPlay") or not a.get("stats"):
                 g["dnp"].setdefault(t, []).append(name)
                 if a.get("reason"): g["why"][name] = a["reason"]
@@ -153,6 +154,16 @@ def main():
         c = {x["homeAway"]: ab(x["team"]) for x in e["competitions"][0]["competitors"]}
         t = datetime.fromisoformat(e["date"].replace("Z", "+00:00")).astimezone(IL)
         out["tonight"].append([c["away"], c["home"], t.strftime("%Y-%m-%d %H:%M")])
+    out["status"] = {}  # league injury report, only the reader's two players: name -> [status, body part, detail]
+    try:
+        for side in js(API + "injuries").get("injuries", []):
+            for x in side.get("injuries", []):
+                n = (x.get("athlete") or {}).get("displayName")
+                if n in ("Deni Avdija", "LeBron James"):
+                    y = x.get("details") or {}
+                    out["status"][n] = [x.get("status", ""), y.get("type", ""), y.get("detail", "")]
+    except Exception as ex:
+        print("injury report:", repr(ex))  # nice to have, never holds the edition back
     out["videos"] = videos(old.get("videos", []), (us + timedelta(hours=22)).strftime("%Y-%m-%dT%H:%M"))
     out["ready"] = bool(out["games"]) and len(out["games"]) == out["scheduled"] and not out["problems"] or out["scheduled"] == 0
     os.makedirs(os.path.dirname(path), exist_ok=True)

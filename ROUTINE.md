@@ -21,12 +21,14 @@ On days they did not play they may be mentioned, unless their previous game is f
 
 ## What goes in
 - `games`: every game, biggest first. Id is WINNER-LOSER. 3-4 big games get 2-3 sentences and a video, the rest one or two sentences. Three standout `players` each, both teams when deserved: full box style for a great night ("34 נק׳, 9 ריב׳, 7 אס׳, 13/18").
+- Deni (Portland) and LeBron (Philadelphia) are always in `players` of their game when they played, first. When one did not play, the page itself says so next to the button; do not write it anywhere outside the locked game.
 - `chips`: only when there is something worth it. Labels: "המספר", "ערב קשה" (third value 1), "הכריע".
 - `watch`: 0-2 games, never the hero, never his teams. Rating 1-5 from `excitement` (compare the night's games), `leadChanges`, `winnerTrailedBy`, `marginWith5Left`, overtime, and buzz (views per hour of its videos, headlines). `why` must not hint who won or how. `how`: "מומלץ: תקציר 10 דקות בליג פס" or "מומלץ: אול פוזשנס, כ-40 דקות" for a classic.
 - `hero`: the night's main story from an open game. `jersey` has the player's Latin surname in capitals, his number and the team's two colours.
+- `story`: the 60 second story, open games only, never a `watch` game. `player`: the player of the night, not the hero's player if there is another good one: `game`, `t`, `title` (up to 5 words), 3 `nums`, one sentence `text`, and `jersey` in the form of the hero's (the number is in raw `jersey`). `number`: a stat that makes you say wow: `game`, `t`, `who` (full name in Hebrew), `big` ("7/7", "18"), `label` (what the number is), `text` (the game and the context). Check every number against the box score. Put `t` (team) on one "up" and one "dn" item of `pulse`: these two are shown in the story.
 - `stories`: 2-3. News and storylines, not a repeat of a game summary. `pulse`: 3-5 of who is hot and who is in trouble. `injuries`: 1-2 sentences, stars only.
 - `video`: [id, short Hebrew title, length if known], from `videos` in raw. Player clips and endings, 2-9 minutes. Never "FULL GAME HIGHLIGHTS" or "EXTENDED" (blocked in Israel), never the Nightly Recap. `top10`: the id of "Top 10 Plays of the Night", or null.
-- `tonight`: Portland and Philadelphia first ("דני מול יוטה", "פילי בפיניקס"), then 1-3 good games, Israel time.
+- Tonight's games are filled in by themselves from raw (all of them, with a warning if Deni or LeBron is hurt). Leave `tonight` out of the edit file. Never write about such an injury elsewhere before their last game is opened.
 - `line`: one sentence for the "what did I miss" list.
 Reading time of the whole page: 5-6 minutes.
 

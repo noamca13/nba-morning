@@ -23,6 +23,7 @@ PART = {"Achilles": "אכילס", "Ankle": "קרסול", "Foot": "כף רגל", 
         "Neck": "צוואר", "Head": "ראש", "Concussion": "זעזוע מוח", "Face": "פנים", "Nose": "אף", "Eye": "עין", "Illness": "מחלה", "Rest": "מנוחה", "Suspension": "השעיה", "Personal": "סיבה אישית",
         "Coach's Decision": "החלטת מאמן", "Not Injury Related": "לא פציעה"}
 MORE = {"Surgery": "ניתוח", "Fracture": "שבר", "Ruptured": "קרע", "Tear": "קרע", "Torn": "קרע"}
+STAR = {"POR": "Deni Avdija", "PHI": "LeBron James"}
 def absent(e, g, t, rs):
     """Who missed the game: [[name, reason]] from the injury report, and [name] the coach left on the bench"""
     played, dnp, why = {r[0] for r in rs}, g.get("dnp", {}).get(t, []), g.get("why", {})
@@ -78,6 +79,18 @@ for e in ed["games"]:
             o["box"].append({"team": t, "totals": [sc] + tt, "five": len(five), **absent(e, g, t, rs), "rows": [[(heb(r[0]) if last.count(heb(r[0])) == 1 else names.get(r[0], {}).get("i", "") + heb(r[0]))] + r[1:] for r in rs]})
     elif not partial:
         err.append(e["id"] + ": no box score")
+    # his two players: did they play, and their line. The page shows an absence before the game is opened
+    for t in locks:
+        n = STAR[t]
+        if n in rows:
+            r = rows[n][1]
+            o.setdefault("star", {})[t] = {"n": [r[2], r[3], r[4]], "fg": r[8], "tp": r[9], "stl": r[5], "blk": r[6], "min": r[1]}
+            if rows[n][0] != t: err.append(f"{e['id']}: {n} is no longer in {t}")
+            if n not in [p[1] for p in e["players"]]: err.append(f"{e['id']}: {n} played and must be in players")
+        elif rows:
+            part = next((x[2] for x in g.get("out", {}).get(t, []) if x[0] == n), "")
+            o.setdefault("star", {})[t] = {"off": 1, "why": PART.get(part, "")}
+            if n not in g.get("dnp", {}).get(t, []) + [x[0] for x in g.get("out", {}).get(t, [])]: warn.append(f"{e['id']}: {n} is on no list of {t}, check that he is still there")
     o["players"] = []
     for t, n, line in e["players"]:
         o["players"].append([t, full(n), line])
@@ -118,6 +131,18 @@ if hero:
     if hero["game"] in hidden: err.append("hero is a locked game")
     if ids.get(hero["game"], {}).get("watch"): err.append("hero is a 'worth watching' game, it would give the result away")
     leak("hero", hero["title"], hero["sub"])
+story = ed.get("story") or {}
+for k in ("player", "number"):
+    x = story.get(k)
+    if not x: warn.append(f"story.{k} is missing, its screen is skipped"); continue
+    if x["game"] not in ids: err.append(f"story.{k}: unknown game"); continue
+    if x["game"] in hidden or ids[x["game"]].get("watch"): err.append(f"story.{k}: must come from an open game")
+    if x["t"] not in x["game"].split("-"): err.append(f"story.{k}: {x['t']} did not play in {x['game']}")
+    leak("story." + k, x)
+nums = {n: v for g in raw["games"] for n, v in g.get("jersey", {}).items()}
+for k, x in (("hero", hero or {}), ("story.player", story.get("player") or {})):
+    j = x.get("jersey")
+    if j and nums and str(j["num"]) not in [v for n, v in nums.items() if n.split()[-1].upper() == j["name"] or re.sub(r"[^A-Z]", "", n.upper()).endswith(re.sub(r"[^A-Z]", "", j["name"]))]: warn.append(f"{k}: jersey number {j['num']} of {j['name']} is not the one in raw")
 for k in ("stories", "pulse"):
     for i, x in enumerate(ed[k]):
         if x.get("lock"):
@@ -152,8 +177,20 @@ for w in sorted(set(warn)): print("CHECK:", w)
 if err:
     print("\n".join("ERROR: " + e for e in sorted(set(err)))); sys.exit(1)
 now = datetime.now(timezone.utc).isoformat(timespec="seconds")
-out = {"date": day, "built": now, "hero": hero, "games": games, "stories": ed["stories"], "pulse": ed["pulse"], "injuries": ed.get("injuries"),
-       "standings": {k: [r[:3] for r in v] for k, v in raw["standings"].items()}, "top10": ed.get("top10"), "tonight": ed.get("tonight", [])}
+# every game of the coming night, his teams first, with a warning when his player may miss it
+tonight = []
+for a, h, t in raw.get("tonight", []):
+    o = {"a": a, "h": h, "t": t[11:16], "at": t}
+    for k in MINE:
+        s = raw.get("status", {}).get(STAR[k])
+        if k in (a, h) and s and s[0].lower() not in ("active", "available", "probable"):
+            # hurt in a game he has not watched yet: the note waits until that game is opened
+            last = next((g["id"] for g in games if k in g.get("locks", []) and not g.get("star", {}).get(k, {}).get("off")), None)
+            o.setdefault("note", []).append({"who": k, "out": s[0].lower() == "out", "why": PART.get(s[1], ""), **({"lock": last} if last else {})})
+    tonight.append(o)
+tonight.sort(key=lambda o: (not {o["a"], o["h"]} & set(MINE), o["at"]))
+out = {"date": day, "built": now, "hero": hero, "story": story, "games": games, "stories": ed["stories"], "pulse": ed["pulse"], "injuries": ed.get("injuries"),
+       "standings": {k: [r[:3] for r in v] for k, v in raw["standings"].items()}, "top10": ed.get("top10"), "tonight": tonight}
 os.makedirs(R + "/data", exist_ok=True)
 idx = [x for x in load("data/index.json", []) if x["date"] != day] + [{"date": day, "line": ed["line"]}]
 idx.sort(key=lambda x: x["date"])

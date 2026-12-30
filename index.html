@@ -24,22 +24,7 @@ section{padding:0 16px;margin:0 0 44px}.sub{color:var(--mut);font-size:15px}
 .pl{display:inline-block;transform:skewX(-10deg);background:var(--a);border-bottom:3px solid var(--b);color:#fff;font:700 21px/1 var(--num);padding:7px 9px 5px;letter-spacing:.5px;direction:ltr}
 
 
-.arena{position:relative;overflow:hidden;background:radial-gradient(80% 42% at 84% 24%,#552583cc,transparent),radial-gradient(80% 42% at 10% 24%,#a50b28bb,transparent),#0c0d11;padding:0 16px 18px}
-.arena>svg{position:absolute;left:0;bottom:0;width:100%;height:270px}
-.arena::after{content:"";position:absolute;inset:auto 0 0;height:270px;background:linear-gradient(transparent 60%,#0c0d11cc)}
-.arena>div{position:relative;z-index:1}
-.cable{height:26px;width:44%;margin:auto;border-inline:2px solid #4b4f5c}
-.jumbo{background:#07080b;border:2px solid #4b4f5c;border-radius:6px;padding:10px 12px;box-shadow:0 16px 40px #000c}
-.jumbo header{display:flex;justify-content:space-between;font-size:14px;color:var(--mut)}
-.duel{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center}
-.duel b{font:900 clamp(60px,19vw,92px)/.95 var(--num);color:var(--acc);display:block}.duel span{font-weight:700}
-.fin{font:700 17px/1 var(--num);color:var(--mut)}
-.qs{display:grid;grid-template-columns:auto repeat(4,1fr);font:700 19px/1.4 var(--num);text-align:center;border-top:1px solid var(--line);margin-top:8px;padding-top:6px}
-.qs i{font-style:normal;color:var(--mut)}
-.floor{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:end;padding-top:96px}
 h1{font-weight:900;font-size:clamp(28px,8.4vw,42px);line-height:1.06;color:#fff;text-shadow:0 2px 14px #000c;text-wrap:balance}
-.floor p{font-weight:500;margin-top:6px;text-shadow:0 1px 8px #000}
-.floor svg{display:block;filter:drop-shadow(0 12px 14px #000a)}
 .strip{overflow:hidden;direction:ltr;background:#07080b;border-block:1px solid var(--line);margin-bottom:34px;scrollbar-width:none}
 .strip .run{display:flex;width:max-content;animation:run 32s linear infinite}
 @keyframes run{to{transform:translateX(-50%)}}
@@ -104,6 +89,50 @@ h1{font-weight:900;font-size:clamp(28px,8.4vw,42px);line-height:1.06;color:#fff;
 
 .note{margin:0;padding:10px 16px;background:#2a2110;color:#ffd48a;font-size:15px}
 .cu p{padding:8px 0;border-bottom:1px solid var(--line)}.cu b{color:var(--acc);margin-inline-end:8px}
+
+/* ---- the 60 second story */
+#sty .up{color:inherit}#sty .top{color:#fff;border:0;text-decoration:none}
+#sty{position:fixed;z-index:50;inset:0;background:#050609;display:none}#sty.on{display:block}
+#sty .fr{position:relative;height:100vh;height:100dvh;max-width:460px;margin:auto;overflow:hidden;background:var(--bg);font-size:17px;line-height:1.4;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;touch-action:none}
+#sty.bye{pointer-events:auto;transition:background .25s}#sty.bye .fr{transition:transform .25s ease-in;pointer-events:none}
+#sty .bars{direction:ltr;position:absolute;z-index:5;inset:10px 12px auto;display:flex;gap:4px}#sty .bars i{flex:1;height:4px;border-radius:2px;background:#ffffff45;overflow:hidden}#sty .bars b{display:block;height:100%;width:0;background:#fff}
+#sty .top{position:absolute;z-index:6;inset:16px 6px auto;display:flex;align-items:center}#sty .top span{margin-inline:10px auto;font-weight:500;font-size:14px;text-shadow:0 1px 4px #000}
+#sty .top button{width:46px;height:46px;border:0;background:none;display:grid;place-items:center;padding:0}
+#sty .z{position:absolute;inset:0;display:flex;flex-direction:column;padding:72px 24px 30px;overflow:hidden}#sty .z>*{position:relative;flex-shrink:0}
+#sty .k{font-weight:700;font-size:18px;color:var(--acc);margin-bottom:4px}#sty h2{font-weight:900;font-size:clamp(28px,8.6vw,38px);line-height:1.1;text-wrap:balance}#sty .p{color:#e2e2e6;font-size:18px;margin-top:10px}
+#sty .big{font:900 min(44vw,27vh,190px)/.8 var(--num);direction:ltr}#sty .mid{flex:1 0 auto!important;display:flex;flex-direction:column;justify-content:center;padding:14px 0}
+#sty .ct{position:absolute;inset:auto 0 0;width:100%;height:58%}#sty .fd{position:absolute;inset:0;background:linear-gradient(transparent 46%,#0c0d11f2 82%)}
+#sty .sco{display:inline-flex;align-items:center;gap:10px;direction:ltr;font:900 30px/1 var(--num);margin-top:14px}#sty .sco .pl{font-size:21px}
+#sty .up{animation:zup .55s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--d,0)*1s)}#sty .pop{animation:zpop .4s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--d,0)*1s)}
+@keyframes zup{from{opacity:0;transform:translateY(26px)}}@keyframes zpop{from{opacity:0;transform:scale(.2)}}
+#sty .stop .z *{animation-play-state:paused}#sty .fit .z *{animation:none!important}@media(prefers-reduced-motion:reduce){#sty .z *{animation:none!important}}
+#sty .res{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;flex:1 0 auto!important;align-content:space-evenly;margin-top:8px}#sty .res.one{grid-template-columns:1fr}
+#sty .res>div{display:grid;grid-template-columns:6px 1fr auto;column-gap:9px;align-items:center;border-bottom:1px solid #2f323e;padding:9px 0}#sty .res em{grid-row:span 2;align-self:stretch;background:linear-gradient(var(--a) 50%,var(--c) 50%)}
+#sty .res span{font-weight:700;font-size:17px;line-height:1.55;white-space:nowrap}#sty .res b{font:900 28px/1 var(--num);color:var(--acc);text-align:left}#sty .res .l{color:#a3a5b0;font-weight:400}#sty .res b.l{font-weight:700}
+#sty .one span{font-size:19px;line-height:1.4}#sty .one b{font-size:31px}
+#sty .duo{flex-direction:row;align-items:center;justify-content:space-between;gap:8px}#sty .jr{flex:none}#sty .jr svg{width:min(29vw,118px);height:auto}
+#sty .trio{display:grid;gap:min(2vh,16px)}#sty .trio div{display:flex;align-items:baseline;gap:14px}#sty .trio b{font:900 min(16vh,126px)/.82 var(--num);direction:ltr}#sty .trio span{font-weight:700;font-size:23px}
+#sty .q1{font-weight:700;font-size:19px}
+#sty .who{display:flex;align-items:center;gap:12px;margin-top:4px}#sty .who .pl{font-size:26px}
+#sty .balls{display:flex;flex-wrap:wrap;gap:7px;margin-top:22px}#sty .balls svg{flex:none;width:38px;height:38px}#sty .lb{font-weight:700;font-size:24px;line-height:1.25;margin-top:18px}
+#sty .hf{flex:1 0 auto!important;padding:20px 24px;display:flex;flex-direction:column;justify-content:center;gap:10px}#sty .hf:first-child{padding-top:66px}#sty .hf .n{font:900 min(16vh,124px)/.82 var(--num);direction:ltr;text-align:right}#sty .hf .q{font-weight:700;font-size:21px;line-height:1.3}
+#sty .pips{display:flex;gap:5px}#sty .pips i{flex:1;max-width:26px;height:12px;transform:skewX(-12deg)}
+#sty .vs{display:grid;gap:12px;justify-items:center}#sty .vs .pl{font-size:min(19vw,11vh,84px);padding:12px 20px 8px}#sty .vs .q{font:900 44px/1 var(--num);color:var(--mut)}
+#sty .mt{display:flex;gap:6px;margin-top:14px}#sty .mt i{width:40px;height:14px;background:var(--acc);transform:skewX(-14deg)}
+#sty .tn>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid #ffffff2b;padding:11px 0;font-weight:700;font-size:21px}#sty .tn b{font:900 36px/1 var(--num);color:var(--acc)}#sty .tn .s{font-weight:400;font-size:17px;color:#e2e2e6}
+.nt span{flex:1}.nt small{display:block;color:var(--acc);font-weight:500;font-size:14px;line-height:1.35}
+.off1{color:var(--acc)!important;font-weight:500}
+
+/* ---- the logo on the parquet */
+.arena{position:relative;padding:22px 16px 20px;text-align:center;background:linear-gradient(#0000 55%,#0005),url(wood.webp) 50% 0/520px}
+.arena .day{margin:0;font-weight:700;font-size:16px;color:#fff;text-shadow:0 1px 4px #0009}
+.logo{margin:14px auto 20px;width:min(56vw,236px)}.logo svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 3px 4px #2a140599)}
+.arena .go{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:420px;min-height:58px;margin:auto;font-size:20px;border-radius:12px}
+.arena .go svg{flex:none;width:28px;height:28px}.arena .go.seen{--e:#14161c;background:linear-gradient(#3a3e4c,#2a2d39);color:#fff}
+/* ---- stops */
+html{scroll-padding-top:12px}html.dn{scroll-snap-type:y mandatory}#here{position:absolute;top:12px;left:0;width:1px;height:1px;pointer-events:none;scroll-snap-align:start}
+.arena,.sn,.gm:not(.hid),.st{scroll-snap-align:start;scroll-snap-stop:always}
+.gm:first-child,.st:first-child,.qh+.lg.sn{scroll-margin-top:68px}.end{scroll-snap-align:end}
 </style>
 </head>
 <body><main id="app"><p style="padding:40px 16px">טוען את הבוקר...</p></main>
@@ -139,9 +168,11 @@ const vis=g=>g.locks?seen.has(g.id):!g.watch||shown.has(g.id);
 const locked=()=>D.games.filter(g=>g.locks);
 const okLock=x=>!x.lock||seen.has(x.lock);
 const matchup=g=>{const m=g.locks[0],o=g.home.t==m?g.away.t:g.home.t,n=t=>t=='POR'?'דני':t=='PHI'?'פילי':TN[t];return g.home.t==m?`${n(m)} מול ${n(o)}`:o=='POR'||o=='PHI'?`${n(m)} מול ${n(o)}`:`${n(m)} ב${TN[o]}`};
+// "דני לא שיחק (ברך)" when the player he watches the game for was out
+const WHO={POR:'דני',PHI:'לברון'},offs=g=>{const o=g.locks.filter(t=>g.star?.[t]?.off);return!o.length?'':o.length>1?'דני ולברון לא שיחקו':`${WHO[o[0]]} לא שיחק${g.star[o[0]].why?` (${g.star[o[0]].why})`:''}`},allOff=g=>g.locks.every(t=>g.star?.[t]?.off);
 const wl=g=>g.home.s>g.away.s?[g.home,g.away]:[g.away,g.home];
 
-const card=g=>{if(!vis(g))return g.locks?'':`<div class="gm" style="padding:16px 14px"><b>${TN[g.away.t]} - ${TN[g.home.t]}</b><p class="sub">מוסתר עד שתבחר ברבע הראשון</p></div>`;
+const card=g=>{if(!vis(g))return g.locks?'':`<div class="gm hid" style="padding:16px 14px"><b>${TN[g.away.t]} - ${TN[g.home.t]}</b><p class="sub">מוסתר עד שתבחר ברבע הראשון</p></div>`;
 const[w,l]=wl(g);return`<article class="gm"><div class="band"><div style="${st(w.t)}" data-g="${w.t}"><span>${TN[w.t]}</span><b>${+w.s}</b></div><div class="l" style="${st(l.t)}" data-g="${l.t}"><span>${TN[l.t]}</span><b>${+l.s}</b></div></div>${vid(g.video)}<p class="tx">${num(g.text)}</p><div class="pls">${g.players.map(p=>`<div style="${st(p[0])}"><i></i><b>${esc(p[1])}</b><span>${num(p[2])}</span></div>`).join('')}</div>${g.chips?.length?`<div class="chips">${g.chips.map(c=>`<span${c[2]?' class="bad"':''}><b>${esc(c[0])}:</b> ${num(c[1])}</span>`).join('')}</div>`:''}${g.box?`<details><summary class="more">בוקס סקור מלא</summary><div class="in">${box(g.box)}</div></details>`:'<p class="sub" style="padding:12px 14px 14px">הבוקס סקור המלא לא זמין למשחק הזה.</p>'}</article>`};
 
 // a game that is still hidden is taken out of both teams' records, so the table never gives it away
@@ -150,30 +181,89 @@ const rows=a=>a.map((r,i)=>{const p=pre[r[0]]||[0,0],w=r[1]-p[0],l=r[2]-p[1];ret
 $('west').innerHTML=rows(D.standings.west);$('east').innerHTML=rows(D.standings.east);$('star').hidden=!Object.keys(pre).length};
 
 const dyn=()=>{ // everything that depends on what was already watched
-$('games').innerHTML=[...locked(),...D.games.filter(g=>!g.locks)].map(card).join('');
+$('games').innerHTML=[...locked(),...D.games.filter(g=>!g.locks&&vis(g)),...D.games.filter(g=>!g.locks&&!vis(g))].map(card).join('');
 const tk=D.games.filter(vis).map(g=>{const[w,l]=wl(g);return`<div><span class="w tb" style="${st(w.t)}">${w.t}</span><span class="w">${+w.s}</span><span class="l tb" style="${st(l.t)}">${l.t}</span><span class="l">${+l.s}</span></div>`}).join('');
 $('strip').innerHTML=`<div class="run">${tk.repeat(D.games.length<5?4:2)}</div>`;
 $('stories').innerHTML=D.stories.filter(okLock).map(s=>`<div class="st" style="${st(s.team)}" data-g="${esc(s.team)}"><h3>${num(s.title)}</h3>${s.nums?`<div class="tri">${s.nums.map(n=>`<div><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join('')}</div>`:''}<p>${num(s.text)}</p>${vid(s.video)}</div>`).join('');
 $('pulse').innerHTML=D.pulse.filter(okLock).map(p=>`<div class="ev"><b class="${p.dir=='dn'?'dn':'up'}">${esc(p.tag)}</b><p>${num(p.text)}</p></div>`).join('');
-stand();
-for(const g of locked()){const b=$('b-'+g.id),on=seen.has(g.id);b.textContent='ראיתי';b.setAttribute('aria-pressed',on);b.parentElement.querySelector('.sub').textContent=on?'פתוח ברבע השלישי':'נעול עד שתראה'}
+stand();nite();
+for(const g of locked()){const b=$('b-'+g.id),on=seen.has(g.id);const no=offs(g),q=b.parentElement.querySelector('.sub');b.textContent=allOff(g)?'תגלה לי':'ראיתי';b.setAttribute('aria-pressed',on);q.textContent=on?'פתוח ברבע השלישי':no||'נעול עד שתראה';q.classList.toggle('off1',!!no&&!on)}
 for(const g of D.games.filter(g=>g.watch&&!g.locks)){const on=shown.has(g.id);const s=$('s-'+g.id),h=$('h-'+g.id),off=hid.has(g.id);s.textContent=off?'ראיתי':'תגלה לי';h.textContent='תסתיר לי';s.setAttribute('aria-pressed',on);h.setAttribute('aria-pressed',off&&!on);s.classList.toggle('alt',!off);h.classList.toggle('off',on)}
 const t=$('top10');if(t){const open=locked().every(vis);if(open&&!t.dataset.on){t.dataset.on=1;t.classList.add('on');t.innerHTML=frame(D.top10[0],'עשרת המהלכים')}else if(!open){delete t.dataset.on;t.classList.remove('on');t.innerHTML='<span>נעול, כי דני או פילי יכולים להופיע כאן.<br>ייפתח אחרי שתלחץ "ראיתי" על המשחקים שלהם.</span>'}}};
 
-const page=()=>{const h=D.hero,hg=h&&G(h.game),today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jerusalem'}),dd=D.date.split('-').reverse().map((x,i)=>i==2?x.slice(2):x).join('.');
+// ---- the 60 second story: built from the same data, only from games that are already open
+const court=c=>`<svg ${c} viewBox="0 0 680 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="w" y2="1" x2="0"><stop stop-color="#8d5a2b"/><stop offset="1" stop-color="#dba566"/></linearGradient></defs><path fill="url(#w)" d="M90 40h500l250 260H-160z"/><g stroke="#7a4a20" stroke-opacity=".35" stroke-width="2"><path d="M140 40 -60 300M190 40 40 300M240 40 140 300M290 40 240 300M340 40V300M390 40 440 300M440 40 540 300M490 40 640 300M540 40 740 300"/></g><g fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="4"><path d="M110 52h460"/><path d="M255 52 215 150h250L425 52"/><ellipse cx="340" cy="150" rx="125" ry="34"/><path d="M150 52C90 290 590 290 530 52"/></g></svg>`;
+const sty=document.createElement('div');sty.id='sty';sty.setAttribute('role','dialog');sty.setAttribute('aria-label','הלילה ב-60 שניות');sty.innerHTML='<div class="fr"></div>';document.body.append(sty);
+const fr=sty.firstChild,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let S=[],at=-1,ms=0,prev=0,off=false,held=false,down=0,x0=0;
+const u=(d,h)=>`<div class="up" style="--d:${d}">${h}</div>`,plt=t=>`<span class="pl" style="${st(t)}">${esc(t)}</span>`;
+const light=c=>{const n=parseInt(c.slice(1),16);return(n>>16)*.3+(n>>8&255)*.6+(n&255)*.1>38};
+const col=t=>{const c=C[t]||['#33373d','#c4ced4'];return light(c[0])?c[0]:c[1]};
+const sco=g=>{const[w,l]=wl(g);return`<div class="sco">${plt(w.t)}<span>${+w.s}-${+l.s}</span>${plt(l.t)}</div>`};
+const ball=(d,hit)=>`<svg class="pop" style="--d:${d}" width="38" height="38" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="27" fill="${hit?'#ff7f2a':'none'}" stroke="${hit?'none':'#8b8e9b'}" stroke-width="3"/>${hit?'<path d="M30 3v54M3 30h54M11 11q15 19 0 38M49 11q-15 19 0 38" fill="none" stroke="#5a2406" stroke-width="2.600"/>':''}</svg>`;
+const pips=(tag,c,d)=>{const a=/^(\d+)\/(\d+)$/.exec(tag),b=/^[WL](\d+)$/.exec(tag),n=a?+a[2]:b?+b[1]:0;return n&&n<=12?`<div class="pips" aria-hidden="true">${[...Array(n)].map((_,i)=>`<i class="pop" style="background:${a&&i>=+a[1]?'#ffffff40':c};--d:${d+i*.09}"></i>`).join('')}</div>`:''};
+const slides=()=>{const R=[],h=D.hero,hg=h&&G(h.game),open=D.games.filter(vis),sy=D.story||{};
+if(hg&&vis(hg)){const n=/^(\d+) נק׳/.exec(h.sub||'');const[w,l]=wl(hg);
+R.push([8,`<div class="z" style="background:radial-gradient(90% 50% at 80% 12%,${col(w.t)}cc,transparent),radial-gradient(80% 45% at 5% 20%,${col(l.t)}88,transparent),#0c0d11">${court('class="ct" style="position:absolute"')}<div class="fd" style="position:absolute"></div><p class="k up">הסיפור של הלילה</p><div class="mid" style="flex-direction:row;align-items:center;gap:20px">${h.jersey?`<div class="pop" style="--d:.15;flex:none">${jersey(h.jersey)}</div>`:''}${n?`<div class="up" style="--d:.35;text-align:center;flex:none"><div class="big" data-n="${n[1]}">${n[1]}</div><b style="font-size:21px">נקודות</b></div>`:''}</div>${u(.7,`<h2>${num(h.title)}</h2>`)}${u(1,`<p class="p">${num(h.sub)}</p>`)}${u(1.2,sco(hg))}</div>`])}
+for(const g of locked().filter(vis)){const m=g.locks[0],d=g.locks.includes('POR')&&g.star?.POR&&!g.star.POR.off?g.star.POR:null,no=offs(g);
+const rows=`<div class="mid tn">${g.players.map((p,i)=>`<div class="up" style="--d:${.4+i*.2};flex-wrap:wrap"><span>${esc(p[1])}</span><span class="s">${num(p[2])}</span></div>`).join('')}</div>`;
+const deni=d&&`<div class="mid duo"><div class="trio">${[[d.n[0],'נקודות'],[d.n[1],'ריבאונדים'],[d.n[2],'אסיסטים']].map((x,i)=>`<div class="up" style="--d:${.4+i*.3}"><b data-n="${+x[0]}">${+x[0]}</b><span>${x[1]}</span></div>`).join('')}</div><div class="pop jr" style="--d:.3">${jersey({name:'AVDIJA',num:'8',body:'#1a1a1f',trim:'#d3222f'})}</div></div>${u(1.2,`<p class="q1">${[`<bdi>${esc(d.fg)}</bdi> מהשדה`,`<bdi>${esc(d.tp)}</bdi> לשלוש`,...(d.stl>1?[`${+d.stl} חטיפות`]:[]),...(d.blk>1?[`${+d.blk} חסימות`]:[])].join(', ')}</p>`)}`;
+R.push([9,`<div class="z" style="background:linear-gradient(160deg,${C[m][0]},#0c0d11 75%)"><p class="k up" style="color:#fff">${matchup(g)}</p>${u(.1,sco(g).replace('class="sco"','class="sco" style="font-size:54px;margin-top:4px"'))}${no?u(.2,`<p class="p">${esc(no)}</p>`):''}${deni||rows}${u(1.3,`<p class="p">${num(g.text)}</p>`)}</div>`])}
+if(open.length){const d=g=>Math.abs(g.home.s-g.away.s),c=[...open].sort((a,b)=>d(a)-d(b))[0],[w,l]=wl(c),hide=D.games.length-open.length;
+R.push([10,`<div class="z"><h2 class="up">התוצאות</h2><p class="p up" style="--d:.1;margin-top:4px">הכי צמוד: ${TN[w.t]} - ${TN[l.t]}, ${d(c)==1?'נקודה אחת':`<bdi>${d(c)}</bdi> הפרש`}</p><div class="res${open.length<7?' one':''}">${open.map((g,i)=>{const[w,l]=wl(g);return`<div class="up" style="--d:${.2+i*.1};--a:${col(w.t)};--c:${col(l.t)}"><em></em><span>${TN[w.t]}</span><b>${+w.s}</b><span class="l">${TN[l.t]}</span><b class="l">${+l.s}</b></div>`}).join('')}</div>${hide?u(1.3,'<p class="sub" style="margin-top:10px">משחקים שעוד לא ראית לא מופיעים כאן.</p>'):''}</div>`])}
+const P=sy.player,Q=sy.number;
+if(P&&G(P.game)&&vis(G(P.game)))R.push([8,`<div class="z" style="background:linear-gradient(160deg,${col(P.t)},#0c0d11 85%)"><p class="k up" style="color:#fff">שחקן הלילה</p>${u(.1,`<h2>${num(P.title)}</h2>`)}<div class="mid duo"><div class="trio">${P.nums.map((x,i)=>`<div class="up" style="--d:${.4+i*.35}"><b data-n="${esc(x[0])}">${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div>${P.jersey?`<div class="pop jr" style="--d:.3">${jersey(P.jersey)}</div>`:''}</div>${u(1.6,`<p class="p">${num(P.text)}</p>`)}${u(1.8,sco(G(P.game)))}</div>`]);
+if(Q&&G(Q.game)&&vis(G(Q.game))){const m=/^(\d+)\/(\d+)$/.exec(Q.big),b=m&&+m[2]<=14;R.push([9,`<div class="z" style="background:radial-gradient(110% 60% at 50% 100%,${col(Q.t)},transparent),#0c0d11"><p class="k up">המספר של הלילה</p><div class="who up" style="--d:.1">${plt(Q.t)}<h2>${num(Q.who)}</h2></div><div class="mid"><div class="big up" style="--d:.3;text-align:right">${esc(Q.big)}</div>${b?`<div class="balls">${[...Array(+m[2])].map((_,i)=>ball(.6+i*.2,i<+m[1])).join('')}</div>`:''}${u(b?.8+m[2]*.2:.8,`<p class="lb">${num(Q.label)}</p>`)}</div>${u(b?1+m[2]*.2:1.1,`<p class="p">${num(Q.text)}</p>`)}</div>`])}
+const pu=k=>{const a=D.pulse.filter(p=>okLock(p)&&(p.dir=='dn')==(k=='dn'));return a.find(p=>p.t)||a[0]},hot=pu('up'),cold=pu('dn');
+if(hot||cold)R.push([9,`<div class="z" style="padding:0">${[hot,cold].map((p,i)=>p?`<div class="hf" style="background:${i?'linear-gradient(150deg,#1b1d25,#0c0d11)':`linear-gradient(150deg,${p.t?col(p.t):'#1c6b43'},#0c0d11 130%)`}"><p class="up" style="--d:${i*1.4};font-weight:700;color:${i?'var(--red)':'#fff'}">${i?'בצרות':'בפורמה'}</p><div class="n up" style="--d:${i*1.4+.2};${i?'color:var(--red)':''}">${esc(p.tag)}</div>${pips(p.tag,i?'#ff5c7a':'#fff',i*1.4+.4)}${u(i*1.4+.6,`<p class="q">${num(p.text)}</p>`)}</div>`:'').join('')}</div>`]);
+const W=D.games.find(g=>g.watch&&!g.locks&&!vis(g));
+if(W)R.push([8,`<div class="z" style="background:radial-gradient(70% 45% at 85% 40%,${col(W.away.t)}99,transparent),radial-gradient(70% 45% at 10% 60%,${col(W.home.t)}99,transparent),#0c0d11"><p class="k up">שווה לראות</p>${u(.1,`<h2>${TN[W.away.t]} - ${TN[W.home.t]}</h2>`)}<div class="mt" role="img" aria-label="${+W.watch.rating} מתוך 5">${[...Array(+W.watch.rating)].map((_,i)=>`<i class="pop" style="--d:${.4+i*.12}"></i>`).join('')}</div><div class="mid"><div class="vs"><div class="up" style="--d:.6">${plt(W.away.t)}</div><div class="q pop" style="--d:1">? - ?</div><div class="up" style="--d:.75">${plt(W.home.t)}</div></div></div>${u(1.3,`<p class="p">${num(W.watch.why)} ${num(W.watch.how)}</p>`)}</div>`]);
+if(!R.length)R.push([6,`<div class="z"><div class="mid"><h2>עוד אין מה להראות</h2><p class="p">כל המשחקים של הלילה נעולים. הסיכום יתמלא אחרי שתלחץ "ראיתי".</p></div></div>`]);
+return R};
+const sync=()=>{const p=off||held;fr.classList.toggle('stop',p);const b=fr.querySelector('[data-do=pause]');if(b){b.innerHTML=`<svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="${off?'M6 4l14 8-14 8z':'M6 4h4v16H6zM14 4h4v16h-4z'}"/></svg>`;b.setAttribute('aria-label',off?'להמשיך':'לעצור')}};
+const go=n=>{at=Math.max(0,Math.min(S.length-1,n));ms=0;held=false;off=calm;
+fr.innerHTML=S[at][1]+`<div class="bars" aria-hidden="true">${S.map((_,k)=>`<i><b style="width:${k<at?100:0}%"></b></i>`).join('')}</div><div class="top"><span>הלילה ב-60 שניות</span><button data-do="pause"></button><button data-do="close" aria-label="לסגור"><svg width="22" height="22" viewBox="0 0 24 24" stroke="#fff" stroke-width="2.500" fill="none"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>`;
+const z=fr.querySelector('.z');fr.classList.add('fit');for(let f=.96;f>.55&&z.scrollHeight>z.clientHeight+1;f-=.04){z.style.zoom=f;if(!z.querySelector('.hf'))z.style.paddingTop=72/f+'px'}fr.classList.remove('fit');sync();
+if(!calm)fr.querySelectorAll('[data-n]').forEach(e=>{const to=+e.dataset.n;if(!(to>0))return;const s=performance.now();e.style.minWidth=e.offsetWidth+'px';const f=q=>{if(!e.isConnected)return;const k=Math.min(1,Math.max(0,(q-s-250)/900));e.textContent=Math.round(to*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})};
+const tick=q=>{if(at<0)return;const d=Math.min(100,q-prev);prev=q;if(!off&&!held&&!document.hidden){ms+=d;const k=Math.min(1,ms/(S[at][0]*1000)),b=fr.querySelectorAll('.bars b')[at];if(b)b.style.width=k*100+'%';if(k>=1)next()}requestAnimationFrame(tick)};
+const next=()=>at<S.length-1?go(at+1):closeStory();
+const openStory=()=>{if(sty.classList.contains('bye'))return;S=slides();sty.classList.add('on');document.documentElement.style.overflow='hidden';const idle=at<0;go(0);if(idle){prev=performance.now();requestAnimationFrame(tick)}};
+let out=0;
+const closeStory=now=>{if(at>=S.length-1&&S.length&&!now){store.set('nba-story',D.date);playBtn()}
+at=-1;down=0;document.documentElement.style.overflow='';const end=()=>{sty.classList.remove('on','bye');sty.style.background=fr.style.transform=fr.style.borderRadius='';fr.innerHTML=''};clearTimeout(out);
+if(now||calm||!sty.classList.contains('on'))end();else{sty.classList.add('bye');fr.style.transform='translateY(105%)';sty.style.background='transparent';out=setTimeout(end,260)}};
+fr.addEventListener('click',e=>{const b=e.target.closest('[data-do]');if(!b)return;const k=b.dataset.do;if(k=='pause'){off=!off;sync()}else closeStory()});
+let y0=0,drag=0;
+const back=()=>{fr.style.transition='transform .2s';fr.style.transform=fr.style.borderRadius=sty.style.background='';setTimeout(()=>fr.style.transition='',220);drag=0};
+fr.addEventListener('pointerdown',e=>{if(at<0||e.target.closest('button'))return;down=performance.now();x0=e.clientX;y0=e.clientY;drag=0;held=true;sync();try{fr.setPointerCapture(e.pointerId)}catch(_){}});
+fr.addEventListener('pointermove',e=>{if(!down)return;const dy=e.clientY-y0,dx=e.clientX-x0;if(!drag&&dy>12&&dy>Math.abs(dx))drag=1;if(drag){const d=Math.max(0,dy);fr.style.transform=`translateY(${d}px) scale(${1-Math.min(d,400)/3000})`;fr.style.borderRadius='18px';sty.style.background=`rgba(5,6,9,${Math.max(.25,1-d/500)})`}});
+fr.addEventListener('pointerup',e=>{if(!down)return;const t=performance.now()-down,dx=e.clientX-x0,dy=e.clientY-y0,r=fr.getBoundingClientRect();down=0;held=false;sync();
+if(drag){if(dy>110||(dy>45&&dy/t>.5))closeStory();else back();return}
+if(Math.abs(dx)>45){if(dx>0)go(at-1);else next()}else if(t<280){if((e.clientX-r.left)/r.width<.33)go(at-1);else next()}});
+fr.addEventListener('pointercancel',()=>{if(!down)return;down=0;held=false;sync();back()});fr.addEventListener('contextmenu',e=>e.preventDefault());
+addEventListener('keydown',e=>{if(at<0)return;if(e.key=='ArrowRight')next();if(e.key=='ArrowLeft')go(at-1);if(e.key=='Escape')closeStory()});
+
+const playBtn=()=>{const b=$('play');if(!b)return;const w=store.get('nba-story','')==D.date;b.classList.toggle('seen',w);b.innerHTML=`<svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="currentColor" stroke-width="2.600"/><path d="M12 9.500l8.500 5.500L12 20.500z" fill="currentColor"/></svg>${w?'לראות שוב':'הלילה ב-60 שניות'}`};
+const nite=()=>{const e=$('tonight');if(!e)return;const N=t=>t=='POR'?'דני':t=='PHI'?'פילי':TN[t];
+e.innerHTML=D.tonight.map(g=>{const m=['POR','PHI'].find(t=>t==g.a||t==g.h),two=(g.a=='POR'||g.a=='PHI')&&(g.h=='POR'||g.h=='PHI'),o=g.a==m?g.h:g.a;
+const name=two?'דני מול פילי':!m?`${TN[g.a]} ב${TN[g.h]}`:g.h==m?`${N(m)} מול ${TN[o]}`:`${N(m)} ב${TN[o]}`;
+const no=(g.note||[]).filter(n=>!n.lock||seen.has(n.lock)).map(n=>`${WHO[n.who]} ${n.out?'לא צפוי לשחק':'בספק'}${n.why?` (${n.why})`:''}`).join(', ');
+return`<div class="row nt${m?' me':''}" style="${st(m||g.h)}"><i></i><span>${name}${no?`<small>${no}</small>`:''}</span><b>${esc(g.t)}</b></div>`}).join('')};
+const page=()=>{closeStory(1);const h=D.hero,today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jerusalem'}),dd=D.date.split('-').reverse().map((x,i)=>i==2?x.slice(2):x).join('.');
 const last=store.get('nba-last',null),miss=last&&last<D.date?IDX.filter(e=>e.date>last&&e.date<D.date).slice(-5):[];
 let H='';
 if(D.date<today)H+=`<p class="note">העדכון של היום עוד לא עלה. זה הבוקר של <bdi>${dd}</bdi>.</p>`;
-if(hg){const[w,l]=wl(hg);H+=`<div class="arena"><svg viewBox="0 0 680 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="w" y2="1" x2="0"><stop stop-color="#8d5a2b"/><stop offset="1" stop-color="#dba566"/></linearGradient></defs><path fill="url(#w)" d="M90 40h500l250 260H-160z"/><g stroke="#7a4a20" stroke-opacity=".35" stroke-width="2"><path d="M140 40 -60 300M190 40 40 300M240 40 140 300M290 40 240 300M340 40V300M390 40 440 300M440 40 540 300M490 40 640 300M540 40 740 300"/></g><g fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="4"><path d="M110 52h460"/><path d="M255 52 215 150h250L425 52"/><ellipse cx="340" cy="150" rx="125" ry="34"/><path d="M150 52C90 290 590 290 530 52"/></g></svg><div class="cable"></div><div class="jumbo"><header><span>בוקר <bdi>${dd}</bdi></span><span>משחק הלילה</span></header><div class="duel"><div><b>${+w.s}</b><span>${TN[w.t]}</span></div><div class="fin">FINAL${w.q?.length>4?'/OT':''}</div><div><b>${+l.s}</b><span>${TN[l.t]}</span></div></div>${w.q?`<div class="qs" style="grid-template-columns:auto repeat(${w.q.length},1fr)"><i>רבעים</i>${w.q.map((_,i)=>`<i>${i<4?i+1:'OT'}</i>`).join('')}${[w,l].map(x=>`<span>${x.t}</span>${x.q.map(v=>`<span>${+v}</span>`).join('')}`).join('')}</div>`:''}</div><div class="floor"><div>${h.jersey?jersey(h.jersey):''}</div><div><h1>${num(h.title)}</h1><p>${num(h.sub)}</p></div></div></div>`}
+const day=new Date(D.date+'T12:00:00Z').toLocaleDateString('he-IL',{weekday:'long',timeZone:'UTC'}),n=D.games.length;
+H+=`<header class="arena"><p class="day">${day}, <bdi>${dd}</bdi> - ${n==1?'משחק אחד':`<bdi>${n}</bdi> משחקים`}</p><h1 class="logo"><svg viewBox="98 84 316 352" fill="#fff" role="img" aria-label="SCORES, בוקר NBA"><path d="M27 11V136Q100 131 136 131Q162 131 173.5 133.0Q185 135 191 143Q200 156 200 196Q200 231 197.0 245.5Q194 260 184.0 267.0Q174 274 150 280L82 296Q48 304 33.0 351.5Q18 399 18 483Q18 573 40.5 619.5Q63 666 102.0 681.0Q141 696 201 696Q236 696 265.0 692.0Q294 688 311.0 684.0Q328 680 332 679V552Q326 553 301.5 555.0Q277 557 246 557Q216 557 202.5 555.0Q189 553 183 547Q176 541 174.0 528.5Q172 516 172 489Q172 451 177.5 439.0Q183 427 204 422L261 408Q289 401 309.0 386.0Q329 371 341 333Q354 292 354 223Q354 121 332.0 71.0Q310 21 273.5 6.5Q237 -8 177 -8Q141 -8 99.0 -2.5Q57 3 27 11Z" transform="translate(80.64 240) scale(0.24419 -0.21802)"/><path d="M206 -8Q125 -8 86.5 25.0Q48 58 36.0 129.5Q24 201 24 344Q24 485 37.0 557.5Q50 630 88.5 663.0Q127 696 206 696Q235 696 261.5 691.5Q288 687 300 680V552Q263 557 234 557Q205 557 194.0 545.0Q183 533 180.5 494.0Q178 455 178 344Q178 233 180.5 194.0Q183 155 194.0 143.0Q205 131 234 131Q272 131 302 136V11Q285 3 257.5 -2.5Q230 -8 206 -8Z" transform="translate(176.22 240) scale(0.24419 -0.21802)"/><image href="ball.webp" x="265.0" y="84.0" width="162.0" height="162.0"/><path d="M257 0 209 225H188V0H34V688H234Q303 688 338.0 663.5Q373 639 385.5 590.5Q398 542 398 457Q398 380 388.0 333.0Q378 286 348 259L415 0ZM188 360H207Q225 360 232.0 364.5Q239 369 241.5 388.0Q244 407 244 455Q244 502 241.5 521.0Q239 540 232.0 544.5Q225 549 207 549H188Z" transform="translate(83.04 432) scale(0.28779 -0.21802)"/><path d="M34 0V688H312V549H188V417H297V278H188V139H312V0Z" transform="translate(212.69 432) scale(0.28779 -0.21802)"/><path d="M27 11V136Q100 131 136 131Q162 131 173.5 133.0Q185 135 191 143Q200 156 200 196Q200 231 197.0 245.5Q194 260 184.0 267.0Q174 274 150 280L82 296Q48 304 33.0 351.5Q18 399 18 483Q18 573 40.5 619.5Q63 666 102.0 681.0Q141 696 201 696Q236 696 265.0 692.0Q294 688 311.0 684.0Q328 680 332 679V552Q326 553 301.5 555.0Q277 557 246 557Q216 557 202.5 555.0Q189 553 183 547Q176 541 174.0 528.5Q172 516 172 489Q172 451 177.5 439.0Q183 427 204 422L261 408Q289 401 309.0 386.0Q329 371 341 333Q354 292 354 223Q354 121 332.0 71.0Q310 21 273.5 6.5Q237 -8 177 -8Q141 -8 99.0 -2.5Q57 3 27 11Z" transform="translate(317.30 432) scale(0.28779 -0.21802)"/></svg></h1><button class="go" id="play"></button></header>`;
 H+=`<div class="strip" id="strip" tabindex="0" aria-label="תוצאות הלילה"></div>`;
-if(miss.length)H+=`<section class="cu">${qh('','מה פספסת')}${miss.map(e=>`<p><b><bdi>${e.date.slice(8)}.${e.date.slice(5,7)}</bdi></b>${num(e.line)}</p>`).join('')}</section>`;
+if(miss.length)H+=`<section class="cu sn">${qh('','מה פספסת')}${miss.map(e=>`<p><b><bdi>${e.date.slice(8)}.${e.date.slice(5,7)}</bdi></b>${num(e.line)}</p>`).join('')}</section>`;
 const W=D.games.filter(g=>g.watch&&!g.locks);
-if(locked().length||W.length)H+=`<section>${qh('Q1','לפני הכול')}${locked().map(g=>`<div class="lock" style="--a:${C[g.locks[0]][0]}"><div><b>${matchup(g)}</b><p class="sub"></p></div><button class="go" id="b-${g.id}"></button></div>`).join('')}${W.map(g=>`<div class="lock" style="--a:var(--acc)"><div style="grid-column:1/-1"><b>שווה לראות: ${TN[g.away.t]} - ${TN[g.home.t]}</b><span class="met" role="img" aria-label="${+g.watch.rating} מתוך 5">${'<i></i>'.repeat(+g.watch.rating)}</span><p class="sub">${num(g.watch.why)} ${num(g.watch.how)}</p></div><div style="grid-column:1/-1;display:flex;gap:8px"><button class="go alt" id="h-${g.id}" style="flex:1"></button><button class="go alt" id="s-${g.id}" style="flex:1"></button></div></div>`).join('')}</section>`;
-H+=`<section>${qh('Q2','סיפורי הלילה')}<div id="stories"></div></section><section>${qh('Q3','המשחקים','מהגדולים לקטנים')}<div id="games"></div></section><section>${qh('Q4','דופק הליגה')}<div class="lg" style="margin-top:0"><h3>מי בפורמה ומי בצרות</h3><div id="pulse"></div></div>${D.injuries?`<div class="lg"><h3>פציעות שחשוב לדעת</h3><p>${num(D.injuries)}</p></div>`:''}<div class="two lg"><div><h3>מערב</h3><div id="west"></div></div><div><h3>מזרח</h3><div id="east"></div></div></div><p class="sub" id="star" style="margin-top:10px">* המאזן שלפני המשחק של הלילה, כדי לא לגלות תוצאה.</p></section>`;
-if(D.top10)H+=`<section>${qh('OT','עשרת המהלכים')}<div class="vid" id="top10"></div></section>`;
-if(D.tonight?.length)H+=`<section>${qh('','הלילה','שעון ישראל')}${D.tonight.map(t=>`<div class="row" style="${st(t[2])}"><i></i>${esc(t[0])}<b>${esc(t[1])}</b></div>`).join('')}</section>`;
-H+=`<p class="sub" style="padding:0 16px 40px">זה הכול להבוקר. הנתונים מ-ESPN, הסרטונים מערוצי ה-NBA ביוטיוב. גרסה <bdi>1.5</bdi></p>`;
-$('app').innerHTML=H;
+if(locked().length||W.length)H+=`<section class="sn">${qh('Q1','לפני הכול')}${locked().map(g=>`<div class="lock" style="--a:${C[g.locks[0]][0]}"><div><b>${matchup(g)}</b><p class="sub"></p></div><button class="go" id="b-${g.id}"></button></div>`).join('')}${W.map(g=>`<div class="lock" style="--a:var(--acc)"><div style="grid-column:1/-1"><b>שווה לראות: ${TN[g.away.t]} - ${TN[g.home.t]}</b><span class="met" role="img" aria-label="${+g.watch.rating} מתוך 5">${'<i></i>'.repeat(+g.watch.rating)}</span><p class="sub">${num(g.watch.why)} ${num(g.watch.how)}</p></div><div style="grid-column:1/-1;display:flex;gap:8px"><button class="go alt" id="h-${g.id}" style="flex:1"></button><button class="go alt" id="s-${g.id}" style="flex:1"></button></div></div>`).join('')}</section>`;
+H+=`<section>${qh('Q2','סיפורי הלילה')}<div id="stories"></div></section><section>${qh('Q3','המשחקים','מהגדולים לקטנים')}<div id="games"></div></section><section>${qh('Q4','דופק הליגה')}<div class="lg sn" style="margin-top:0"><h3>מי בפורמה ומי בצרות</h3><div id="pulse"></div></div>${D.injuries?`<div class="lg"><h3>פציעות שחשוב לדעת</h3><p>${num(D.injuries)}</p></div>`:''}<div class="two lg sn"><div><h3>מערב</h3><div id="west"></div></div><div><h3>מזרח</h3><div id="east"></div></div></div><p class="sub" id="star" style="margin-top:10px">* המאזן שלפני המשחק של הלילה, כדי לא לגלות תוצאה.</p></section>`;
+if(D.top10)H+=`<section class="sn">${qh('OT','עשרת המהלכים')}<div class="vid" id="top10"></div></section>`;
+if(D.tonight?.length)H+=`<section class="sn">${qh('','המשחקים הלילה','שעון ישראל')}<div id="tonight"></div></section>`;
+H+=`<p class="sub end" style="padding:0 16px 40px">זה הכול להבוקר. הנתונים מ-ESPN, הסרטונים מערוצי ה-NBA ביוטיוב. גרסה <bdi>2.7</bdi></p>`;
+$('app').innerHTML=H;$('play').onclick=openStory;playBtn();
 for(const g of locked())$('b-'+g.id).onclick=()=>{seen.has(g.id)?seen.delete(g.id):seen.add(g.id);save();dyn()};
 for(const g of W){const id=g.id;$('s-'+id).onclick=()=>{shown.has(id)?shown.delete(id):shown.add(id);save();dyn()};$('h-'+id).onclick=()=>{if(shown.has(id)){shown.delete(id);hid.add(id)}else hid.has(id)?hid.delete(id):hid.add(id);save();dyn()}}
 dyn();store.set('nba-last',D.date)};
@@ -182,6 +272,22 @@ const save=()=>store.set('nba-'+D.date,{seen:[...seen],shown:[...shown],hid:[...
 const load=async()=>{const get=async f=>{const r=await fetch(`data/${f}?t=${Date.now()}`,{cache:'no-store'});if(!r.ok)throw 0;return r.json()};
 try{const n=await get('latest.json');if(D&&n.date==D.date&&n.built==D.built)return;IDX=await get('index.json').catch(()=>[]);D=n;const s=store.get('nba-'+D.date,{});seen=new Set(s.seen||[]);shown=new Set(s.shown||[]);hid=new Set(s.hid||[]);page()}
 catch(e){if(!D)$('app').innerHTML='<p style="padding:40px 16px">לא הצלחתי לטעון את העדכון. תבדוק את החיבור ותרענן.</p>'}};
+// the phone's own scrolling: down stops at every thing, up is free and only lines up if it ends close to one.
+// Stops are switched off when a move up begins and on again at rest. The invisible "here" marks the resting place, so switching on never moves the page.
+const root=document.documentElement,here=document.createElement('i');here.id='here';document.body.append(here);
+let rest=0,touch=false,ty=null,up=false,seen0=false,ly=0;
+const stopsOn=()=>{here.style.top=scrollY+12+'px';root.classList.add('dn')};
+const settle=()=>{if(touch||at>=0)return;seen0=false;if(!up){if(!root.classList.contains('dn'))stopsOn();return}
+const near=scrollY<4?0:[...document.querySelectorAll('.arena,.sn,.gm:not(.hid),.st')].map(e=>e.getBoundingClientRect().top-(parseFloat(getComputedStyle(e).scrollMarginTop)||0)-(e.previousElementSibling||e.closest('section')?12:0)).filter(d=>d<0).sort((a,b)=>b-a)[0]||0;
+up=false;if(near<-2&&near>-110){scrollTo({top:Math.max(0,scrollY+near),behavior:calm?'auto':'smooth'});wait()}else stopsOn()};
+const wait=()=>{clearTimeout(rest);rest=setTimeout(settle,150)};
+const goUp=()=>{up=true;root.classList.remove('dn')};
+// a swipe that starts on a video never reaches the page, so there the direction is read from the movement itself
+addEventListener('scroll',()=>{const y=scrollY;if(!seen0&&!up&&y<ly-1)goUp();ly=y;wait()},{passive:true});
+addEventListener('touchstart',e=>{touch=seen0=true;ty=e.touches[0].clientY;clearTimeout(rest)},{passive:true});
+addEventListener('touchmove',e=>{const d=e.touches[0].clientY-ty;if(d>3&&!up)goUp()},{passive:true});
+for(const n of['touchend','touchcancel'])addEventListener(n,e=>{touch=e.touches.length>0;wait()},{passive:true});
+addEventListener('wheel',e=>{if(e.deltaY<0&&!up)goUp()},{passive:true});stopsOn();
 load();document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 }
 </script>
