@@ -49,9 +49,11 @@ for e in ed["games"]:
             sc = next(s["s"] for s in (g["home"], g["away"]) if s["t"] == t)
             if sum(r[2] for r in rs) != sc: err.append(f"{e['id']}: points of {t} players do not add up to {sc}")
             last = [heb(r[0]) for r in rs]
+            five = g.get("starters", {}).get(t, [])
+            if len(five) != 5 or {r[0] for r in rs[:5]} != set(five): warn.append(f"{e['id']}: no clear starting five for {t}"); five = []
             for r in rs:
                 if r[0] not in names: err.append(f'name missing in tools/names.json: "{r[0]}"')
-            o["box"].append({"team": t, "totals": [sc] + tt, "rows": [[(heb(r[0]) if last.count(heb(r[0])) == 1 else names.get(r[0], {}).get("i", "") + heb(r[0]))] + r[1:] for r in rs]})
+            o["box"].append({"team": t, "totals": [sc] + tt, "five": len(five), "rows": [[(heb(r[0]) if last.count(heb(r[0])) == 1 else names.get(r[0], {}).get("i", "") + heb(r[0]))] + r[1:] for r in rs]})
     elif not partial:
         err.append(e["id"] + ": no box score")
     o["players"] = []

@@ -38,7 +38,7 @@ def game(eid):
             "t": ab(c["team"]), "s": int(c["score"]),
             "q": [int(float(x.get("displayValue") or x.get("value") or 0)) for x in c.get("linescores", [])],
         }
-    g["players"], g["dnp"] = {}, {}
+    g["players"], g["dnp"], g["starters"] = {}, {}, {}
     for side in d["boxscore"].get("players", []):
         t, st = ab(side["team"]), side["statistics"][0]
         lab, rows = st["labels"], []
@@ -47,11 +47,13 @@ def game(eid):
             if a.get("didNotPlay") or not a.get("stats"):
                 g["dnp"].setdefault(t, []).append(name)
                 continue
+            if a.get("starter"): g["starters"].setdefault(t, []).append(name)
             v = dict(zip(lab, a["stats"]))
             three = lambda *k: next((v[x] for x in k if x in v), "0-0").replace("-", "/")
             rows.append([name, v.get("MIN", "0"), num(v.get("PTS")), num(v.get("REB")), num(v.get("AST")), num(v.get("STL")),
                          num(v.get("BLK")), num(v.get("TO")), three("FG"), three("3PT", "3P"), three("FT"), num(v.get("PF")), num(v.get("+/-"))])
-        rows.sort(key=lambda r: -int(str(r[1]).split(":")[0] or 0))
+        first = g["starters"].get(t, [])
+        rows.sort(key=lambda r: (r[0] not in first, -int(str(r[1]).split(":")[0] or 0)))
         g["players"][t] = rows
     g["totals"] = {}
     for side in d["boxscore"].get("teams", []):
