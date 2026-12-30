@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "fetched": "2026-12-30T14:57:49+00:00",
+ "fetched": "2026-12-30T15:04:52+00:00",
  "problems": [],
  "scheduled": 9,
  "games": [
@@ -358,6 +358,61 @@
      "Luguentz Dort",
      "Dyson Daniels",
      "Kingston Flemings"
+    ]
+   },
+   "why": {
+    "Leonard Miller": "COACH'S DECISION",
+    "Jordan Hawkins": "COACH'S DECISION",
+    "Dorian Finney-Smith": "COACH'S DECISION",
+    "Jalen Wilson": "COACH'S DECISION",
+    "RayJ Dennis": "COACH'S DECISION"
+   },
+   "out": {
+    "ATL": [
+     [
+      "Mouhamed Gueye",
+      "Out",
+      "Foot",
+      "Fracture",
+      "Left"
+     ],
+     [
+      "Aaron Wiggins",
+      "Out",
+      "Achilles",
+      "Tendinitis",
+      "Left"
+     ],
+     [
+      "Jalen Johnson",
+      "Out",
+      "Ankle",
+      "Sprain",
+      "Left"
+     ],
+     [
+      "Asa Newell",
+      "Out",
+      "Toe",
+      "",
+      "Left"
+     ],
+     [
+      "Henri Veesaar",
+      "Out",
+      "Knee",
+      "",
+      "Right"
+     ]
+    ],
+    "CHI": [
+     [
+      "Jalen Smith",
+      "Out",
+      "Calf",
+      "Strain",
+      "Left"
+     ]
     ]
    },
    "totals": {
@@ -791,6 +846,64 @@
      "Grayson Allen"
     ]
    },
+   "why": {
+    "Royce O'Neale": "COACH'S DECISION"
+   },
+   "out": {
+    "CHA": [
+     [
+      "Kon Knueppel",
+      "Out",
+      "Hamstring",
+      "Strain",
+      "Left"
+     ],
+     [
+      "Coby White",
+      "Out",
+      "Groin",
+      "Strain",
+      "Left"
+     ]
+    ],
+    "ORL": [
+     [
+      "Jonathan Isaac",
+      "Out",
+      "Knee",
+      "Not Specified",
+      "Left"
+     ],
+     [
+      "Paolo Banchero",
+      "Out",
+      "Ankle",
+      "Sprain",
+      "Right"
+     ],
+     [
+      "Franz Wagner",
+      "Out",
+      "Ankle",
+      "Sprain",
+      "Left"
+     ],
+     [
+      "Goga Bitadze",
+      "Out",
+      "Pectoral",
+      "Ruptured",
+      "Left"
+     ],
+     [
+      "Noah Penda",
+      "Out",
+      "Hamstring",
+      "Strain",
+      "Right"
+     ]
+    ]
+   },
    "totals": {
     "ORL": [
      40,
@@ -1195,6 +1308,60 @@
      "Kelly Oubre Jr.",
      "Andrew Nembhard",
      "Aaron Nesmith"
+    ]
+   },
+   "why": {
+    "Zeke Nnaji": "COACH'S DECISION",
+    "Isaiah Jackson": "COACH'S DECISION",
+    "Cam Christie": "COACH'S DECISION",
+    "Jarace Walker": "COACH'S DECISION"
+   },
+   "out": {
+    "IND": [
+     [
+      "Tyrese Haliburton",
+      "Out",
+      "Hamstring",
+      "Strain",
+      "Left"
+     ],
+     [
+      "Quenton Jackson",
+      "Out",
+      "Foot",
+      "Fracture",
+      ""
+     ],
+     [
+      "Ben Sheppard",
+      "Out",
+      "Knee",
+      "",
+      "Left"
+     ]
+    ],
+    "LAC": [
+     [
+      "Darius Garland",
+      "Out",
+      "Ankle",
+      "Sprain",
+      "Left"
+     ],
+     [
+      "Bradley Beal",
+      "Out",
+      "Knee",
+      "Inflammation",
+      "Right"
+     ],
+     [
+      "Jordan Miller",
+      "Out",
+      "Shoulder",
+      "Surgery",
+      "Left"
+     ]
     ]
    },
    "totals": {
@@ -1604,6 +1771,52 @@
      "Zaccharie Risacher"
     ]
    },
+   "why": {
+    "Simone Fontecchio": "COACH'S DECISION",
+    "Nick Richards": "COACH'S DECISION",
+    "Tarik Biberovic": "COACH'S DECISION",
+    "Moussa Cisse": "COACH'S DECISION",
+    "Marcus Sasser": "COACH'S DECISION"
+   },
+   "out": {
+    "DAL": [
+     [
+      "Tobi Lawal",
+      "Out",
+      "Ankle",
+      "Pinched Nerve",
+      "Right"
+     ],
+     [
+      "P.J. Washington",
+      "Out",
+      "Finger",
+      "Sprain",
+      "Left"
+     ],
+     [
+      "Kyrie Irving",
+      "Out",
+      "Knee",
+      "Not Specified",
+      "Left"
+     ],
+     [
+      "Dereck Lively II",
+      "Out",
+      "Foot",
+      "Surgery",
+      "Right"
+     ],
+     [
+      "Jett Howard",
+      "Out",
+      "Knee",
+      "Sprain",
+      "Right"
+     ]
+    ]
+   },
    "totals": {
     "MIA": [
      35,
@@ -1994,6 +2207,80 @@
      "Cam Spencer"
     ]
    },
+   "why": {
+    "Harrison Barnes": "COACH'S DECISION",
+    "Tarris Reed Jr.": "COACH'S DECISION",
+    "Kris Murray": "LOW BACK SORENESS"
+   },
+   "out": {
+    "MEM": [
+     [
+      "Kris Murray",
+      "Out",
+      "Back",
+      "Soreness",
+      ""
+     ],
+     [
+      "Quinten Post",
+      "Out",
+      "Ankle",
+      "Sprain",
+      "Left"
+     ],
+     [
+      "Karim Lopez",
+      "Out",
+      "Hamstring",
+      "Strain",
+      "Right"
+     ],
+     [
+      "Lawson Lovering",
+      "Day-To-Day",
+      "Toe",
+      "Sprain",
+      "Right"
+     ],
+     [
+      "Ty Jerome",
+      "Out",
+      "Hamstring",
+      "Strain",
+      "Right"
+     ]
+    ],
+    "SAS": [
+     [
+      "Maliq Brown",
+      "Day-To-Day",
+      "Lower Leg",
+      "",
+      "Left"
+     ],
+     [
+      "Jayden Quaintance",
+      "Out",
+      "Knee",
+      "Surgery",
+      "Right"
+     ],
+     [
+      "De'Aaron Fox",
+      "Out",
+      "Hamstring",
+      "Strain",
+      "Right"
+     ],
+     [
+      "Keldon Johnson",
+      "Out",
+      "Hamstring",
+      "Strain",
+      "Right"
+     ]
+    ]
+   },
    "totals": {
     "SAS": [
      48,
@@ -2382,6 +2669,80 @@
      "Kenrich Williams",
      "Shai Gilgeous-Alexander",
      "Jared McCain"
+    ]
+   },
+   "why": {
+    "Bogoljub Markovic": "COACH'S DECISION",
+    "Caris LeVert": "COACH'S DECISION",
+    "Micah Peavy": "COACH'S DECISION"
+   },
+   "out": {
+    "OKC": [
+     [
+      "Jaylin Williams",
+      "Out",
+      "Illness",
+      "",
+      ""
+     ],
+     [
+      "Ajay Mitchell",
+      "Out",
+      "Knee",
+      "",
+      "Left"
+     ],
+     [
+      "Jalen Williams",
+      "Out",
+      "Leg",
+      "Fracture",
+      "Left"
+     ],
+     [
+      "Thomas Sorber",
+      "Out",
+      "Knee",
+      "",
+      ""
+     ],
+     [
+      "Cason Wallace",
+      "Out",
+      "Shoulder",
+      "Surgery",
+      "Left"
+     ]
+    ],
+    "MIL": [
+     [
+      "Ryan Rollins",
+      "Day-To-Day",
+      "Back",
+      "",
+      ""
+     ],
+     [
+      "Kyle Kuzma",
+      "Day-To-Day",
+      "Abdomen",
+      "Soreness",
+      "Not Specified"
+     ],
+     [
+      "Jaime Jaquez Jr.",
+      "Out",
+      "Ankle",
+      "Inflammation",
+      "Left"
+     ],
+     [
+      "Myles Turner",
+      "Out",
+      "Knee",
+      "Sprain",
+      "Right"
+     ]
     ]
    },
    "totals": {
@@ -2818,6 +3179,39 @@
      "Ja Morant"
     ]
    },
+   "why": {
+    "Micah Potter": "COACH'S DECISION",
+    "Branden Carlson": "COACH'S DECISION",
+    "Yang Hansen": "COACH'S DECISION",
+    "Vit Krejci": "FRACTURED LEFT ANKLE"
+   },
+   "out": {
+    "POR": [
+     [
+      "Vit Krejci",
+      "Out",
+      "Ankle",
+      "",
+      "Left"
+     ],
+     [
+      "Shaedon Sharpe",
+      "Out",
+      "Knee",
+      "Surgery",
+      "Right"
+     ]
+    ],
+    "BKN": [
+     [
+      "Nolan Traore",
+      "Out",
+      "Hamstring",
+      "Strain",
+      "Right"
+     ]
+    ]
+   },
    "totals": {
     "BKN": [
      39,
@@ -3243,6 +3637,55 @@
      "Precious Achiuwa",
      "Zach LaVine",
      "Darius Acuff Jr."
+    ]
+   },
+   "why": {},
+   "out": {
+    "SAC": [
+     [
+      "Gabe Vincent",
+      "Day-To-Day",
+      "Knee",
+      "",
+      "Right"
+     ],
+     [
+      "Leaky Black",
+      "Out",
+      "Foot",
+      "Soreness",
+      "Left"
+     ],
+     [
+      "Keegan Murray",
+      "Out",
+      "Ankle",
+      "",
+      "Left"
+     ],
+     [
+      "Ben Simmons",
+      "Out",
+      "Achilles",
+      "Surgery",
+      "Right"
+     ]
+    ],
+    "PHI": [
+     [
+      "Jaylen Brown",
+      "Day-To-Day",
+      "Hamstring",
+      "",
+      ""
+     ],
+     [
+      "Ariel Hukporti",
+      "Out",
+      "Achilles",
+      "Surgery",
+      "Right"
+     ]
     ]
    },
    "totals": {
@@ -3681,6 +4124,32 @@
      "Austin Reaves"
     ]
    },
+   "why": {
+    "Tari Eason": "LEFT THIGH",
+    "Bogdan Bogdanovic": "COACH'S DECISION",
+    "Kevon Looney": "COACH'S DECISION",
+    "Jarred Vanderbilt": "COACH'S DECISION"
+   },
+   "out": {
+    "LAL": [
+     [
+      "Cameron Carr",
+      "Day-To-Day",
+      "Hip",
+      "Bruise",
+      "Right"
+     ]
+    ],
+    "HOU": [
+     [
+      "Tari Eason",
+      "Day-To-Day",
+      "Thigh",
+      "",
+      "Left"
+     ]
+    ]
+   },
    "totals": {
     "HOU": [
      35,
@@ -3957,133 +4426,133 @@
    "title": "ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | December 29, 2026",
    "channel": "NBA",
    "published": "2026-12-30T06:25:37+00:00",
-   "views": 784157
+   "views": 811220
   },
   {
    "id": "DWuukpjQWaQ",
    "title": "76ERS at KINGS | FULL GAME HIGHLIGHTS | December 29, 2026",
    "channel": "NBA",
    "published": "2026-12-30T05:52:06+00:00",
-   "views": 361161
+   "views": 366247
   },
   {
    "id": "0Iz0uwcz1uE",
    "title": "Luka Dončić 32nd 40-Point, 10-Assist Game! Tied for Most Among Active Players | December 29, 2026",
    "channel": "NBA",
    "published": "2026-12-30T06:43:01+00:00",
-   "views": 150700
+   "views": 155452
   },
   {
    "id": "3i0dgNqLFV4",
    "title": "NBA's Nightly Recap | December 29, 2026",
    "channel": "NBA",
    "published": "2026-12-30T07:34:52+00:00",
-   "views": 90545
+   "views": 93170
   },
   {
    "id": "BiXRazeZiW8",
    "title": "NBA's Top 10 Plays of the Night | December 29, 2026",
    "channel": "NBA",
    "published": "2026-12-30T06:50:15+00:00",
-   "views": 78276
+   "views": 79819
   },
   {
    "id": "Igk2zBxQPgw",
    "title": "NETS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 29, 2026",
    "channel": "NBA",
    "published": "2026-12-30T05:45:12+00:00",
-   "views": 74487
+   "views": 75835
   },
   {
    "id": "L40DPnsDlkc",
    "title": "Game Highlights: Another West Coast Sixers Win",
    "channel": "sixers",
    "published": "2026-12-30T05:43:09+00:00",
-   "views": 58997
+   "views": 61113
   },
   {
    "id": "zU4W0A4xFEs",
    "title": "EXTENDED: ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | December 29, 2026",
    "channel": "NBA",
    "published": "2026-12-30T07:27:33+00:00",
-   "views": 21139
+   "views": 21553
   },
   {
    "id": "SOWZJ7esEbk",
    "title": "EXTENDED: HEAT at MAVERICKS | FULL GAME HIGHLIGHTS | December 29, 2026",
    "channel": "NBA",
    "published": "2026-12-30T06:50:28+00:00",
-   "views": 12434
+   "views": 12598
   },
   {
    "id": "TaqdmDOA9A4",
    "title": "LeBron James Records His 127th Career Triple-Double",
    "channel": "sixers",
    "published": "2026-12-30T05:44:02+00:00",
-   "views": 12119
+   "views": 12559
   },
   {
    "id": "XB_F_j9rV5Q",
    "title": "Deni Avdija Highlights (34 PTS, 9 REB) | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
    "channel": "trailblazers",
    "published": "2026-12-30T06:17:01+00:00",
-   "views": 10506
+   "views": 10728
   },
   {
    "id": "_P3J94JYQQg",
    "title": "Deni Avdija Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
    "channel": "trailblazers",
    "published": "2026-12-30T06:51:12+00:00",
-   "views": 9036
+   "views": 9139
   },
   {
    "id": "9ZVrody0Gys",
    "title": "Damian Lillard Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
    "channel": "trailblazers",
    "published": "2026-12-30T06:45:55+00:00",
-   "views": 5520
+   "views": 5634
   },
   {
    "id": "6yrGukqGdRk",
    "title": "Game Highlights: Portland Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
    "channel": "trailblazers",
    "published": "2026-12-30T05:34:19+00:00",
-   "views": 5092
+   "views": 5107
   },
   {
    "id": "rLOD8hsup0g",
    "title": "Damian Lillard Postgame Interview | Portland Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
    "channel": "trailblazers",
    "published": "2026-12-30T05:38:11+00:00",
-   "views": 4424
+   "views": 4466
   },
   {
    "id": "Hf48QlTOk3M",
    "title": "Micah Nori Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
    "channel": "trailblazers",
    "published": "2026-12-30T06:45:23+00:00",
-   "views": 3313
+   "views": 3354
   },
   {
    "id": "peQpo15qUUQ",
    "title": "Cooper Flagg's HISTORIC December! 🔥 | Youngest to Average 30+ PTS & 10+ AST in a Calendar Month",
    "channel": "NBA",
    "published": "2026-12-30T13:04:55+00:00",
-   "views": 2313
+   "views": 2663
   },
   {
    "id": "Ahbjk-w6yyE",
    "title": "Damian Lillard Highlights (24 PTS, 3 AST) | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
    "channel": "trailblazers",
    "published": "2026-12-30T06:17:04+00:00",
-   "views": 2144
+   "views": 2203
   },
   {
    "id": "yUuWGDd7O4Y",
    "title": "Philadelphia 76ers Practice Media Availability 🎙️ | VJ Edgecombe | 12.29.26",
    "channel": "sixers",
    "published": "2026-12-30T04:03:49+00:00",
-   "views": 764
+   "views": 784
   }
  ],
  "ready": true
