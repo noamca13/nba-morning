@@ -80,7 +80,7 @@ h1{font-weight:900;font-size:clamp(28px,8.4vw,42px);line-height:1.06;color:#fff;
 .t table{border-collapse:collapse;font-size:15px;white-space:nowrap}
 .t tr{height:38px}.t td,.t th{padding:0 7px;border-bottom:1px solid var(--line);height:38px}
 .nm table{width:100%}.nm td,.nm th{text-align:start;padding-inline-start:14px;padding-inline-end:2px;font-weight:500;font-size:14px}
-.nm .st td{box-shadow:inset -4px 0 #f2f3f7;font-weight:700}.t .end td{border-bottom:2px solid #6b6f7d}
+.nm .s5 td{box-shadow:inset -4px 0 #f2f3f7;font-weight:700}.t .end td{border-bottom:2px solid #6b6f7d}
 .sc{overflow-x:auto;border-inline-start:1px solid #444857;overscroll-behavior-x:contain}.sc td,.sc th{text-align:center;min-width:42px}
 .sc :is(td,th):is(:nth-child(4),:nth-child(5)){min-width:34px;padding-inline:3px}.sc :is(td,th):nth-child(6){padding-inline-start:3px}
 .t th{color:var(--mut);font-weight:400;font-size:14px}.sum td{font-weight:700;background:#1d2029}
@@ -117,7 +117,7 @@ const jersey=j=>`<svg viewBox="0 0 100 118" width="112" role="img" aria-label="�
 const H=['','דק׳','נק׳','ריב׳','אס׳','חט׳','חס׳','איב׳','שדה','שלשות','עונשין','עב׳','+/-'],O=[2,3,4,5,6,8,9,10,7,11,12,1];
 const pc=(v,m)=>{const[a,b]=String(v).split('/').map(Number);return b>=m?a/b:-1};
 const val=(r,i)=>i==8?pc(r[8],8):i==9?pc(r[9],4):i==10?pc(r[10],5):+r[i];
-const s5=(t,i)=>i<t.five?` class="st${i==t.five-1?' end':''}"`:'';
+const s5=(t,i)=>i<t.five?` class="s5${i==t.five-1?' end':''}"`:'';
 const box=T=>{const all=T.flatMap(t=>t.rows),best={};for(const i of[2,3,4,5,6,8,9,10,12])best[i]=Math.max(...all.map(r=>val(r,i)));
 return T.map(t=>{const s=[0,0,...t.totals];
 const tot=i=>t.rows.map(r=>r[i].split('/').map(Number)).reduce((a,b)=>[a[0]+b[0],a[1]+b[1]]).join('/');
