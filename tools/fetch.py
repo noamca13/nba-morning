@@ -38,7 +38,7 @@ def game(eid):
             "t": ab(c["team"]), "s": int(c["score"]),
             "q": [int(float(x.get("displayValue") or x.get("value") or 0)) for x in c.get("linescores", [])],
         }
-    g["players"], g["dnp"], g["starters"] = {}, {}, {}
+    g["players"], g["dnp"], g["starters"], g["why"], g["out"] = {}, {}, {}, {}, {}
     for side in d["boxscore"].get("players", []):
         t, st = ab(side["team"]), side["statistics"][0]
         lab, rows = st["labels"], []
@@ -46,6 +46,7 @@ def game(eid):
             name = a["athlete"]["displayName"]
             if a.get("didNotPlay") or not a.get("stats"):
                 g["dnp"].setdefault(t, []).append(name)
+                if a.get("reason"): g["why"][name] = a["reason"]
                 continue
             if a.get("starter"): g["starters"].setdefault(t, []).append(name)
             v = dict(zip(lab, a["stats"]))
@@ -55,6 +56,11 @@ def game(eid):
         first = g["starters"].get(t, [])
         rows.sort(key=lambda r: (r[0] not in first, -int(str(r[1]).split(":")[0] or 0)))
         g["players"][t] = rows
+    for side in d.get("injuries", []):  # injury report: [name, status, body part, detail, side]
+        t = ab(side["team"])
+        for x in side.get("injuries", []):
+            y = x.get("details") or {}
+            g["out"].setdefault(t, []).append([x["athlete"]["displayName"], x.get("status", ""), y.get("type", ""), y.get("detail", ""), y.get("side", "")])
     g["totals"] = {}
     for side in d["boxscore"].get("teams", []):
         s = {x["name"]: x.get("displayValue") for x in side["statistics"]}
