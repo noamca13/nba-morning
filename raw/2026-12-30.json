@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "fetched": "2026-12-30T15:04:52+00:00",
+ "fetched": "2026-12-30T18:22:13+00:00",
  "problems": [],
  "scheduled": 9,
  "games": [
@@ -414,6 +414,33 @@
       "Left"
      ]
     ]
+   },
+   "jersey": {
+    "Isaac Okoro": "35",
+    "Matas Buzelis": "14",
+    "Nic Claxton": "9",
+    "Norman Powell": "24",
+    "Josh Giddey": "3",
+    "Zach Collins": "12",
+    "Patrick Williams": "44",
+    "Caleb Wilson": "8",
+    "Noa Essengue": "2",
+    "Buddy Hield": "7",
+    "Tre Jones": "30",
+    "Leonard Miller": "11",
+    "Jordan Hawkins": "15",
+    "Onyeka Okongwu": "17",
+    "Nickeil Alexander-Walker": "7",
+    "Luguentz Dort": "0",
+    "Dyson Daniels": "5",
+    "Kingston Flemings": "4",
+    "Corey Kispert": "24",
+    "Zuby Ejiofor": "20",
+    "Jock Landale": "31",
+    "CJ McCollum": "3",
+    "Dorian Finney-Smith": "8",
+    "Jalen Wilson": "22",
+    "RayJ Dennis": "10"
    },
    "totals": {
     "CHI": [
@@ -868,6 +895,13 @@
     ],
     "ORL": [
      [
+      "Noah Penda",
+      "Out",
+      "Hamstring",
+      "Strain",
+      "Right"
+     ],
+     [
       "Jonathan Isaac",
       "Out",
       "Knee",
@@ -894,15 +928,35 @@
       "Pectoral",
       "Ruptured",
       "Left"
-     ],
-     [
-      "Noah Penda",
-      "Out",
-      "Hamstring",
-      "Strain",
-      "Right"
      ]
     ]
+   },
+   "jersey": {
+    "Tristan da Silva": "23",
+    "Nikola Vucevic": "9",
+    "Wendell Carter Jr.": "34",
+    "Desmond Bane": "3",
+    "Jalen Suggs": "4",
+    "Jamal Cain": "8",
+    "Colin Castleton": "14",
+    "Jevon Carter": "2",
+    "Kevin Porter Jr.": "7",
+    "Alex Morales": "30",
+    "Anthony Black": "0",
+    "Jase Richardson": "11",
+    "Moussa Diabate": "14",
+    "Brandon Miller": "24",
+    "Naz Reid": "0",
+    "Dennis Schroder": "17",
+    "Grayson Allen": "8",
+    "Grant Williams": "2",
+    "Tidjane Salaun": "31",
+    "Hannes Steinbach": "22",
+    "Ryan Kalkbrenner": "11",
+    "Sion James": "4",
+    "Christian Anderson": "5",
+    "Liam McNeeley": "33",
+    "Royce O'Neale": "00"
    },
    "totals": {
     "ORL": [
@@ -1364,6 +1418,34 @@
      ]
     ]
    },
+   "jersey": {
+    "Aaron Gordon": "32",
+    "Brandon Ingram": "7",
+    "Brook Lopez": "11",
+    "Kobe Sanders": "4",
+    "Keaton Wagler": "1",
+    "Baba Miller": "18",
+    "Yanic Konan Niederhauser": "14",
+    "Max Strus": "31",
+    "Jalen Pickett": "21",
+    "Gradey Dick": "9",
+    "Zeke Nnaji": "22",
+    "Isaiah Jackson": "23",
+    "Cam Christie": "24",
+    "Pascal Siakam": "43",
+    "Ivica Zubac": "40",
+    "Kelly Oubre Jr.": "10",
+    "Andrew Nembhard": "2",
+    "Aaron Nesmith": "23",
+    "Larry Nance Jr.": "22",
+    "Obi Toppin": "1",
+    "Jalen Slawson": "18",
+    "Jay Huff": "32",
+    "T.J. McConnell": "9",
+    "Blake Wesley": "8",
+    "Johnny Furphy": "12",
+    "Jarace Walker": "5"
+   },
    "totals": {
     "LAC": [
      46,
@@ -1781,6 +1863,20 @@
    "out": {
     "DAL": [
      [
+      "Dereck Lively II",
+      "Out",
+      "Foot",
+      "Surgery",
+      "Right"
+     ],
+     [
+      "Cooper Flagg",
+      "Day-To-Day",
+      "Arm",
+      "Not Specified",
+      "Right"
+     ],
+     [
       "Tobi Lawal",
       "Out",
       "Ankle",
@@ -1800,22 +1896,37 @@
       "Knee",
       "Not Specified",
       "Left"
-     ],
-     [
-      "Dereck Lively II",
-      "Out",
-      "Foot",
-      "Surgery",
-      "Right"
-     ],
-     [
-      "Jett Howard",
-      "Out",
-      "Knee",
-      "Sprain",
-      "Right"
      ]
     ]
+   },
+   "jersey": {
+    "Giannis Antetokounmpo": "7",
+    "Bam Adebayo": "13",
+    "Klay Thompson": "11",
+    "Davion Mitchell": "2",
+    "Pelle Larsson": "9",
+    "Andrew Wiggins": "22",
+    "Bobby Portis": "95",
+    "Myron Gardner": "15",
+    "Nikola Jovic": "5",
+    "Tim Hardaway Jr.": "10",
+    "Dru Smith": "12",
+    "Ryan Conwell": "4",
+    "Simone Fontecchio": "0",
+    "Nick Richards": "8",
+    "Caleb Martin": "16",
+    "Daniel Gafford": "21",
+    "Morez Johnson Jr.": "14",
+    "Cooper Flagg": "32",
+    "Zaccharie Risacher": "10",
+    "Naji Marshall": "3",
+    "Santi Aldama": "34",
+    "Sergio de Larrea": "55",
+    "Max Christie": "0",
+    "Walter Clayton Jr.": "1",
+    "Tarik Biberovic": "13",
+    "Moussa Cisse": "30",
+    "Marcus Sasser": "8"
    },
    "totals": {
     "MIA": [
@@ -2216,7 +2327,7 @@
     "MEM": [
      [
       "Kris Murray",
-      "Out",
+      "Day-To-Day",
       "Back",
       "Soreness",
       ""
@@ -2280,6 +2391,32 @@
       "Right"
      ]
     ]
+   },
+   "jersey": {
+    "Julian Champagnie": "30",
+    "Victor Wembanyama": "1",
+    "Devin Vassell": "24",
+    "Stephon Castle": "5",
+    "Dylan Harper": "2",
+    "Tobias Harris": "23",
+    "Carter Bryant": "11",
+    "Luke Kornet": "7",
+    "Jordan McLaughlin": "0",
+    "Ja'Kobi Gillespie": "17",
+    "Harrison Barnes": "40",
+    "Tarris Reed Jr.": "10",
+    "Cedric Coward": "23",
+    "Cameron Boozer": "27",
+    "Jaylen Wells": "0",
+    "Zach Edey": "14",
+    "Cam Spencer": "24",
+    "Jerami Grant": "3",
+    "Olivier-Maxence Prosper": "18",
+    "Taylor Hendricks": "22",
+    "Isaiah Stewart": "28",
+    "Scotty Pippen Jr.": "1",
+    "Javon Small": "10",
+    "Kris Murray": "17"
    },
    "totals": {
     "SAS": [
@@ -2745,6 +2882,32 @@
      ]
     ]
    },
+   "jersey": {
+    "Nate Ament": "15",
+    "Kel'el Ware": "9",
+    "Tyler Herro": "11",
+    "AJ Green": "20",
+    "Brayden Burries": "0",
+    "Pete Nance": "35",
+    "Ousmane Dieng": "21",
+    "Jericho Sims": "00",
+    "Cormac Ryan": "30",
+    "Kasparas Jakucionis": "25",
+    "Bogoljub Markovic": "23",
+    "Caris LeVert": "12",
+    "Isaiah Hartenstein": "55",
+    "Alex Caruso": "9",
+    "Kenrich Williams": "34",
+    "Shai Gilgeous-Alexander": "2",
+    "Jared McCain": "3",
+    "Brooks Barnhizer": "23",
+    "Aday Mara": "15",
+    "Nique Clifford": "18",
+    "Josh Dix": "21",
+    "Nikola Topic": "44",
+    "Bennett Stirtz": "14",
+    "Micah Peavy": "16"
+   },
    "totals": {
     "MIL": [
      38,
@@ -3188,6 +3351,13 @@
    "out": {
     "POR": [
      [
+      "Chris Youngblood",
+      "Day-To-Day",
+      "Ankle",
+      "",
+      "Right"
+     ],
+     [
       "Vit Krejci",
       "Out",
       "Ankle",
@@ -3211,6 +3381,36 @@
       "Right"
      ]
     ]
+   },
+   "jersey": {
+    "Julius Randle": "30",
+    "Trey Murphy III": "7",
+    "Danny Wolf": "2",
+    "Day'Ron Sharpe": "20",
+    "Mikel Brown Jr.": "0",
+    "Josh Minott": "00",
+    "Grant Nelson": "16",
+    "Noah Clowney": "21",
+    "Joshua Jefferson": "9",
+    "Tyler Bilodeau": "34",
+    "Moritz Wagner": "13",
+    "Jordan Poole": "12",
+    "Keon Ellis": "1",
+    "Egor Demin": "8",
+    "Toumani Camara": "33",
+    "Deni Avdija": "8",
+    "Donovan Clingan": "23",
+    "Damian Lillard": "0",
+    "Ja Morant": "1",
+    "Robert Williams III": "35",
+    "Jrue Holiday": "5",
+    "Gary Trent Jr.": "2",
+    "Scoot Henderson": "00",
+    "Sidy Cissoko": "91",
+    "Micah Potter": "9",
+    "Branden Carlson": "10",
+    "Yang Hansen": "16",
+    "Vit Krejci": "27"
    },
    "totals": {
     "BKN": [
@@ -3688,6 +3888,32 @@
      ]
     ]
    },
+   "jersey": {
+    "LeBron James": "23",
+    "Dominick Barlow": "25",
+    "Joel Embiid": "21",
+    "Tyrese Maxey": "0",
+    "VJ Edgecombe": "77",
+    "Dean Wade": "45",
+    "Jabari Walker": "33",
+    "Justin Edwards": "11",
+    "Adem Bona": "30",
+    "Kentavious Caldwell-Pope": "1",
+    "Anfernee Simons": "5",
+    "Labaron Philon Jr.": "00",
+    "Domantas Sabonis": "11",
+    "De'Andre Hunter": "15",
+    "Precious Achiuwa": "9",
+    "Zach LaVine": "8",
+    "Darius Acuff Jr.": "5",
+    "Alex Karaban": "33",
+    "Dylan Cardwell": "32",
+    "Maxime Raynaud": "42",
+    "Gabe Vincent": "10",
+    "Malik Monk": "0",
+    "Daeqwon Plowden": "29",
+    "Emanuel Sharp": "34"
+   },
    "totals": {
     "PHI": [
      52,
@@ -4142,6 +4368,13 @@
     ],
     "HOU": [
      [
+      "Julian Phillips",
+      "Day-To-Day",
+      "Hamstring",
+      "Strain",
+      ""
+     ],
+     [
       "Tari Eason",
       "Day-To-Day",
       "Thigh",
@@ -4149,6 +4382,36 @@
       "Left"
      ]
     ]
+   },
+   "jersey": {
+    "Kevin Durant": "7",
+    "Jabari Smith Jr.": "10",
+    "Alperen Sengun": "28",
+    "Fred VanVleet": "5",
+    "Amen Thompson": "1",
+    "Jae'Sean Tate": "8",
+    "Isaiah Crawford": "27",
+    "Steven Adams": "12",
+    "Clint Capela": "30",
+    "Marcus Smart": "36",
+    "Reed Sheppard": "15",
+    "Tari Eason": "17",
+    "Bogdan Bogdanovic": "31",
+    "Jake LaRavia": "12",
+    "Walker Kessler": "14",
+    "Matisse Thybulle": "4",
+    "Luka Doncic": "77",
+    "Austin Reaves": "15",
+    "Sandro Mamukelashvili": "54",
+    "Ziaire Williams": "11",
+    "Adou Thiero": "1",
+    "Carson Cooper": "20",
+    "Collin Sexton": "10",
+    "Quentin Grimes": "5",
+    "Bronny James": "9",
+    "Jaden Hardy": "7",
+    "Kevon Looney": "55",
+    "Jarred Vanderbilt": "2"
    },
    "totals": {
     "HOU": [
@@ -4420,6 +4683,7 @@
    "2026-12-31 05:00"
   ]
  ],
+ "status": {},
  "videos": [
   {
    "id": "4G3BT_HMTNs",
@@ -4447,14 +4711,21 @@
    "title": "NBA's Nightly Recap | December 29, 2026",
    "channel": "NBA",
    "published": "2026-12-30T07:34:52+00:00",
-   "views": 93170
+   "views": 139652
   },
   {
    "id": "BiXRazeZiW8",
    "title": "NBA's Top 10 Plays of the Night | December 29, 2026",
    "channel": "NBA",
    "published": "2026-12-30T06:50:15+00:00",
-   "views": 79819
+   "views": 107307
+  },
+  {
+   "id": "L40DPnsDlkc",
+   "title": "Game Highlights: Another West Coast Sixers Win",
+   "channel": "sixers",
+   "published": "2026-12-30T05:43:09+00:00",
+   "views": 78735
   },
   {
    "id": "Igk2zBxQPgw",
@@ -4464,88 +4735,95 @@
    "views": 75835
   },
   {
-   "id": "L40DPnsDlkc",
-   "title": "Game Highlights: Another West Coast Sixers Win",
-   "channel": "sixers",
-   "published": "2026-12-30T05:43:09+00:00",
-   "views": 61113
-  },
-  {
    "id": "zU4W0A4xFEs",
    "title": "EXTENDED: ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | December 29, 2026",
    "channel": "NBA",
    "published": "2026-12-30T07:27:33+00:00",
-   "views": 21553
-  },
-  {
-   "id": "SOWZJ7esEbk",
-   "title": "EXTENDED: HEAT at MAVERICKS | FULL GAME HIGHLIGHTS | December 29, 2026",
-   "channel": "NBA",
-   "published": "2026-12-30T06:50:28+00:00",
-   "views": 12598
-  },
-  {
-   "id": "TaqdmDOA9A4",
-   "title": "LeBron James Records His 127th Career Triple-Double",
-   "channel": "sixers",
-   "published": "2026-12-30T05:44:02+00:00",
-   "views": 12559
-  },
-  {
-   "id": "XB_F_j9rV5Q",
-   "title": "Deni Avdija Highlights (34 PTS, 9 REB) | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
-   "channel": "trailblazers",
-   "published": "2026-12-30T06:17:01+00:00",
-   "views": 10728
-  },
-  {
-   "id": "_P3J94JYQQg",
-   "title": "Deni Avdija Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
-   "channel": "trailblazers",
-   "published": "2026-12-30T06:51:12+00:00",
-   "views": 9139
-  },
-  {
-   "id": "9ZVrody0Gys",
-   "title": "Damian Lillard Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
-   "channel": "trailblazers",
-   "published": "2026-12-30T06:45:55+00:00",
-   "views": 5634
-  },
-  {
-   "id": "6yrGukqGdRk",
-   "title": "Game Highlights: Portland Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
-   "channel": "trailblazers",
-   "published": "2026-12-30T05:34:19+00:00",
-   "views": 5107
-  },
-  {
-   "id": "rLOD8hsup0g",
-   "title": "Damian Lillard Postgame Interview | Portland Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
-   "channel": "trailblazers",
-   "published": "2026-12-30T05:38:11+00:00",
-   "views": 4466
-  },
-  {
-   "id": "Hf48QlTOk3M",
-   "title": "Micah Nori Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
-   "channel": "trailblazers",
-   "published": "2026-12-30T06:45:23+00:00",
-   "views": 3354
+   "views": 35392
   },
   {
    "id": "peQpo15qUUQ",
    "title": "Cooper Flagg's HISTORIC December! 🔥 | Youngest to Average 30+ PTS & 10+ AST in a Calendar Month",
    "channel": "NBA",
    "published": "2026-12-30T13:04:55+00:00",
-   "views": 2663
+   "views": 22072
+  },
+  {
+   "id": "SOWZJ7esEbk",
+   "title": "EXTENDED: HEAT at MAVERICKS | FULL GAME HIGHLIGHTS | December 29, 2026",
+   "channel": "NBA",
+   "published": "2026-12-30T06:50:28+00:00",
+   "views": 16460
+  },
+  {
+   "id": "TaqdmDOA9A4",
+   "title": "LeBron James Records His 127th Career Triple-Double",
+   "channel": "sixers",
+   "published": "2026-12-30T05:44:02+00:00",
+   "views": 16401
+  },
+  {
+   "id": "XB_F_j9rV5Q",
+   "title": "Deni Avdija Highlights (34 PTS, 9 REB) | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
+   "channel": "trailblazers",
+   "published": "2026-12-30T06:17:01+00:00",
+   "views": 13119
+  },
+  {
+   "id": "_P3J94JYQQg",
+   "title": "Deni Avdija Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
+   "channel": "trailblazers",
+   "published": "2026-12-30T06:51:12+00:00",
+   "views": 12140
+  },
+  {
+   "id": "9ZVrody0Gys",
+   "title": "Damian Lillard Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
+   "channel": "trailblazers",
+   "published": "2026-12-30T06:45:55+00:00",
+   "views": 8278
+  },
+  {
+   "id": "q_NLi_yKpW4",
+   "title": "NBA Vets Play Career Trivia 🤔 | Ft. James Harden, Paul George & More",
+   "channel": "NBA",
+   "published": "2026-12-30T15:00:22+00:00",
+   "views": 8068
+  },
+  {
+   "id": "6yrGukqGdRk",
+   "title": "Game Highlights: Portland Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
+   "channel": "trailblazers",
+   "published": "2026-12-30T05:34:19+00:00",
+   "views": 5546
+  },
+  {
+   "id": "rLOD8hsup0g",
+   "title": "Damian Lillard Walkoff Interview | Portland Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
+   "channel": "trailblazers",
+   "published": "2026-12-30T05:38:11+00:00",
+   "views": 5400
+  },
+  {
+   "id": "Hf48QlTOk3M",
+   "title": "Micah Nori Postgame Interview | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
+   "channel": "trailblazers",
+   "published": "2026-12-30T06:45:23+00:00",
+   "views": 4676
   },
   {
    "id": "Ahbjk-w6yyE",
    "title": "Damian Lillard Highlights (24 PTS, 3 AST) | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
    "channel": "trailblazers",
    "published": "2026-12-30T06:17:04+00:00",
-   "views": 2203
+   "views": 3152
+  },
+  {
+   "id": "Z-83D3Imo1w",
+   "title": "TOP 10 HANDLES OF 2026 🔥",
+   "channel": "NBA",
+   "published": "2026-12-30T17:49:22+00:00",
+   "views": 1457
   },
   {
    "id": "yUuWGDd7O4Y",
