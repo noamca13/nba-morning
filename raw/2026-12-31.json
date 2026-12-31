@@ -1,9 +1,7 @@
 {
  "date": "2026-12-31",
- "fetched": "2026-12-31T07:02:20+00:00",
- "problems": [
-  "WSH @ TOR: URLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)'))"
- ],
+ "fetched": "2026-12-31T07:04:24+00:00",
+ "problems": [],
  "scheduled": 6,
  "games": [
   {
@@ -3184,5 +3182,5 @@
   ]
  },
  "videos": [],
- "ready": false
+ "ready": true
 }
