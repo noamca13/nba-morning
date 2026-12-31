@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "fetched": "2026-12-31T08:09:56+00:00",
+ "fetched": "2026-12-31T10:33:04+00:00",
  "problems": [],
  "scheduled": 6,
  "games": [
@@ -3187,91 +3187,91 @@
    "title": "ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | December 30, 2026",
    "channel": "NBA",
    "published": "2026-12-31T05:55:50+00:00",
-   "views": 129193
+   "views": 305039
   },
   {
    "id": "rzyzZ4ZIfd4",
    "title": "76ERS at SUNS | FULL GAME HIGHLIGHTS | December 30, 2026",
    "channel": "NBA",
    "published": "2026-12-31T05:06:16+00:00",
-   "views": 126480
+   "views": 230027
   },
   {
    "id": "Xbeg6tP2axU",
    "title": "Final 4:10 THRILLING Ending Suns vs 76ers | December 30, 2026",
    "channel": "NBA",
    "published": "2026-12-31T05:04:32+00:00",
-   "views": 68907
-  },
-  {
-   "id": "FEWicRHzk0g",
-   "title": "KNICKS at JAZZ | FULL GAME HIGHLIGHTS | December 30, 2026",
-   "channel": "NBA",
-   "published": "2026-12-31T05:13:14+00:00",
-   "views": 36542
+   "views": 126511
   },
   {
    "id": "AmZ8XDYtwIE",
    "title": "Final 5:01 CLOSE ENDING Rockets at Warriors 👀 | December 30, 2026",
    "channel": "NBA",
    "published": "2026-12-31T06:11:22+00:00",
-   "views": 30995
+   "views": 112088
   },
   {
-   "id": "1ZhoDCGEECE",
-   "title": "Payton Pritchard, Paul George & Jayson Tatum STEAL THE SHOW | December 30, 2026",
+   "id": "FEWicRHzk0g",
+   "title": "KNICKS at JAZZ | FULL GAME HIGHLIGHTS | December 30, 2026",
    "channel": "NBA",
-   "published": "2026-12-31T03:48:29+00:00",
-   "views": 17200
+   "published": "2026-12-31T05:13:14+00:00",
+   "views": 70172
   },
   {
    "id": "fiJuhfx9uNs",
    "title": "Final 3:58 DOWN TO THE WIRE Knicks at Jazz | December 30, 2026",
    "channel": "NBA",
    "published": "2026-12-31T05:38:15+00:00",
-   "views": 15756
+   "views": 35328
   },
   {
    "id": "BRN-g34ZldY",
    "title": "NBA's Top 10 Plays of the Night | December 30, 2026",
    "channel": "NBA",
    "published": "2026-12-31T06:23:09+00:00",
-   "views": 7872
+   "views": 28349
   },
   {
-   "id": "TifH6XHLuTo",
-   "title": "RJ Barrett DOMINATED with 35 PTS & 6 AST | December 30, 2026",
+   "id": "1ZhoDCGEECE",
+   "title": "Payton Pritchard, Paul George & Jayson Tatum STEAL THE SHOW | December 30, 2026",
    "channel": "NBA",
-   "published": "2026-12-31T04:01:41+00:00",
-   "views": 7219
-  },
-  {
-   "id": "pehwnFnPr_Q",
-   "title": "Devin Booker (36 PTS) & Miles Bridges (33 PTS) LIGHT UP THE SCOREBOARD | December 30, 2026",
-   "channel": "NBA",
-   "published": "2026-12-31T05:11:01+00:00",
-   "views": 3792
-  },
-  {
-   "id": "k4xWkPic_MM",
-   "title": "EXTENDED: 76ERS at SUNS | FULL GAME HIGHLIGHTS | December 30, 2026",
-   "channel": "NBA",
-   "published": "2026-12-31T06:17:04+00:00",
-   "views": 2709
-  },
-  {
-   "id": "AGF-zIvNwKU",
-   "title": "EXTENDED: ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | December 30, 2026",
-   "channel": "NBA",
-   "published": "2026-12-31T06:28:13+00:00",
-   "views": 2371
+   "published": "2026-12-31T03:48:29+00:00",
+   "views": 24040
   },
   {
    "id": "vaqYq6vmN9k",
    "title": "NBA's Nightly Recap | December 30, 2026",
    "channel": "NBA",
    "published": "2026-12-31T07:52:25+00:00",
-   "views": 678
+   "views": 18943
+  },
+  {
+   "id": "k4xWkPic_MM",
+   "title": "EXTENDED: 76ERS at SUNS | FULL GAME HIGHLIGHTS | December 30, 2026",
+   "channel": "NBA",
+   "published": "2026-12-31T06:17:04+00:00",
+   "views": 10575
+  },
+  {
+   "id": "TifH6XHLuTo",
+   "title": "RJ Barrett DOMINATED with 35 PTS & 6 AST | December 30, 2026",
+   "channel": "NBA",
+   "published": "2026-12-31T04:01:41+00:00",
+   "views": 9248
+  },
+  {
+   "id": "AGF-zIvNwKU",
+   "title": "EXTENDED: ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | December 30, 2026",
+   "channel": "NBA",
+   "published": "2026-12-31T06:28:13+00:00",
+   "views": 8982
+  },
+  {
+   "id": "pehwnFnPr_Q",
+   "title": "Devin Booker (36 PTS) & Miles Bridges (33 PTS) LIGHT UP THE SCOREBOARD | December 30, 2026",
+   "channel": "NBA",
+   "published": "2026-12-31T05:11:01+00:00",
+   "views": 7120
   }
  ],
  "ready": true
