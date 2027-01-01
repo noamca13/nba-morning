@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "fetched": "2027-01-01T06:55:56+00:00",
+ "fetched": "2027-01-01T06:57:20+00:00",
  "problems": [],
  "scheduled": 9,
  "games": [
@@ -4733,6 +4733,77 @@
   ]
  ],
  "status": {},
- "videos": [],
+ "videos": [
+  {
+   "id": "tA9avSXDVsw",
+   "title": "LAKERS at PELICANS | FULL GAME HIGHLIGHTS | December 31, 2026",
+   "channel": "NBA",
+   "published": "2027-01-01T03:50:03+00:00",
+   "views": 247477
+  },
+  {
+   "id": "41ILWtIry6g",
+   "title": "HEAT at THUNDER | FULL GAME HIGHLIGHTS | December 31, 2026",
+   "channel": "NBA",
+   "published": "2027-01-01T03:57:37+00:00",
+   "views": 91019
+  },
+  {
+   "id": "HAVCUI_CBn8",
+   "title": "NETS at KINGS | FULL GAME HIGHLIGHTS | December 31, 2026",
+   "channel": "NBA",
+   "published": "2027-01-01T01:48:20+00:00",
+   "views": 42724
+  },
+  {
+   "id": "0y8dhmpFqX0",
+   "title": "Final 5:35 INSANE ENDING Heat at Thunder | December 31, 2026",
+   "channel": "NBA",
+   "published": "2027-01-01T04:55:22+00:00",
+   "views": 29278
+  },
+  {
+   "id": "qIK1OXaz9Kw",
+   "title": "KNICKS at SUNS | FULL GAME HIGHLIGHTS | December 31, 2026",
+   "channel": "NBA",
+   "published": "2027-01-01T04:59:28+00:00",
+   "views": 18079
+  },
+  {
+   "id": "qj5H4hV6zJc",
+   "title": "Luka Dončić (36 PTS) & Austin Reaves (33 PTS) LIGHT UP THE SCOREBOARD | December 31, 2026",
+   "channel": "NBA",
+   "published": "2027-01-01T04:17:08+00:00",
+   "views": 15501
+  },
+  {
+   "id": "z_iOr9tvb1E",
+   "title": "Shai Gilgeous-Alexander was UNSTOPPABLE with 40 PTS & 7 AST | December 31, 2026",
+   "channel": "NBA",
+   "published": "2027-01-01T03:55:40+00:00",
+   "views": 8927
+  },
+  {
+   "id": "3_8G9h-OK5A",
+   "title": "NBA's Top 10 Plays of the Night | December 31, 2026",
+   "channel": "NBA",
+   "published": "2027-01-01T06:24:03+00:00",
+   "views": 2694
+  },
+  {
+   "id": "418jPa-v7Cg",
+   "title": "EXTENDED: HEAT at THUNDER | FULL GAME HIGHLIGHTS | December 31, 2026",
+   "channel": "NBA",
+   "published": "2027-01-01T05:01:14+00:00",
+   "views": 2014
+  },
+  {
+   "id": "joiWPxmtlSw",
+   "title": "Devin Booker DOMINATED with 37 PTS, 6 REB & 9 AST | December 31, 2026",
+   "channel": "NBA",
+   "published": "2027-01-01T05:28:01+00:00",
+   "views": 1053
+  }
+ ],
  "ready": true
 }
