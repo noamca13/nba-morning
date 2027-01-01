@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "fetched": "2027-01-01T06:57:20+00:00",
+ "fetched": "2027-01-01T10:54:19+00:00",
  "problems": [],
  "scheduled": 9,
  "games": [
@@ -4739,70 +4739,77 @@
    "title": "LAKERS at PELICANS | FULL GAME HIGHLIGHTS | December 31, 2026",
    "channel": "NBA",
    "published": "2027-01-01T03:50:03+00:00",
-   "views": 247477
+   "views": 593288
   },
   {
    "id": "41ILWtIry6g",
    "title": "HEAT at THUNDER | FULL GAME HIGHLIGHTS | December 31, 2026",
    "channel": "NBA",
    "published": "2027-01-01T03:57:37+00:00",
-   "views": 91019
-  },
-  {
-   "id": "HAVCUI_CBn8",
-   "title": "NETS at KINGS | FULL GAME HIGHLIGHTS | December 31, 2026",
-   "channel": "NBA",
-   "published": "2027-01-01T01:48:20+00:00",
-   "views": 42724
+   "views": 274957
   },
   {
    "id": "0y8dhmpFqX0",
    "title": "Final 5:35 INSANE ENDING Heat at Thunder | December 31, 2026",
    "channel": "NBA",
    "published": "2027-01-01T04:55:22+00:00",
-   "views": 29278
+   "views": 216529
   },
   {
    "id": "qIK1OXaz9Kw",
    "title": "KNICKS at SUNS | FULL GAME HIGHLIGHTS | December 31, 2026",
    "channel": "NBA",
    "published": "2027-01-01T04:59:28+00:00",
-   "views": 18079
+   "views": 97598
   },
   {
    "id": "qj5H4hV6zJc",
    "title": "Luka Dončić (36 PTS) & Austin Reaves (33 PTS) LIGHT UP THE SCOREBOARD | December 31, 2026",
    "channel": "NBA",
    "published": "2027-01-01T04:17:08+00:00",
-   "views": 15501
+   "views": 61067
   },
   {
-   "id": "z_iOr9tvb1E",
-   "title": "Shai Gilgeous-Alexander was UNSTOPPABLE with 40 PTS & 7 AST | December 31, 2026",
+   "id": "HAVCUI_CBn8",
+   "title": "NETS at KINGS | FULL GAME HIGHLIGHTS | December 31, 2026",
    "channel": "NBA",
-   "published": "2027-01-01T03:55:40+00:00",
-   "views": 8927
+   "published": "2027-01-01T01:48:20+00:00",
+   "views": 60671
   },
   {
    "id": "3_8G9h-OK5A",
    "title": "NBA's Top 10 Plays of the Night | December 31, 2026",
    "channel": "NBA",
    "published": "2027-01-01T06:24:03+00:00",
-   "views": 2694
+   "views": 43729
+  },
+  {
+   "id": "tVmwC-ORBSs",
+   "title": "NBA's Nightly Recap | December 31, 2026",
+   "channel": "NBA",
+   "published": "2027-01-01T07:08:04+00:00",
+   "views": 40219
+  },
+  {
+   "id": "z_iOr9tvb1E",
+   "title": "Shai Gilgeous-Alexander was UNSTOPPABLE with 40 PTS & 7 AST | December 31, 2026",
+   "channel": "NBA",
+   "published": "2027-01-01T03:55:40+00:00",
+   "views": 21572
   },
   {
    "id": "418jPa-v7Cg",
    "title": "EXTENDED: HEAT at THUNDER | FULL GAME HIGHLIGHTS | December 31, 2026",
    "channel": "NBA",
    "published": "2027-01-01T05:01:14+00:00",
-   "views": 2014
+   "views": 13584
   },
   {
    "id": "joiWPxmtlSw",
    "title": "Devin Booker DOMINATED with 37 PTS, 6 REB & 9 AST | December 31, 2026",
    "channel": "NBA",
    "published": "2027-01-01T05:28:01+00:00",
-   "views": 1053
+   "views": 13228
   }
  ],
  "ready": true
