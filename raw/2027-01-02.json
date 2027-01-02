@@ -1,0 +1,3311 @@
+{
+ "date": "2027-01-02",
+ "fetched": "2027-01-02T06:56:12+00:00",
+ "problems": [],
+ "scheduled": 6,
+ "games": [
+  {
+   "id": "401910235",
+   "recap": "Dylan Harper just misses a triple-double as the Spurs rout the Wizards 120-101",
+   "home": {
+    "t": "WAS",
+    "s": 101,
+    "q": [
+     31,
+     22,
+     20,
+     28
+    ]
+   },
+   "away": {
+    "t": "SAS",
+    "s": 120,
+    "q": [
+     38,
+     24,
+     37,
+     21
+    ]
+   },
+   "players": {
+    "SAS": [
+     [
+      "Dylan Harper",
+      "32",
+      21,
+      9,
+      12,
+      1,
+      0,
+      2,
+      "7/12",
+      "2/4",
+      "5/8",
+      2,
+      23
+     ],
+     [
+      "Ja'Kobi Gillespie",
+      "31",
+      10,
+      4,
+      2,
+      1,
+      0,
+      0,
+      "4/5",
+      "2/3",
+      "0/0",
+      1,
+      16
+     ],
+     [
+      "Victor Wembanyama",
+      "28",
+      24,
+      10,
+      1,
+      2,
+      2,
+      3,
+      "9/19",
+      "1/6",
+      "5/5",
+      1,
+      22
+     ],
+     [
+      "Devin Vassell",
+      "28",
+      19,
+      1,
+      1,
+      1,
+      0,
+      0,
+      "7/10",
+      "3/5",
+      "2/4",
+      1,
+      20
+     ],
+     [
+      "Carter Bryant",
+      "23",
+      10,
+      5,
+      4,
+      1,
+      1,
+      1,
+      "4/5",
+      "1/2",
+      "1/1",
+      2,
+      19
+     ],
+     [
+      "Harrison Barnes",
+      "20",
+      7,
+      1,
+      1,
+      1,
+      0,
+      2,
+      "1/6",
+      "0/4",
+      "5/5",
+      0,
+      -3
+     ],
+     [
+      "Jordan McLaughlin",
+      "19",
+      4,
+      4,
+      4,
+      1,
+      0,
+      2,
+      "2/4",
+      "0/1",
+      "0/0",
+      2,
+      4
+     ],
+     [
+      "Tobias Harris",
+      "18",
+      18,
+      2,
+      2,
+      1,
+      0,
+      1,
+      "7/12",
+      "2/5",
+      "2/2",
+      2,
+      11
+     ],
+     [
+      "David Jones Garcia",
+      "16",
+      5,
+      4,
+      2,
+      2,
+      0,
+      0,
+      "2/7",
+      "0/1",
+      "1/2",
+      2,
+      -7
+     ],
+     [
+      "Luke Kornet",
+      "13",
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      "0/0",
+      "0/0",
+      "0/0",
+      1,
+      6
+     ],
+     [
+      "Tarris Reed Jr.",
+      "7",
+      2,
+      4,
+      0,
+      0,
+      0,
+      0,
+      "1/4",
+      "0/0",
+      "0/0",
+      0,
+      -9
+     ],
+     [
+      "Maliq Brown",
+      "5",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "0/0",
+      "0/0",
+      "0/0",
+      1,
+      -7
+     ]
+    ],
+    "WAS": [
+     [
+      "AJ Dybantsa",
+      "36",
+      23,
+      8,
+      4,
+      1,
+      0,
+      4,
+      "6/12",
+      "0/3",
+      "11/12",
+      1,
+      -12
+     ],
+     [
+      "Trae Young",
+      "33",
+      14,
+      3,
+      8,
+      2,
+      0,
+      4,
+      "5/15",
+      "1/9",
+      "3/3",
+      4,
+      -23
+     ],
+     [
+      "Bilal Coulibaly",
+      "29",
+      16,
+      5,
+      3,
+      2,
+      2,
+      1,
+      "6/15",
+      "2/9",
+      "2/2",
+      3,
+      -10
+     ],
+     [
+      "Alex Sarr",
+      "26",
+      2,
+      4,
+      1,
+      2,
+      1,
+      2,
+      "1/4",
+      "0/1",
+      "0/0",
+      2,
+      -29
+     ],
+     [
+      "Bub Carrington",
+      "23",
+      8,
+      3,
+      2,
+      0,
+      0,
+      0,
+      "3/7",
+      "2/5",
+      "0/0",
+      1,
+      -19
+     ],
+     [
+      "Tre Johnson",
+      "29",
+      21,
+      2,
+      2,
+      0,
+      0,
+      1,
+      "8/13",
+      "4/5",
+      "1/1",
+      1,
+      -14
+     ],
+     [
+      "Tre Mann",
+      "22",
+      0,
+      1,
+      3,
+      0,
+      0,
+      0,
+      "0/6",
+      "0/3",
+      "0/0",
+      2,
+      0
+     ],
+     [
+      "John Ukomadu",
+      "21",
+      11,
+      5,
+      0,
+      0,
+      0,
+      1,
+      "3/8",
+      "3/8",
+      "2/2",
+      4,
+      2
+     ],
+     [
+      "Deandre Ayton",
+      "20",
+      4,
+      8,
+      2,
+      0,
+      0,
+      0,
+      "2/3",
+      "0/0",
+      "0/0",
+      2,
+      7
+     ],
+     [
+      "Felix Okpara",
+      "2",
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "0/0",
+      "0/0",
+      "2/2",
+      0,
+      3
+     ]
+    ]
+   },
+   "dnp": {
+    "WAS": [
+     "Khris Middleton",
+     "Kyshawn George"
+    ]
+   },
+   "starters": {
+    "SAS": [
+     "Carter Bryant",
+     "Victor Wembanyama",
+     "Devin Vassell",
+     "Dylan Harper",
+     "Ja'Kobi Gillespie"
+    ],
+    "WAS": [
+     "AJ Dybantsa",
+     "Alex Sarr",
+     "Trae Young",
+     "Bub Carrington",
+     "Bilal Coulibaly"
+    ]
+   },
+   "why": {
+    "Khris Middleton": "COACH'S DECISION",
+    "Kyshawn George": "RIGHT GROIN STRAIN"
+   },
+   "out": {
+    "WAS": [
+     [
+      "Will Riley",
+      "Day-To-Day",
+      "Head",
+      "",
+      ""
+     ],
+     [
+      "Draymond Green",
+      "Out",
+      "Not Injury Related",
+      "",
+      ""
+     ],
+     [
+      "Kristaps Porzingis",
+      "Out",
+      "Illness",
+      "",
+      ""
+     ],
+     [
+      "Kyshawn George",
+      "Out",
+      "Groin",
+      "Soreness",
+      "Right"
+     ],
+     [
+      "Moses Moody",
+      "Out",
+      "Knee",
+      "Surgery",
+      "Left"
+     ]
+    ],
+    "SAS": [
+     [
+      "Julian Champagnie",
+      "Day-To-Day",
+      "Rest",
+      "",
+      ""
+     ],
+     [
+      "Stephon Castle",
+      "Day-To-Day",
+      "Rest",
+      "",
+      "Not Specified"
+     ],
+     [
+      "Keldon Johnson",
+      "Out",
+      "Hamstring",
+      "Strain",
+      "Right"
+     ],
+     [
+      "Jayden Quaintance",
+      "Out",
+      "Knee",
+      "Surgery",
+      "Right"
+     ],
+     [
+      "Maliq Brown",
+      "Day-To-Day",
+      "Lower Leg",
+      "",
+      "Left"
+     ]
+    ]
+   },
+   "jersey": {
+    "Carter Bryant": "11",
+    "Victor Wembanyama": "1",
+    "Devin Vassell": "24",
+    "Dylan Harper": "2",
+    "Ja'Kobi Gillespie": "17",
+    "Tobias Harris": "23",
+    "Harrison Barnes": "40",
+    "David Jones Garcia": "25",
+    "Maliq Brown": "15",
+    "Luke Kornet": "7",
+    "Tarris Reed Jr.": "10",
+    "Jordan McLaughlin": "0",
+    "AJ Dybantsa": "4",
+    "Alex Sarr": "20",
+    "Trae Young": "3",
+    "Bub Carrington": "7",
+    "Bilal Coulibaly": "0",
+    "Felix Okpara": "34",
+    "John Ukomadu": "14",
+    "Deandre Ayton": "8",
+    "Tre Mann": "1",
+    "Tre Johnson": "12",
+    "Khris Middleton": "22",
+    "Kyshawn George": "18"
+   },
+   "totals": {
+    "SAS": [
+     46,
+     31,
+     11,
+     5,
+     12
+    ],
+    "WAS": [
+     39,
+     25,
+     7,
+     3,
+     14
+    ]
+   },
+   "excitement": 1.66,
+   "leadChanges": 3,
+   "winnerTrailedBy": 4,
+   "marginWith5Left": 26
+  },
+  {
+   "id": "401910236",
+   "recap": "Daniss Jenkins leads balanced scoring for Pistons in 119-104 win over Magic",
+   "home": {
+    "t": "DET",
+    "s": 119,
+    "q": [
+     34,
+     31,
+     32,
+     22
+    ]
+   },
+   "away": {
+    "t": "ORL",
+    "s": 104,
+    "q": [
+     23,
+     31,
+     32,
+     18
+    ]
+   },
+   "players": {
+    "ORL": [
+     [
+      "Wendell Carter Jr.",
+      "35",
+      20,
+      6,
+      3,
+      0,
+      2,
+      1,
+      "7/12",
+      "4/6",
+      "2/2",
+      5,
+      -14
+     ],
+     [
+      "Tristan da Silva",
+      "34",
+      7,
+      3,
+      2,
+      1,
+      1,
+      1,
+      "3/8",
+      "1/5",
+      "0/0",
+      1,
+      -17
+     ],
+     [
+      "Desmond Bane",
+      "31",
+      20,
+      7,
+      3,
+      0,
+      0,
+      4,
+      "6/16",
+      "1/9",
+      "7/9",
+      5,
+      -10
+     ],
+     [
+      "Nikola Vucevic",
+      "27",
+      15,
+      6,
+      4,
+      0,
+      0,
+      0,
+      "6/10",
+      "1/3",
+      "2/2",
+      2,
+      -12
+     ],
+     [
+      "Jalen Suggs",
+      "24",
+      12,
+      4,
+      6,
+      0,
+      0,
+      2,
+      "3/9",
+      "2/4",
+      "4/4",
+      1,
+      -13
+     ],
+     [
+      "Anthony Black",
+      "34",
+      6,
+      6,
+      4,
+      0,
+      0,
+      0,
+      "2/9",
+      "1/5",
+      "1/1",
+      0,
+      -1
+     ],
+     [
+      "Kevin Porter Jr.",
+      "29",
+      20,
+      2,
+      5,
+      3,
+      0,
+      2,
+      "7/13",
+      "4/5",
+      "2/6",
+      5,
+      10
+     ],
+     [
+      "Jamal Cain",
+      "13",
+      4,
+      1,
+      1,
+      0,
+      0,
+      1,
+      "2/2",
+      "0/0",
+      "0/0",
+      0,
+      -12
+     ],
+     [
+      "Jevon Carter",
+      "8",
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      "0/0",
+      "0/0",
+      "0/0",
+      1,
+      -6
+     ],
+     [
+      "Colin Castleton",
+      "2",
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      "0/0",
+      "0/0",
+      "0/0",
+      0,
+      0
+     ],
+     [
+      "Alex Morales",
+      "2",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "0/0",
+      "0/0",
+      "0/0",
+      0,
+      0
+     ],
+     [
+      "Jase Richardson",
+      "2",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "0/0",
+      "0/0",
+      "0/0",
+      0,
+      0
+     ]
+    ],
+    "DET": [
+     [
+      "Daniss Jenkins",
+      "34",
+      25,
+      2,
+      3,
+      0,
+      0,
+      1,
+      "10/16",
+      "5/9",
+      "0/0",
+      1,
+      25
+     ],
+     [
+      "Ausar Thompson",
+      "31",
+      14,
+      10,
+      6,
+      1,
+      1,
+      1,
+      "6/8",
+      "0/0",
+      "2/4",
+      1,
+      1
+     ],
+     [
+      "Duncan Robinson",
+      "29",
+      10,
+      4,
+      3,
+      0,
+      0,
+      1,
+      "4/13",
+      "2/7",
+      "0/0",
+      4,
+      8
+     ],
+     [
+      "Isaiah Joe",
+      "28",
+      14,
+      6,
+      6,
+      1,
+      0,
+      1,
+      "4/9",
+      "1/5",
+      "5/5",
+      3,
+      1
+     ],
+     [
+      "Jalen Duren",
+      "17",
+      13,
+      7,
+      3,
+      0,
+      4,
+      1,
+      "6/11",
+      "0/0",
+      "1/2",
+      3,
+      8
+     ],
+     [
+      "Kevin Huerter",
+      "29",
+      14,
+      1,
+      5,
+      0,
+      0,
+      0,
+      "6/9",
+      "1/2",
+      "1/1",
+      1,
+      21
+     ],
+     [
+      "Tolu Smith",
+      "23",
+      5,
+      8,
+      0,
+      1,
+      0,
+      0,
+      "2/5",
+      "0/0",
+      "1/2",
+      2,
+      -1
+     ],
+     [
+      "Ronald Holland II",
+      "19",
+      11,
+      3,
+      6,
+      1,
+      0,
+      1,
+      "4/8",
+      "2/3",
+      "1/2",
+      0,
+      11
+     ],
+     [
+      "Ebuka Okorie",
+      "15",
+      8,
+      0,
+      1,
+      1,
+      0,
+      1,
+      "3/8",
+      "0/1",
+      "2/2",
+      2,
+      -8
+     ],
+     [
+      "Javonte Green",
+      "7",
+      3,
+      2,
+      0,
+      0,
+      0,
+      0,
+      "1/1",
+      "1/1",
+      "0/0",
+      2,
+      3
+     ],
+     [
+      "Paul Reed",
+      "6",
+      2,
+      1,
+      1,
+      0,
+      1,
+      0,
+      "1/2",
+      "0/0",
+      "0/0",
+      2,
+      6
+     ],
+     [
+      "Chaz Lanier",
+      "2",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "0/0",
+      "0/0",
+      "0/0",
+      0,
+      0
+     ],
+     [
+      "Isaac Jones",
+      "1",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "0/0",
+      "0/0",
+      "0/0",
+      0,
+      0
+     ]
+    ]
+   },
+   "dnp": {},
+   "starters": {
+    "ORL": [
+     "Tristan da Silva",
+     "Nikola Vucevic",
+     "Wendell Carter Jr.",
+     "Desmond Bane",
+     "Jalen Suggs"
+    ],
+    "DET": [
+     "Duncan Robinson",
+     "Jalen Duren",
+     "Isaiah Joe",
+     "Ausar Thompson",
+     "Daniss Jenkins"
+    ]
+   },
+   "why": {},
+   "out": {
+    "DET": [
+     [
+      "Paul Reed",
+      "Day-To-Day",
+      "Head",
+      "",
+      "Not Specified"
+     ],
+     [
+      "Ugonna Onyenso",
+      "Day-To-Day",
+      "Knee",
+      "",
+      ""
+     ],
+     [
+      "John Collins",
+      "Out",
+      "Ankle",
+      "Sprain",
+      "Left"
+     ],
+     [
+      "Taurean Prince",
+      "Out",
+      "Knee",
+      "Surgery",
+      "Right"
+     ],
+     [
+      "Cade Cunningham",
+      "Out",
+      "Knee",
+      "",
+      "Right"
+     ]
+    ],
+    "ORL": [
+     [
+      "Franz Wagner",
+      "Out",
+      "Ankle",
+      "Sprain",
+      "Left"
+     ],
+     [
+      "Noah Penda",
+      "Out",
+      "Hamstring",
+      "Strain",
+      "Right"
+     ],
+     [
+      "Jonathan Isaac",
+      "Out",
+      "Knee",
+      "Not Specified",
+      "Left"
+     ],
+     [
+      "Paolo Banchero",
+      "Out",
+      "Ankle",
+      "Sprain",
+      "Right"
+     ],
+     [
+      "Goga Bitadze",
+      "Out",
+      "Pectoral",
+      "Ruptured",
+      "Left"
+     ]
+    ]
+   },
+   "jersey": {
+    "Tristan da Silva": "23",
+    "Nikola Vucevic": "9",
+    "Wendell Carter Jr.": "34",
+    "Desmond Bane": "3",
+    "Jalen Suggs": "4",
+    "Jamal Cain": "8",
+    "Colin Castleton": "14",
+    "Jevon Carter": "2",
+    "Kevin Porter Jr.": "7",
+    "Alex Morales": "30",
+    "Anthony Black": "0",
+    "Jase Richardson": "11",
+    "Duncan Robinson": "55",
+    "Jalen Duren": "0",
+    "Isaiah Joe": "17",
+    "Ausar Thompson": "9",
+    "Daniss Jenkins": "24",
+    "Paul Reed": "7",
+    "Tolu Smith": "35",
+    "Ronald Holland II": "5",
+    "Isaac Jones": "13",
+    "Javonte Green": "31",
+    "Kevin Huerter": "27",
+    "Chaz Lanier": "8",
+    "Ebuka Okorie": "23"
+   },
+   "totals": {
+    "ORL": [
+     36,
+     28,
+     4,
+     4,
+     12
+    ],
+    "DET": [
+     44,
+     34,
+     5,
+     6,
+     7
+    ]
+   },
+   "excitement": 3.73,
+   "leadChanges": 5,
+   "winnerTrailedBy": 3,
+   "marginWith5Left": 14
+  },
+  {
+   "id": "401910237",
+   "recap": "Murray-Boyles scores career-high 28, Raptors beat Clippers 130-95 for first 3-game winning streak",
+   "home": {
+    "t": "TOR",
+    "s": 130,
+    "q": [
+     33,
+     27,
+     28,
+     42
+    ]
+   },
+   "away": {
+    "t": "LAC",
+    "s": 95,
+    "q": [
+     29,
+     18,
+     25,
+     23
+    ]
+   },
+   "players": {
+    "LAC": [
+     [
+      "Keaton Wagler",
+      "30",
+      27,
+      4,
+      2,
+      0,
+      0,
+      4,
+      "8/18",
+      "6/11",
+      "5/5",
+      5,
+      -8
+     ],
+     [
+      "Brandon Ingram",
+      "21",
+      8,
+      2,
+      0,
+      1,
+      0,
+      3,
+      "4/8",
+      "0/1",
+      "0/1",
+      0,
+      -21
+     ],
+     [
+      "Aaron Gordon",
+      "20",
+      9,
+      9,
+      2,
+      0,
+      0,
+      2,
+      "2/4",
+      "0/2",
+      "5/6",
+      1,
+      -12
+     ],
+     [
+      "Isaiah Jackson",
+      "20",
+      7,
+      4,
+      1,
+      0,
+      1,
+      1,
+      "3/6",
+      "0/0",
+      "1/2",
+      4,
+      -17
+     ],
+     [
+      "Brook Lopez",
+      "20",
+      0,
+      1,
+      5,
+      0,
+      0,
+      2,
+      "0/3",
+      "0/3",
+      "0/0",
+      0,
+      -12
+     ],
+     [
+      "Kobe Sanders",
+      "29",
+      2,
+      4,
+      3,
+      0,
+      0,
+      2,
+      "1/5",
+      "0/2",
+      "0/0",
+      0,
+      -33
+     ],
+     [
+      "Max Strus",
+      "27",
+      9,
+      7,
+      4,
+      0,
+      0,
+      3,
+      "4/12",
+      "1/6",
+      "0/0",
+      1,
+      -11
+     ],
+     [
+      "Gradey Dick",
+      "23",
+      7,
+      2,
+      3,
+      2,
+      1,
+      0,
+      "2/6",
+      "1/2",
+      "2/2",
+      3,
+      -12
+     ],
+     [
+      "Yanic Konan Niederhauser",
+      "18",
+      9,
+      7,
+      0,
+      0,
+      1,
+      2,
+      "3/6",
+      "0/0",
+      "3/5",
+      4,
+      -10
+     ],
+     [
+      "Cam Christie",
+      "15",
+      3,
+      1,
+      2,
+      0,
+      0,
+      1,
+      "1/5",
+      "0/2",
+      "1/1",
+      2,
+      -16
+     ],
+     [
+      "Jalen Pickett",
+      "12",
+      11,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "4/6",
+      "3/4",
+      "0/0",
+      3,
+      -17
+     ],
+     [
+      "Zeke Nnaji",
+      "5",
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      "1/2",
+      "0/1",
+      "1/1",
+      0,
+      -6
+     ]
+    ],
+    "TOR": [
+     [
+      "Ja'Kobe Walter",
+      "32",
+      18,
+      4,
+      0,
+      0,
+      0,
+      1,
+      "6/9",
+      "5/7",
+      "1/2",
+      2,
+      22
+     ],
+     [
+      "Allen Graves",
+      "31",
+      8,
+      14,
+      4,
+      1,
+      0,
+      0,
+      "3/15",
+      "1/8",
+      "1/1",
+      1,
+      20
+     ],
+     [
+      "Collin Murray-Boyles",
+      "29",
+      28,
+      5,
+      2,
+      9,
+      0,
+      0,
+      "11/15",
+      "2/2",
+      "4/4",
+      3,
+      30
+     ],
+     [
+      "Immanuel Quickley",
+      "29",
+      19,
+      3,
+      8,
+      3,
+      0,
+      1,
+      "5/13",
+      "3/9",
+      "6/6",
+      1,
+      22
+     ],
+     [
+      "RJ Barrett",
+      "26",
+      25,
+      5,
+      5,
+      0,
+      0,
+      0,
+      "9/16",
+      "1/4",
+      "6/9",
+      3,
+      20
+     ],
+     [
+      "Jamison Battle",
+      "24",
+      9,
+      6,
+      1,
+      0,
+      0,
+      2,
+      "4/10",
+      "1/5",
+      "0/0",
+      4,
+      19
+     ],
+     [
+      "Alijah Martin",
+      "20",
+      9,
+      3,
+      3,
+      0,
+      1,
+      0,
+      "3/3",
+      "2/2",
+      "1/1",
+      1,
+      23
+     ],
+     [
+      "Nate Bittle",
+      "19",
+      5,
+      5,
+      4,
+      0,
+      5,
+      2,
+      "1/5",
+      "1/4",
+      "2/2",
+      2,
+      3
+     ],
+     [
+      "Jamal Shead",
+      "19",
+      2,
+      2,
+      7,
+      2,
+      0,
+      1,
+      "0/4",
+      "0/2",
+      "2/2",
+      0,
+      13
+     ],
+     [
+      "Kyle Anderson",
+      "4",
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      "0/0",
+      "0/0",
+      "0/0",
+      0,
+      1
+     ],
+     [
+      "Malachi Smith",
+      "4",
+      5,
+      1,
+      0,
+      0,
+      0,
+      0,
+      "2/2",
+      "1/1",
+      "0/0",
+      0,
+      1
+     ],
+     [
+      "Jaden Bradley",
+      "4",
+      2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      "1/1",
+      "0/0",
+      "0/0",
+      3,
+      1
+     ]
+    ]
+   },
+   "dnp": {},
+   "starters": {
+    "LAC": [
+     "Aaron Gordon",
+     "Brandon Ingram",
+     "Isaiah Jackson",
+     "Brook Lopez",
+     "Keaton Wagler"
+    ],
+    "TOR": [
+     "RJ Barrett",
+     "Collin Murray-Boyles",
+     "Allen Graves",
+     "Immanuel Quickley",
+     "Ja'Kobe Walter"
+    ]
+   },
+   "why": {},
+   "out": {
+    "TOR": [
+     [
+      "Jakob Poeltl",
+      "Day-To-Day",
+      "Ribs",
+      "Bruise",
+      "Right"
+     ],
+     [
+      "Scottie Barnes",
+      "Out",
+      "Knee",
+      "",
+      "Right"
+     ],
+     [
+      "Trayce Jackson-Davis",
+      "Out",
+      "Ankle",
+      "Sprain",
+      "Left"
+     ],
+     [
+      "Kawhi Leonard",
+      "Out",
+      "Knee",
+      "Surgery",
+      "Left"
+     ]
+    ],
+    "LAC": [
+     [
+      "Baba Miller",
+      "Day-To-Day",
+      "Foot",
+      "",
+      ""
+     ],
+     [
+      "Jalen Pickett",
+      "Day-To-Day",
+      "Calf",
+      "Bruise",
+      "Left"
+     ],
+     [
+      "Darius Garland",
+      "Out",
+      "Ankle",
+      "",
+      ""
+     ],
+     [
+      "Bradley Beal",
+      "Out",
+      "Knee",
+      "Inflammation",
+      "Right"
+     ],
+     [
+      "Jordan Miller",
+      "Out",
+      "Shoulder",
+      "Surgery",
+      "Left"
+     ]
+    ]
+   },
+   "jersey": {
+    "Aaron Gordon": "32",
+    "Brandon Ingram": "7",
+    "Isaiah Jackson": "23",
+    "Brook Lopez": "11",
+    "Keaton Wagler": "1",
+    "Zeke Nnaji": "20",
+    "Yanic Konan Niederhauser": "14",
+    "Max Strus": "31",
+    "Jalen Pickett": "21",
+    "Kobe Sanders": "4",
+    "Cam Christie": "24",
+    "Gradey Dick": "9",
+    "RJ Barrett": "9",
+    "Collin Murray-Boyles": "30",
+    "Allen Graves": "22",
+    "Immanuel Quickley": "5",
+    "Ja'Kobe Walter": "14",
+    "Kyle Anderson": "13",
+    "Jamison Battle": "77",
+    "Nate Bittle": "12",
+    "Malachi Smith": "18",
+    "Jamal Shead": "1",
+    "Jaden Bradley": "8",
+    "Alijah Martin": "55"
+   },
+   "totals": {
+    "LAC": [
+     42,
+     22,
+     3,
+     3,
+     20
+    ],
+    "TOR": [
+     48,
+     34,
+     16,
+     6,
+     9
+    ]
+   },
+   "excitement": 4.49,
+   "leadChanges": 6,
+   "winnerTrailedBy": 1,
+   "marginWith5Left": 29
+  },
+  {
+   "id": "401910238",
+   "recap": "Brown scores 30 and James gets another triple-double as the 76ers beat the Bucks 113-101",
+   "home": {
+    "t": "MIL",
+    "s": 101,
+    "q": [
+     19,
+     32,
+     29,
+     21
+    ]
+   },
+   "away": {
+    "t": "PHI",
+    "s": 113,
+    "q": [
+     29,
+     24,
+     30,
+     30
+    ]
+   },
+   "players": {
+    "PHI": [
+     [
+      "Jaylen Brown",
+      "39",
+      30,
+      4,
+      3,
+      1,
+      0,
+      2,
+      "13/22",
+      "4/6",
+      "0/1",
+      2,
+      12
+     ],
+     [
+      "LeBron James",
+      "37",
+      17,
+      11,
+      11,
+      0,
+      0,
+      5,
+      "6/16",
+      "1/5",
+      "4/4",
+      1,
+      8
+     ],
+     [
+      "Tyrese Maxey",
+      "35",
+      28,
+      4,
+      5,
+      2,
+      1,
+      0,
+      "8/14",
+      "3/9",
+      "9/9",
+      4,
+      10
+     ],
+     [
+      "Joel Embiid",
+      "34",
+      26,
+      8,
+      1,
+      0,
+      0,
+      0,
+      "9/14",
+      "0/2",
+      "8/10",
+      1,
+      2
+     ],
+     [
+      "Dean Wade",
+      "30",
+      0,
+      3,
+      1,
+      0,
+      0,
+      0,
+      "0/2",
+      "0/2",
+      "0/0",
+      0,
+      9
+     ],
+     [
+      "Anfernee Simons",
+      "23",
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      "0/2",
+      "0/2",
+      "0/0",
+      0,
+      15
+     ],
+     [
+      "Dominick Barlow",
+      "19",
+      10,
+      0,
+      0,
+      1,
+      0,
+      0,
+      "3/4",
+      "0/1",
+      "4/5",
+      5,
+      3
+     ],
+     [
+      "Adem Bona",
+      "12",
+      0,
+      4,
+      1,
+      0,
+      0,
+      1,
+      "0/0",
+      "0/0",
+      "0/0",
+      1,
+      11
+     ],
+     [
+      "Justin Edwards",
+      "9",
+      2,
+      2,
+      1,
+      0,
+      0,
+      1,
+      "1/2",
+      "0/1",
+      "0/0",
+      1,
+      0
+     ],
+     [
+      "Rayan Rupert",
+      "3",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "0/0",
+      "0/0",
+      "0/0",
+      2,
+      -10
+     ]
+    ],
+    "MIL": [
+     [
+      "Tyler Herro",
+      "37",
+      35,
+      4,
+      1,
+      0,
+      0,
+      3,
+      "13/19",
+      "6/9",
+      "3/4",
+      1,
+      -6
+     ],
+     [
+      "AJ Green",
+      "36",
+      12,
+      2,
+      4,
+      1,
+      0,
+      1,
+      "4/12",
+      "3/11",
+      "1/1",
+      3,
+      -7
+     ],
+     [
+      "Brayden Burries",
+      "36",
+      8,
+      9,
+      2,
+      2,
+      0,
+      1,
+      "2/10",
+      "0/5",
+      "4/7",
+      1,
+      -17
+     ],
+     [
+      "Kel'el Ware",
+      "29",
+      17,
+      11,
+      1,
+      1,
+      1,
+      0,
+      "7/14",
+      "1/4",
+      "2/2",
+      4,
+      0
+     ],
+     [
+      "Nate Ament",
+      "28",
+      11,
+      3,
+      1,
+      0,
+      0,
+      1,
+      "5/10",
+      "0/5",
+      "1/2",
+      2,
+      -3
+     ],
+     [
+      "Ousmane Dieng",
+      "24",
+      7,
+      4,
+      3,
+      0,
+      1,
+      2,
+      "3/7",
+      "1/4",
+      "0/0",
+      1,
+      -4
+     ],
+     [
+      "Kasparas Jakucionis",
+      "19",
+      9,
+      3,
+      2,
+      0,
+      0,
+      2,
+      "1/6",
+      "1/4",
+      "6/6",
+      5,
+      6
+     ],
+     [
+      "Jericho Sims",
+      "15",
+      0,
+      4,
+      2,
+      1,
+      0,
+      0,
+      "0/0",
+      "0/0",
+      "0/0",
+      4,
+      -10
+     ],
+     [
+      "Pete Nance",
+      "9",
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      "1/3",
+      "0/1",
+      "0/0",
+      1,
+      -10
+     ],
+     [
+      "Caris LeVert",
+      "7",
+      0,
+      2,
+      1,
+      0,
+      0,
+      1,
+      "0/4",
+      "0/1",
+      "0/0",
+      0,
+      -9
+     ]
+    ]
+   },
+   "dnp": {
+    "PHI": [
+     "Jabari Walker",
+     "Caleb Love",
+     "Labaron Philon Jr."
+    ],
+    "MIL": [
+     "Bogoljub Markovic",
+     "Cormac Ryan"
+    ]
+   },
+   "starters": {
+    "PHI": [
+     "LeBron James",
+     "Dean Wade",
+     "Joel Embiid",
+     "Jaylen Brown",
+     "Tyrese Maxey"
+    ],
+    "MIL": [
+     "Nate Ament",
+     "Kel'el Ware",
+     "Tyler Herro",
+     "AJ Green",
+     "Brayden Burries"
+    ]
+   },
+   "why": {
+    "Jabari Walker": "COACH'S DECISION",
+    "Caleb Love": "COACH'S DECISION",
+    "Labaron Philon Jr.": "COACH'S DECISION",
+    "Bogoljub Markovic": "COACH'S DECISION",
+    "Cormac Ryan": "COACH'S DECISION"
+   },
+   "out": {
+    "MIL": [
+     [
+      "Ryan Rollins",
+      "Out",
+      "Back",
+      "",
+      ""
+     ],
+     [
+      "Kyle Kuzma",
+      "Out",
+      "Abdomen",
+      "Soreness",
+      "Not Specified"
+     ],
+     [
+      "Jaime Jaquez Jr.",
+      "Out",
+      "Ankle",
+      "Inflammation",
+      "Left"
+     ],
+     [
+      "Myles Turner",
+      "Out",
+      "Knee",
+      "Sprain",
+      "Right"
+     ]
+    ],
+    "PHI": [
+     [
+      "VJ Edgecombe",
+      "Day-To-Day",
+      "Back",
+      "",
+      "Not Specified"
+     ],
+     [
+      "Kentavious Caldwell-Pope",
+      "Day-To-Day",
+      "Toe",
+      "Sprain",
+      "Left"
+     ],
+     [
+      "Ariel Hukporti",
+      "Out",
+      "Achilles",
+      "Surgery",
+      "Right"
+     ]
+    ]
+   },
+   "jersey": {
+    "LeBron James": "23",
+    "Dean Wade": "45",
+    "Joel Embiid": "21",
+    "Jaylen Brown": "7",
+    "Tyrese Maxey": "0",
+    "Justin Edwards": "11",
+    "Dominick Barlow": "25",
+    "Adem Bona": "30",
+    "Anfernee Simons": "5",
+    "Rayan Rupert": "12",
+    "Jabari Walker": "33",
+    "Caleb Love": "8",
+    "Labaron Philon Jr.": "00",
+    "Nate Ament": "15",
+    "Kel'el Ware": "9",
+    "Tyler Herro": "11",
+    "AJ Green": "20",
+    "Brayden Burries": "0",
+    "Pete Nance": "35",
+    "Ousmane Dieng": "21",
+    "Jericho Sims": "00",
+    "Caris LeVert": "12",
+    "Kasparas Jakucionis": "25",
+    "Bogoljub Markovic": "23",
+    "Cormac Ryan": "30"
+   },
+   "totals": {
+    "PHI": [
+     36,
+     25,
+     5,
+     1,
+     10
+    ],
+    "MIL": [
+     43,
+     17,
+     5,
+     2,
+     12
+    ]
+   },
+   "excitement": 7.01,
+   "leadChanges": 3,
+   "winnerTrailedBy": 5,
+   "marginWith5Left": 4
+  },
+  {
+   "id": "401910239",
+   "recap": "Mavericks reserves notch a 114-104 win over the Rockets despite missing all 5 usual starters",
+   "home": {
+    "t": "HOU",
+    "s": 104,
+    "q": [
+     20,
+     27,
+     31,
+     26
+    ]
+   },
+   "away": {
+    "t": "DAL",
+    "s": 114,
+    "q": [
+     26,
+     38,
+     26,
+     24
+    ]
+   },
+   "players": {
+    "DAL": [
+     [
+      "Zaccharie Risacher",
+      "34",
+      15,
+      7,
+      2,
+      2,
+      0,
+      0,
+      "7/9",
+      "0/1",
+      "1/2",
+      4,
+      10
+     ],
+     [
+      "Morez Johnson Jr.",
+      "28",
+      8,
+      8,
+      4,
+      3,
+      1,
+      0,
+      "3/8",
+      "0/1",
+      "2/2",
+      4,
+      7
+     ],
+     [
+      "Naji Marshall",
+      "27",
+      14,
+      3,
+      2,
+      0,
+      0,
+      3,
+      "5/11",
+      "0/3",
+      "4/5",
+      0,
+      -1
+     ],
+     [
+      "Moussa Cisse",
+      "27",
+      8,
+      12,
+      1,
+      3,
+      1,
+      1,
+      "3/6",
+      "0/0",
+      "2/2",
+      4,
+      4
+     ],
+     [
+      "Walter Clayton Jr.",
+      "23",
+      9,
+      2,
+      8,
+      1,
+      0,
+      2,
+      "2/8",
+      "2/5",
+      "3/4",
+      3,
+      -2
+     ],
+     [
+      "Santi Aldama",
+      "34",
+      23,
+      7,
+      5,
+      1,
+      0,
+      1,
+      "9/13",
+      "2/4",
+      "3/3",
+      0,
+      16
+     ],
+     [
+      "Marcus Sasser",
+      "28",
+      20,
+      1,
+      0,
+      5,
+      0,
+      1,
+      "7/13",
+      "1/5",
+      "5/6",
+      2,
+      6
+     ],
+     [
+      "Sergio de Larrea",
+      "22",
+      12,
+      2,
+      3,
+      1,
+      1,
+      2,
+      "4/10",
+      "1/4",
+      "3/5",
+      3,
+      16
+     ],
+     [
+      "Max Christie",
+      "14",
+      5,
+      2,
+      0,
+      0,
+      0,
+      1,
+      "2/7",
+      "1/5",
+      "0/0",
+      1,
+      -5
+     ],
+     [
+      "Tarik Biberovic",
+      "3",
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      "0/0",
+      "0/0",
+      "0/0",
+      0,
+      -1
+     ]
+    ],
+    "HOU": [
+     [
+      "Amen Thompson",
+      "39",
+      16,
+      8,
+      7,
+      1,
+      1,
+      3,
+      "8/10",
+      "0/1",
+      "0/1",
+      2,
+      -3
+     ],
+     [
+      "Jabari Smith Jr.",
+      "37",
+      18,
+      4,
+      4,
+      1,
+      0,
+      1,
+      "6/11",
+      "3/8",
+      "3/3",
+      2,
+      0
+     ],
+     [
+      "Kevin Durant",
+      "35",
+      18,
+      4,
+      6,
+      0,
+      1,
+      7,
+      "5/13",
+      "3/10",
+      "5/5",
+      3,
+      -7
+     ],
+     [
+      "Alperen Sengun",
+      "34",
+      21,
+      7,
+      3,
+      0,
+      1,
+      4,
+      "9/18",
+      "0/1",
+      "3/4",
+      4,
+      -12
+     ],
+     [
+      "Fred VanVleet",
+      "34",
+      2,
+      1,
+      5,
+      1,
+      0,
+      0,
+      "1/7",
+      "0/4",
+      "0/0",
+      3,
+      -19
+     ],
+     [
+      "Tari Eason",
+      "27",
+      15,
+      6,
+      2,
+      0,
+      0,
+      1,
+      "5/9",
+      "3/6",
+      "2/3",
+      3,
+      0
+     ],
+     [
+      "Reed Sheppard",
+      "12",
+      5,
+      0,
+      1,
+      0,
+      1,
+      2,
+      "2/6",
+      "1/5",
+      "0/0",
+      1,
+      -1
+     ],
+     [
+      "Bogdan Bogdanovic",
+      "11",
+      5,
+      1,
+      1,
+      1,
+      0,
+      0,
+      "2/3",
+      "1/2",
+      "0/1",
+      1,
+      -5
+     ],
+     [
+      "Steven Adams",
+      "10",
+      4,
+      6,
+      0,
+      1,
+      0,
+      0,
+      "2/4",
+      "0/0",
+      "0/0",
+      3,
+      -3
+     ]
+    ]
+   },
+   "dnp": {
+    "DAL": [
+     "Caleb Martin",
+     "Daniel Gafford"
+    ],
+    "HOU": [
+     "Jae'Sean Tate",
+     "Isaiah Crawford",
+     "Clint Capela",
+     "Bruce Thornton"
+    ]
+   },
+   "starters": {
+    "DAL": [
+     "Naji Marshall",
+     "Morez Johnson Jr.",
+     "Zaccharie Risacher",
+     "Moussa Cisse",
+     "Walter Clayton Jr."
+    ],
+    "HOU": [
+     "Kevin Durant",
+     "Jabari Smith Jr.",
+     "Alperen Sengun",
+     "Fred VanVleet",
+     "Amen Thompson"
+    ]
+   },
+   "why": {
+    "Caleb Martin": "LEFT ANKLE",
+    "Daniel Gafford": "LEFT KNEE SPRAIN",
+    "Jae'Sean Tate": "COACH'S DECISION",
+    "Isaiah Crawford": "COACH'S DECISION",
+    "Clint Capela": "COACH'S DECISION",
+    "Bruce Thornton": "COACH'S DECISION"
+   },
+   "out": {
+    "HOU": [
+     [
+      "Marcus Smart",
+      "Day-To-Day",
+      "Illness",
+      "",
+      ""
+     ],
+     [
+      "Julian Phillips",
+      "Day-To-Day",
+      "Hamstring",
+      "Strain",
+      ""
+     ]
+    ],
+    "DAL": [
+     [
+      "Daniel Gafford",
+      "Day-To-Day",
+      "Knee",
+      "",
+      ""
+     ],
+     [
+      "Caleb Martin",
+      "Day-To-Day",
+      "Ankle",
+      "Bruise",
+      "Left"
+     ],
+     [
+      "Cooper Flagg",
+      "Day-To-Day",
+      "Arm",
+      "Strain",
+      "Right"
+     ],
+     [
+      "Tobi Lawal",
+      "Out",
+      "Ankle",
+      "Pinched Nerve",
+      "Right"
+     ],
+     [
+      "Kyrie Irving",
+      "Out",
+      "Knee",
+      "Not Specified",
+      "Left"
+     ]
+    ]
+   },
+   "jersey": {
+    "Naji Marshall": "3",
+    "Morez Johnson Jr.": "14",
+    "Zaccharie Risacher": "10",
+    "Moussa Cisse": "30",
+    "Walter Clayton Jr.": "1",
+    "Santi Aldama": "34",
+    "Tarik Biberovic": "13",
+    "Sergio de Larrea": "55",
+    "Marcus Sasser": "8",
+    "Max Christie": "0",
+    "Caleb Martin": "16",
+    "Daniel Gafford": "21",
+    "Kevin Durant": "7",
+    "Jabari Smith Jr.": "10",
+    "Alperen Sengun": "28",
+    "Fred VanVleet": "5",
+    "Amen Thompson": "1",
+    "Tari Eason": "17",
+    "Steven Adams": "12",
+    "Bogdan Bogdanovic": "31",
+    "Reed Sheppard": "15",
+    "Jae'Sean Tate": "8",
+    "Isaiah Crawford": "27",
+    "Clint Capela": "30",
+    "Bruce Thornton": "2"
+   },
+   "totals": {
+    "DAL": [
+     45,
+     25,
+     16,
+     3,
+     11
+    ],
+    "HOU": [
+     37,
+     29,
+     5,
+     4,
+     18
+    ]
+   },
+   "excitement": 7.79,
+   "leadChanges": 1,
+   "winnerTrailedBy": 2,
+   "marginWith5Left": 13
+  },
+  {
+   "id": "401910240",
+   "recap": "Paul George scores 33 points as Celtics top Jazz 121-107 without Tatum for 14th straight win",
+   "home": {
+    "t": "UTA",
+    "s": 107,
+    "q": [
+     28,
+     36,
+     24,
+     19
+    ]
+   },
+   "away": {
+    "t": "BOS",
+    "s": 121,
+    "q": [
+     35,
+     39,
+     23,
+     24
+    ]
+   },
+   "players": {
+    "BOS": [
+     [
+      "Derrick White",
+      "37",
+      28,
+      9,
+      7,
+      1,
+      1,
+      4,
+      "9/20",
+      "3/9",
+      "7/7",
+      2,
+      16
+     ],
+     [
+      "Paul George",
+      "35",
+      33,
+      8,
+      4,
+      1,
+      0,
+      2,
+      "10/16",
+      "4/9",
+      "9/10",
+      2,
+      21
+     ],
+     [
+      "Baylor Scheierman",
+      "31",
+      4,
+      5,
+      3,
+      0,
+      0,
+      2,
+      "1/4",
+      "0/2",
+      "2/2",
+      2,
+      9
+     ],
+     [
+      "Neemias Queta",
+      "19",
+      4,
+      5,
+      1,
+      1,
+      2,
+      1,
+      "1/5",
+      "0/3",
+      "2/2",
+      4,
+      9
+     ],
+     [
+      "Jordan Walsh",
+      "17",
+      12,
+      3,
+      0,
+      0,
+      0,
+      0,
+      "5/9",
+      "2/4",
+      "0/0",
+      4,
+      14
+     ],
+     [
+      "Payton Pritchard",
+      "31",
+      10,
+      4,
+      6,
+      0,
+      1,
+      2,
+      "4/11",
+      "2/7",
+      "0/0",
+      0,
+      -2
+     ],
+     [
+      "Sam Hauser",
+      "24",
+      0,
+      1,
+      3,
+      0,
+      0,
+      0,
+      "0/6",
+      "0/5",
+      "0/0",
+      0,
+      12
+     ],
+     [
+      "Chris Cenac Jr.",
+      "15",
+      7,
+      4,
+      2,
+      2,
+      1,
+      0,
+      "3/3",
+      "1/1",
+      "0/0",
+      5,
+      4
+     ],
+     [
+      "Luka Garza",
+      "14",
+      11,
+      4,
+      2,
+      0,
+      0,
+      0,
+      "4/6",
+      "2/4",
+      "1/2",
+      3,
+      1
+     ],
+     [
+      "Hugo Gonzalez",
+      "12",
+      7,
+      3,
+      0,
+      0,
+      0,
+      1,
+      "3/5",
+      "1/3",
+      "0/1",
+      0,
+      -5
+     ],
+     [
+      "Ron Harper Jr.",
+      "5",
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "2/2",
+      "1/1",
+      "0/0",
+      0,
+      -9
+     ]
+    ],
+    "UTA": [
+     [
+      "Lauri Markkanen",
+      "34",
+      12,
+      2,
+      2,
+      1,
+      0,
+      1,
+      "4/13",
+      "3/11",
+      "1/1",
+      4,
+      -13
+     ],
+     [
+      "Svi Mykhailiuk",
+      "29",
+      14,
+      4,
+      4,
+      1,
+      0,
+      2,
+      "4/12",
+      "4/10",
+      "2/2",
+      2,
+      -15
+     ],
+     [
+      "Keyonte George",
+      "28",
+      14,
+      3,
+      5,
+      0,
+      0,
+      1,
+      "4/12",
+      "3/9",
+      "3/3",
+      3,
+      -23
+     ],
+     [
+      "Josh Okogie",
+      "21",
+      8,
+      4,
+      3,
+      2,
+      0,
+      1,
+      "2/5",
+      "2/3",
+      "2/2",
+      4,
+      -10
+     ],
+     [
+      "Jaren Jackson Jr.",
+      "20",
+      10,
+      1,
+      2,
+      1,
+      1,
+      1,
+      "2/7",
+      "0/1",
+      "6/7",
+      4,
+      -9
+     ],
+     [
+      "Brice Sensabaugh",
+      "27",
+      9,
+      6,
+      3,
+      1,
+      0,
+      1,
+      "4/9",
+      "1/4",
+      "0/0",
+      1,
+      -3
+     ],
+     [
+      "Mo Bamba",
+      "25",
+      10,
+      9,
+      1,
+      0,
+      1,
+      1,
+      "4/7",
+      "0/1",
+      "2/2",
+      2,
+      -12
+     ],
+     [
+      "Cam Thomas",
+      "23",
+      17,
+      5,
+      3,
+      1,
+      1,
+      1,
+      "7/13",
+      "1/3",
+      "2/2",
+      0,
+      0
+     ],
+     [
+      "Isaiah Collier",
+      "18",
+      6,
+      1,
+      6,
+      2,
+      0,
+      1,
+      "2/5",
+      "1/2",
+      "1/2",
+      2,
+      7
+     ],
+     [
+      "Kyle Filipowski",
+      "10",
+      5,
+      3,
+      0,
+      0,
+      0,
+      1,
+      "2/2",
+      "1/1",
+      "0/0",
+      1,
+      2
+     ],
+     [
+      "Harrison Ingram",
+      "2",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "0/0",
+      "0/0",
+      "0/0",
+      0,
+      2
+     ],
+     [
+      "Jonas Aidoo",
+      "2",
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "1/1",
+      "0/0",
+      "0/0",
+      0,
+      2
+     ],
+     [
+      "Chucky Hepburn",
+      "2",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "0/0",
+      "0/0",
+      "0/0",
+      0,
+      2
+     ]
+    ]
+   },
+   "dnp": {
+    "BOS": [
+     "Amari Williams",
+     "Dillon Mitchell",
+     "Mike Conley"
+    ]
+   },
+   "starters": {
+    "BOS": [
+     "Paul George",
+     "Neemias Queta",
+     "Derrick White",
+     "Baylor Scheierman",
+     "Jordan Walsh"
+    ],
+    "UTA": [
+     "Lauri Markkanen",
+     "Jaren Jackson Jr.",
+     "Svi Mykhailiuk",
+     "Josh Okogie",
+     "Keyonte George"
+    ]
+   },
+   "why": {
+    "Amari Williams": "COACH'S DECISION",
+    "Dillon Mitchell": "COACH'S DECISION",
+    "Mike Conley": "COACH'S DECISION"
+   },
+   "out": {
+    "UTA": [
+     [
+      "Jaxson Hayes",
+      "Day-To-Day",
+      "Knee",
+      "Tendinitis",
+      "Left"
+     ],
+     [
+      "Ace Bailey",
+      "Day-To-Day",
+      "Hip",
+      "Soreness",
+      "Right"
+     ],
+     [
+      "Josh Green",
+      "Out",
+      "Ankle",
+      "Sprain",
+      "Right"
+     ],
+     [
+      "Jusuf Nurkic",
+      "Out",
+      "Foot",
+      "",
+      "Right"
+     ],
+     [
+      "Chucky Hepburn",
+      "Day-To-Day",
+      "Undisclosed",
+      "",
+      ""
+     ]
+    ],
+    "BOS": [
+     [
+      "Paul George",
+      "Day-To-Day",
+      "Arm",
+      "",
+      "Left"
+     ],
+     [
+      "Jayson Tatum",
+      "Day-To-Day",
+      "Rest",
+      "",
+      ""
+     ],
+     [
+      "Mitchell Robinson",
+      "Day-To-Day",
+      "Rest",
+      "",
+      ""
+     ],
+     [
+      "Devin Carter",
+      "Day-To-Day",
+      "Wrist",
+      "Sprain",
+      "Right"
+     ]
+    ]
+   },
+   "jersey": {
+    "Paul George": "13",
+    "Neemias Queta": "88",
+    "Derrick White": "9",
+    "Baylor Scheierman": "55",
+    "Jordan Walsh": "27",
+    "Sam Hauser": "30",
+    "Chris Cenac Jr.": "12",
+    "Luka Garza": "52",
+    "Payton Pritchard": "11",
+    "Ron Harper Jr.": "8",
+    "Hugo Gonzalez": "28",
+    "Amari Williams": "77",
+    "Dillon Mitchell": "20",
+    "Mike Conley": "45",
+    "Lauri Markkanen": "23",
+    "Jaren Jackson Jr.": "20",
+    "Svi Mykhailiuk": "10",
+    "Josh Okogie": "21",
+    "Keyonte George": "3",
+    "Harrison Ingram": "55",
+    "Kyle Filipowski": "2",
+    "Brice Sensabaugh": "28",
+    "Mo Bamba": "44",
+    "Jonas Aidoo": "25",
+    "Cam Thomas": "24",
+    "Chucky Hepburn": "0",
+    "Isaiah Collier": "8"
+   },
+   "totals": {
+    "BOS": [
+     46,
+     28,
+     5,
+     5,
+     15
+    ],
+    "UTA": [
+     38,
+     29,
+     9,
+     3,
+     11
+    ]
+   },
+   "excitement": 5.03,
+   "leadChanges": 8,
+   "winnerTrailedBy": 3,
+   "marginWith5Left": 14
+  }
+ ],
+ "standings": {
+  "east": [
+   [
+    "BOS",
+    26,
+    8,
+    1,
+    "W14"
+   ],
+   [
+    "PHI",
+    23,
+    12,
+    2,
+    "W1"
+   ],
+   [
+    "DET",
+    21,
+    13,
+    3,
+    "W4"
+   ],
+   [
+    "ATL",
+    20,
+    13,
+    4,
+    "W2"
+   ],
+   [
+    "MIA",
+    20,
+    14,
+    5,
+    "L5"
+   ],
+   [
+    "ORL",
+    18,
+    16,
+    6,
+    "L1"
+   ],
+   [
+    "NYK",
+    17,
+    17,
+    7,
+    "L1"
+   ],
+   [
+    "CLE",
+    16,
+    18,
+    8,
+    "W1"
+   ],
+   [
+    "TOR",
+    15,
+    19,
+    9,
+    "W3"
+   ],
+   [
+    "IND",
+    15,
+    19,
+    10,
+    "L1"
+   ],
+   [
+    "CHA",
+    14,
+    19,
+    11,
+    "L1"
+   ],
+   [
+    "CHI",
+    13,
+    20,
+    12,
+    "L3"
+   ],
+   [
+    "BKN",
+    13,
+    21,
+    13,
+    "W1"
+   ],
+   [
+    "WAS",
+    12,
+    23,
+    14,
+    "L3"
+   ],
+   [
+    "MIL",
+    5,
+    31,
+    15,
+    "L13"
+   ]
+  ],
+  "west": [
+   [
+    "SAS",
+    31,
+    6,
+    1,
+    "W8"
+   ],
+   [
+    "LAL",
+    26,
+    8,
+    2,
+    "W3"
+   ],
+   [
+    "DAL",
+    21,
+    11,
+    3,
+    "W6"
+   ],
+   [
+    "HOU",
+    22,
+    12,
+    4,
+    "L4"
+   ],
+   [
+    "MIN",
+    22,
+    13,
+    5,
+    "L1"
+   ],
+   [
+    "MEM",
+    22,
+    13,
+    6,
+    "L2"
+   ],
+   [
+    "DEN",
+    19,
+    13,
+    7,
+    "W1"
+   ],
+   [
+    "OKC",
+    20,
+    14,
+    8,
+    "W5"
+   ],
+   [
+    "POR",
+    18,
+    15,
+    9,
+    "W1"
+   ],
+   [
+    "PHX",
+    18,
+    16,
+    10,
+    "W3"
+   ],
+   [
+    "GSW",
+    17,
+    17,
+    11,
+    "W1"
+   ],
+   [
+    "UTA",
+    9,
+    26,
+    12,
+    "L2"
+   ],
+   [
+    "NOP",
+    8,
+    28,
+    13,
+    "L10"
+   ],
+   [
+    "LAC",
+    6,
+    28,
+    14,
+    "L5"
+   ],
+   [
+    "SAC",
+    4,
+    28,
+    15,
+    "L6"
+   ]
+  ]
+ },
+ "tonight": [
+  [
+   "CLE",
+   "CHA",
+   "2027-01-02 20:00"
+  ],
+  [
+   "NYK",
+   "DEN",
+   "2027-01-03 00:00"
+  ],
+  [
+   "MIN",
+   "IND",
+   "2027-01-03 02:00"
+  ],
+  [
+   "MIA",
+   "NOP",
+   "2027-01-03 02:00"
+  ],
+  [
+   "DAL",
+   "ATL",
+   "2027-01-03 02:30"
+  ],
+  [
+   "LAL",
+   "CHI",
+   "2027-01-03 03:00"
+  ],
+  [
+   "UTA",
+   "OKC",
+   "2027-01-03 03:00"
+  ],
+  [
+   "BKN",
+   "GSW",
+   "2027-01-03 03:30"
+  ],
+  [
+   "SAC",
+   "PHX",
+   "2027-01-03 04:00"
+  ],
+  [
+   "BOS",
+   "POR",
+   "2027-01-03 05:00"
+  ]
+ ],
+ "status": {},
+ "videos": [],
+ "ready": true
+}
